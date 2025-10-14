@@ -1,0 +1,15 @@
+FIJI:
+- [sciview](https://github.com/scenerygraphics/sciview)
+- [3D Viewer](https://imagej.net/plugins/3d-viewer/)
+- [VolumeViewer](https://imagej.net/ij/plugins/volume-viewer.html)   
+
+Python:
+- [napari](https://napari.org/)
+- [K3D](https://github.com/K3D-tools/K3D-jupyter/)   
+- [vedo](https://github.com/marcomusy/vedo)
+
+standalone/other
+- [3D Slicer](https://www.slicer.org/)
+- [Microscopy Nodes](https://extensions.blender.org/add-ons/microscopynodes/)
+- [ParaView](https://www.paraview.org/)
+- [ChimeraX](https://www.rbvi.ucsf.edu/chimerax/)
