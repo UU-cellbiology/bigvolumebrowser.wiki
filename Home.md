@@ -13,7 +13,7 @@ performs clipping, 3D transforms, and supports timelapse data.
 * **[[Getting started]]**
 
 **Manuals**
-* **[[Display and naigation]]**
+* **[[Display and navigation]]**
 * **[[Load volumetric data]]**
 * **[[Load point clouds]]**
 * **[[Load meshes]]**
