@@ -1,4 +1,4 @@
-The 3D rendering happens inside [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) window (or actually its [modified version](https://github.com/ekatrukha/bvv-playground)).   
+The 3D rendering happens inside [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) canvas (or actually its [modified version](https://github.com/ekatrukha/bvv-playground)).   
 It has a lot in common with BDV, including [basic navigation](https://imagej.net/plugins/bdv/#basic-navigation).   
 Please, follow the link and read the page if you've never used BigDataViewer before.
 
