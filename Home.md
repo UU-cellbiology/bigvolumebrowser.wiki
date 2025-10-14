@@ -12,5 +12,10 @@ performs clipping, 3D transforms, and supports timelapse data.
 * **[[How to install plugin]]**
 * **[[Getting started]]**
 
+**Manuals**
+* **[[Display and naigation]]**
+* **[[Loading volumetric data]]**
+* **[[Loading point clouds]]**
+* **[[Loading meshes]]**
 
 <br />
