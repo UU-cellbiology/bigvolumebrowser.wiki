@@ -13,7 +13,8 @@ The panel on the right is the main control panel.
 Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
 and "Add shapes" panel loads point clouds and meshes (shapes). 
 
-Once some 3D data is loaded, check how to use [[Display and navigation]]. 
+Once some 3D data is loaded, it should appear in the "All objects" tree view.  
+Now it is a good time to check how to use [[Display and navigation]]. 
   
 For more info on volumetric data rendering,   
 please refer to [[Volumes rendering]].   
