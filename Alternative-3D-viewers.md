@@ -1,3 +1,5 @@
+The (not-complete) list of open-source tools to visualize volumes and shapes:    
+
 FIJI:
 - [sciview](https://github.com/scenerygraphics/sciview)
 - [3D Viewer](https://imagej.net/plugins/3d-viewer/)
