@@ -14,8 +14,8 @@ performs clipping, 3D transforms, and supports timelapse data.
 
 **Manuals**
 * **[[Display and naigation]]**
-* **[[Loading volumetric data]]**
-* **[[Loading point clouds]]**
-* **[[Loading meshes]]**
+* **[[Load volumetric data]]**
+* **[[Load point clouds]]**
+* **[[Load meshes]]**
 
 <br />
