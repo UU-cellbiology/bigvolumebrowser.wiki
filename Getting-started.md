@@ -13,8 +13,14 @@ The panel on the right is the main control panel.
 Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
 and "Add shapes" panel loads point clouds and meshes (shapes). 
 
+> **NB:** As with everything 3D, the BVB uses a GPU to render things.  
+> The amount of loaded data (volumes/shapes) that it can handle  
+> will depend on the GPU card memory. So for "heavy load duty" applications  
+> a card with a large amount of GPU memory is recommended.  
+
 Once some 3D data is loaded, it should appear in the "All objects" tree view.  
 Now it is a good time to check how to use [[Display and navigation]]. 
+Then we advise going through the [[Selecting and modifying objects]] concept.
   
 For more info on volumetric data rendering,   
 please refer to [[Volumes rendering]].   
