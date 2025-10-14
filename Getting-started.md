@@ -21,3 +21,5 @@ please refer to [[Volumes rendering]].
 Geometric data appearance can be tweaked in [[Shapes rendering]].  
 
 Both sources and shapes can be clipped and transformed.   
+
+Good luck with your data exploration!
