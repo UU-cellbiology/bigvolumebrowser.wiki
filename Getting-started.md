@@ -1,0 +1,23 @@
+After installation, a new menu _Plugins-> BigVolumeBrowser X.X.X_ should appear in your Fiji.  
+You can also start typing its name in the FIJI's [Search bar](https://imagej.net/learn/#the-search-bar).  
+
+Once you run it, a new BVB window should appear.  
+
+
+<img width="423" height="340" alt="BVB_window_overview" src="https://github.com/user-attachments/assets/bf39c491-9507-44fc-aec0-673bbcbb289c" />   
+
+The larger left panel is the 3D canvas, which should show  
+some random animation (it can be switched off in [[View settings]]).  
+The panel on the right is the main control panel.  
+
+Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
+and "Add shapes" panel loads point clouds and meshes (shapes). 
+
+Once some 3D data is loaded, check how to use [[Display and navigation]]. 
+  
+For more info on volumetric data rendering,   
+please refer to [[Volumes rendering]].   
+
+Geometric data appearance can be tweaked in [[Shapes rendering]].  
+
+Both sources and shapes can be clipped and transformed.   
