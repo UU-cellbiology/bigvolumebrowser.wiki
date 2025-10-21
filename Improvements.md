@@ -12,6 +12,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - add shear to objects;
 - auto-transform LLS datasets;
 - add "Grid" panel to arrange objects in a grid pattern;
+- make "manual transform" mode for the clipping box?;
 
 ### low priority
 
