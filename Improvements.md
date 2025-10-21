@@ -1,4 +1,4 @@
-This is the map for the future features/bugfixes/improvements
+This is the approximate roadmap for the future new features/bugfixes/improvements
 
 ### high priority
 
