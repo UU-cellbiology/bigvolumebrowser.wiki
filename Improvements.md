@@ -5,11 +5,13 @@ This is the map for the future features/bugfixes/improvements
 - adding animation function/panel;
 - make BVB work with an arbitrary number of sources;
 - make high-quality render mode for volumes (fixed raytracing step);
+- add "Navigation" panel, rotating view around axes at specified angle + positioning;
 
 ### middle priority
 
 - add shear to objects;
 - auto-transform LLS datasets;
+- add "Grid" panel to arrange objects in a grid pattern;
 
 ### low priority
 
