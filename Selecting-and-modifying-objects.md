@@ -1,0 +1,39 @@
+To change the properties of the loaded objects (volumes and shapes),   
+first they need to be selected.   
+
+You can select one or multiple objects using   
+either "Sources", "Shapes", "All objects" panels   
+or using 3D rendering canvas.
+
+### Selecting using panels 
+
+Loaded volumes appear in the "Sources" panel.  
+Loaded volumes appear in the "Shapes" panel.  
+All loaded objects are shown in the "All objects" panel (surprise!).  
+
+You can select objects in these panels using **`Left Mouse button`**.    
+**`⇧ Shift`** + **`Left Mouse button`** adds object to selection.   
+**`⌃ Ctrl`** + **`Left Mouse button`** toggles object selection.   
+
+The important thing is that the selections are synchronized,   
+so if you selected something in "Sources" (or "Shapes"),   
+it would also become selected in "All objects"   
+and vice versa.   
+
+Clicking **`Right Mouse button`** removes all selections  
+(on each of the three panels independently).  
+
+### Selecting using 3D canvas   
+You can select an object rendered on the 3D canvas   
+by positioning the mouse cursor on top of it and pressing shortcut **`E`**.  
+It will select a single object.   
+**`⇧ Shift`** + **`E`** adds object to selection.  
+**`⌃ Ctrl`** + **`E`** toggles object selection.   
+
+If there are multiple objects positioned along   
+the mouse click ray in 3D space, **`E`** will select the closest to the camera.  
+The same applies to **`⌃ Ctrl`** + **`E`**, which toggles the selection of the closest object.   
+**`⇧ Shift`** + **`E`** is going to add (again) the closest to the camera   
+object _that is not currently selected_.    
+If you "click" shortcut **`E`** in an empty space,  
+the selection is going to be cleared.   
