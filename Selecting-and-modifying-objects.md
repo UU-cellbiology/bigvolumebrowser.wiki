@@ -36,7 +36,7 @@ It will select a single object.
 **`⇧ Shift`** + **`E`** adds object to selection.  
 **`⌃ Ctrl`** + **`E`** toggles object selection. 
 
-![selection_canvas2](https://github.com/user-attachments/assets/8d2a5de1-fcc3-4fa8-baae-d09d3c011430)
+![selection_canvas3D](https://github.com/user-attachments/assets/f2d0debf-387c-4c37-8f59-f0392c0b6568)
 
 
 If there are multiple objects positioned along   
