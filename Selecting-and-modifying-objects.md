@@ -3,7 +3,10 @@ first they need to be selected.
 
 You can select one or multiple objects using   
 either "Sources", "Shapes", "All objects" panels   
-or using 3D rendering canvas.
+or using 3D rendering canvas.  
+
+If the display of bounding boxes is activated,   
+selected objects become highlighted.
 
 ### Selecting using panels 
 
@@ -14,6 +17,9 @@ All loaded objects are shown in the "All objects" panel (surprise!).
 You can select objects in these panels using **`Left Mouse button`**.    
 **`⇧ Shift`** + **`Left Mouse button`** adds object to selection.   
 **`⌃ Ctrl`** + **`Left Mouse button`** toggles object selection.   
+
+![selection_panels](https://github.com/user-attachments/assets/dc4e8226-01ae-45da-b2d8-09daf79dfb7d)
+
 
 The important thing is that the selections are synchronized,   
 so if you selected something in "Sources" (or "Shapes"),   
@@ -28,7 +34,10 @@ You can select an object rendered on the 3D canvas
 by positioning the mouse cursor on top of it and pressing shortcut **`E`**.  
 It will select a single object.   
 **`⇧ Shift`** + **`E`** adds object to selection.  
-**`⌃ Ctrl`** + **`E`** toggles object selection.   
+**`⌃ Ctrl`** + **`E`** toggles object selection. 
+
+![selection_canvas2](https://github.com/user-attachments/assets/8d2a5de1-fcc3-4fa8-baae-d09d3c011430)
+
 
 If there are multiple objects positioned along   
 the mouse click ray in 3D space, **`E`** will select the closest to the camera.  
