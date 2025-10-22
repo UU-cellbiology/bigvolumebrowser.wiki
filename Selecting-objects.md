@@ -7,7 +7,7 @@ or using 3D rendering canvas.
 
 If the display of bounding boxes is activated,   
 selected objects become highlighted.  
-Once selected, you can quickly [focus on them](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Display-and-navigation#centering-view-on-selected-objects).
+Once selected, you can quickly [focus on them](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#centering-view-on-selected-objects).
 
 ### Selecting using panels 
 
