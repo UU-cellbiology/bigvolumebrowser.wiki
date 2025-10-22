@@ -6,6 +6,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - make BVB work with an arbitrary number of sources;
 - make high-quality render mode for volumes (fixed raytracing step);
 - add "Navigation" panel, rotating view around axes at specified angle + positioning;
+- add option to remove (delete) object;
 
 ### middle priority
 
@@ -13,6 +14,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - auto-transform LLS datasets;
 - add "Grid" panel to arrange objects in a grid pattern;
 - make "manual transform" mode for the clipping box?;
+- MoBIE integration;
 
 ### low priority
 
