@@ -2,9 +2,10 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 
 ### high priority
 
-- adding animation function/panel;
 - make BVB work with an arbitrary number of sources;
+- add support of 32-bit images;
 - make high-quality render mode for volumes (fixed raytracing step);
+- adding animation function/panel;
 - add "Navigation" panel, rotating view around axes at specified angle + positioning;
 - add option to remove (delete) object;
 
