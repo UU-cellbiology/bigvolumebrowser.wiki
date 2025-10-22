@@ -6,7 +6,8 @@ either "Sources", "Shapes", "All objects" panels
 or using 3D rendering canvas.  
 
 If the display of bounding boxes is activated,   
-selected objects become highlighted.
+selected objects become highlighted. 
+Once selected, you can [focus on them](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Display-and-navigation#centering-view-on-selected-objects).
 
 ### Selecting using panels 
 
