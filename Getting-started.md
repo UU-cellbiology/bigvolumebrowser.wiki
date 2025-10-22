@@ -19,8 +19,8 @@ and "Add shapes" panel loads point clouds and meshes (shapes).
 > a card with a large amount of GPU memory is recommended.  
 
 Once some 3D data is loaded, it should appear in the "All objects" tree view.  
-Now it is a good time to check how to use [[Display and navigation]].  
-Then we advise going through the [[Selecting and modifying objects]] concept.
+Now it is a good time to check how to use [[Navigation]].  
+Then we advise going through the [[Selecting objects]] and [[Modifying objects]] concepts.
   
 For more info on volumetric data rendering,   
 please refer to [[Volumes rendering]].   
