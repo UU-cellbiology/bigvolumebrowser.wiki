@@ -29,6 +29,7 @@ BVB will "focus" on the currently selected objects
 
 
 If no objects are selected, it will focus on all visible objects.  
+If an object is clipped, it will focus only on its visible part.   
 
 ### Bookmarks
 
