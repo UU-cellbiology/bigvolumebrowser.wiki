@@ -8,7 +8,10 @@ Once you run it, a new BVB window should appear.
 
 The larger left panel is the 3D canvas, which should show  
 some random animation (it can be switched off in [[View settings]]).  
-The panel on the right is the main control panel.  
+The panel on the right is the main control panel (cards panel).  
+It has many subpanels (cards) that could be collapsed or opened.    
+To hide cards panel, use shortcut **`⌃ Ctrl`** + **`P`**,    
+to show it, just **`P`**.   
 
 Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
 and "Add shapes" panel loads point clouds and meshes (shapes). 
