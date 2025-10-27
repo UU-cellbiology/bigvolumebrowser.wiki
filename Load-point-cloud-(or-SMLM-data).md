@@ -58,7 +58,8 @@ Later, after loading the data, you can map point colors or opacity to it.
 Once you press **OK**, a new small dialog will appear:   
 <img width="200" height="198" alt="pointcloud_spot_render" src="https://github.com/user-attachments/assets/f1a60a48-198b-449b-ba87-43cc26552d8c" />  
 
-It allows setting particle cloud (spots) rendering parameters (which could be adjusted later).   
+It allows setting particle cloud (spots) rendering parameters (which could be adjusted later).  
+**Spot size** field will appear only if no data on size was assigned.  
 
 Additionally, if **Data cleanup** checkbox is selected,   
 a mild filtering can be performed (see below).   
