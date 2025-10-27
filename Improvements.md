@@ -17,6 +17,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - add "Grid" panel to arrange objects in a grid pattern;
 - make "manual transform" mode for the clipping box?;
 - MoBIE integration;
+- loading of TrackMate XML;
 
 ### low priority
 
