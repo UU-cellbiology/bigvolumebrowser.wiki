@@ -1,5 +1,5 @@
-Loading point cloud/[SMLM](https://en.wikipedia.org/wiki/Photoactivated_localization_microscopy) data happens via the 
-<img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" />
+Loading point cloud/[SMLM](https://en.wikipedia.org/wiki/Photoactivated_localization_microscopy) data happens  
+via the <img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" />
 button  
 on the "Add shapes" card panel.  
 
