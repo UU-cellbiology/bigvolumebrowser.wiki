@@ -7,8 +7,8 @@ Depending on the data type, you can use buttons:
 
 Right now, only 8-bit and 16-bit images are supported. 
 
-If the loading is successful, a new corresponding entry should appear  
-in the "Sources" and "All objects" panels.   
+If the loading is successful, a new render should appear on the 3D canvas 
+and a corresponding new entry in the "Sources" and "All objects" panels.   
 
 In the case of multi-channel data, each channel is treated   
 as a separate source/object.   
