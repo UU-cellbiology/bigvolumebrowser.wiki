@@ -64,9 +64,9 @@ a mild filtering can be performed (see below).
 
 ### Import time data 
 
-Let's start from the fact that, in general, the BVB plugin's   
-(as BDV and BVV that it is based on)  
-time axis can only take 0 and positive integer values.   
+By design, in the current implementation of the BVB plugin   
+(as well as in BDV and BVV, it is based on)  
+the timepoints can only take 0 and positive integer values.   
 
 So the column with time data will be parsed/imported in a very specific way.   
 Basically, BVB will calculate all unique values   
