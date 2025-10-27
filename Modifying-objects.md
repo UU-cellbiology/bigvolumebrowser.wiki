@@ -23,7 +23,7 @@ highlighted as "inconsistent" (with a background of reddish color).
 If they are the same, the element will keep its regular appearance.  
 
 Now, if this "inconsistent" property is changed using GUI,  
-the change will be applied to all selected objects   
+the change and new value will be applied to all selected objects   
 (making the value of the property "consistent").   
 
 Let's consider this on a simple example of three meshes of Stanford bunnies.  
