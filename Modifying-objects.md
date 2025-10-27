@@ -22,7 +22,7 @@ properties and if they are different, this element will be
 highlighted as "inconsistent" (with a background of reddish color).   
 If they are the same, the element will keep its regular appearance.  
 
-No, if this "inconsistent" property is changed using GUI,  
+Now, if this "inconsistent" property is changed using GUI,  
 the change will be applied to all selected objects   
 (making the value of the property "consistent").   
 
