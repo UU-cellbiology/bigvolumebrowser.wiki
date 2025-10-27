@@ -4,7 +4,7 @@ via the <img width="44" height="44" alt="button_pointcloud" src="https://github.
 It shows the wizard window that helps to import text data:   
 <img width="719" height="358" alt="pointcloud_import_ini" src="https://github.com/user-attachments/assets/3405347c-988e-4fe3-95ed-6f6a57fcc5c0" />  
 
-First, you would need to select the imported text file   
+First, you would need to select the location of the imported text file   
 using **Select file...** button at the top-right.   
 
 The wizard will analyze the file and show the current parsing 
