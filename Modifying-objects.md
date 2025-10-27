@@ -55,7 +55,7 @@ other transform parameters, clipping, object appearance, etc.
 
 It must be added that in the case of sliders with a bounded range  
 (in the example above, located on its right side),   
-the values of bounds are also taken into account when   
+the min max range bounds values are also taken into account when   
 the "consistency" status is decided.   
 
 
