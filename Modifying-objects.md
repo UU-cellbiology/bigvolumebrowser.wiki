@@ -3,7 +3,7 @@ simultaneously modify properties (or parameters) of [multiple selected objects](
 
 All objects in BVB (volume sources and shapes) have some properties   
 that are: 
-- specific for their own type (LUT for volumes, surface type for meshes);
+- specific for their own type (LUT for volumes, surface type for meshes, etc);
 - common for all objects (transform, clipping).  
 
 First, depending on what kind of objects are selected,   
