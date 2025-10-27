@@ -13,6 +13,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 ### middle priority
 
 - add shear to objects;
+- add "flip axis" transform;
 - auto-transform LLS datasets;
 - add "Grid" panel to arrange objects in a grid pattern;
 - make "manual transform" mode for the clipping box?;
