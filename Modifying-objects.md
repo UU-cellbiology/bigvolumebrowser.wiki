@@ -53,10 +53,10 @@ resulting in aligning them all along Y axis
 This kind of logic is applied to all GUI elements:  
 other transform parameters, clipping, object appearance, etc.    
 
-It must be added, that in the case of sliders with a bounded range  
+It must be added that in the case of sliders with a bounded range  
 (in the example above, located on its right side),   
 the values of bounds are also taken into account when   
-making for "consistency" is decided.   
+the "consistency" status is decided.   
 
 
 
