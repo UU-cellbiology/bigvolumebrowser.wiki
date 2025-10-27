@@ -1,6 +1,6 @@
 BVB supports loading 3D meshes in several file formats.   
 For a start, click 
-<img width="54" height="54" alt="button_load_meshes" src="https://github.com/user-attachments/assets/966e316e-142d-43cc-ae71-008c550b4186" />
+<img width="44" height="44" alt="button_load_meshes" src="https://github.com/user-attachments/assets/966e316e-142d-43cc-ae71-008c550b4186" />
  button in the "Add shapes" subpanel/card.   
 
 Supported formats:
