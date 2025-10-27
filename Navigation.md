@@ -14,7 +14,7 @@ It is helpful to study navigation shortcuts to browse datasets easily.
 Since left/right mouse buttons are reserved for navigation,  
 an additional functionality is implemented by positioning the mouse pointer  
 to a desired space of the viewer and pressing specific keyboard buttons  
-(so they serve as "extra" mouse buttons). See [[Selecting objects]] as an example.
+(so they serve as "extra" mouse buttons). See [Selecting objects on canvas](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects#selecting-using-3d-canvas) page as an example.
 
 The 3D view can be a little bit overwhelming compared to a single-slice view,  
 but there are extra tools available to make navigation easier (see below).  
