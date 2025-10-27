@@ -1,7 +1,5 @@
 Loading point cloud/[SMLM](https://en.wikipedia.org/wiki/Photoactivated_localization_microscopy) data happens  
-via the <img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" />
-button  
-on the "Add shapes" card panel.  
+via the <img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" /> button on the "Add shapes" card panel.  
 
 It shows the wizard window that helps to import text data:   
 <img width="719" height="358" alt="pointcloud_import_ini" src="https://github.com/user-attachments/assets/3405347c-988e-4fe3-95ed-6f6a57fcc5c0" />  
