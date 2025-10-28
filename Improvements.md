@@ -16,6 +16,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - add "flip axis" transform;
 - auto-transform LLS datasets;
 - add "Grid" panel to arrange objects in a grid pattern;
+- add "dragging a rectangle" to select objects on 3D canvas option;
 - make "manual transform" mode for the clipping box?;
 - MoBIE integration;
 - loading of TrackMate XML;
