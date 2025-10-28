@@ -160,9 +160,9 @@ Unless you work with intentionally discrete data,
 for example, volumetric segmentation masks.  
 In this type of data "intensities" of voxels 
 in a detected subvolume shape/object are all equal   
-to the "table" number of a detected object.   
-In this case, trilinear interpolation will blur the boundaries of each mask,   
-resulting in a weird render, see below.    
+to the "table" integer number of a detected object.   
+In this case, trilinear interpolation will blur (interpolate)    
+the boundaries of each mask, resulting in a weird render, see below.    
 
 <img width="611" height="307" alt="segmentation_interpolation" src="https://github.com/user-attachments/assets/f687c3ba-a9c6-43eb-aede-567cc1fe1ee6" />  
 
