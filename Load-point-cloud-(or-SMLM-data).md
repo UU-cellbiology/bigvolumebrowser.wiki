@@ -1,14 +1,14 @@
-Loading point cloud/[SMLM](https://en.wikipedia.org/wiki/Photoactivated_localization_microscopy) data happens  
-via the <img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" /> button on the "Add shapes" card panel.  
+Loading point cloud/[SMLM](https://en.wikipedia.org/wiki/Photoactivated_localization_microscopy) data happens via the <img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" /> button   
+on the "Add shapes" card panel.  
 
-It shows the wizard window that helps to import text data:   
+It starts the wizard window that helps to import text data:   
 <img width="719" height="358" alt="pointcloud_import_ini" src="https://github.com/user-attachments/assets/3405347c-988e-4fe3-95ed-6f6a57fcc5c0" />  
 
 First, you would need to select the location of the imported text file   
 using **Select file...** button at the top-right.   
 
-The wizard will analyze the file and show the current parsing 
-result in the status string below the filename   
+The wizard will analyze/parse the provided file and show the result  
+in the status string below the filename   
 and update the "table preview" at the lower part of the window.   
 
 In the beginning, the button **OK** is deactivated, which means   
@@ -31,10 +31,13 @@ In case the text file has a first header row, mark **Has header?** checkbox
 (column names will be parsed and table view updated).    
 
 In the **Coords** row select columns containing **X**, **Y**, **Z** and **T** (time).  
-For the time column, check below "Import time data" paragraph.   
+For the time column, check below **Import time data** paragraph.   
 If you do not have time, just keep the value at "NA".   
 The same with XYZ, in principle, only 2 coordinates are required   
 (the missing coordinate values will become zeros).    
+
+You can map the same text file columns to different parameters,   
+it is not forbidden (but wizard should give a warning in the status line).   
 
 The drop-down selection **Units** offers three choices (milli, micro, nano).   
 It is assumed that the default BVB world coordinates are in "micro" units.   
@@ -49,6 +52,7 @@ using the corresponding **SizeX/Y/Z** drop-down menus.
 You can also specify what kind of point size is provided   
 in the **Size is** combo box. The choice of "radius" will multiply   
 imported values by 2.0, the "SD" by 6.0, while "diameter" keeps it unchanged.  
+The point size is assumed to be in the same units as coordinates.   
 
 The last drop-down option is **Property**, it can be any numerical value.  
 Later, after loading the data, you can map point colors or opacity to it.   
@@ -60,13 +64,22 @@ It allows setting particle cloud (spots) rendering parameters (which could be ad
 **Spot size** field will appear only if no data on size was assigned.  
 
 Additionally, if **Data cleanup** checkbox is selected,   
-a mild filtering can be performed (see below).   
+a mild filtering can be performed (see below). 
+
+Once the parsing starts, its progress is displayed   
+in the FIJI's progress bar.   
+
+If any of the parsed columns have _NaN_ (Not-A-Number)    
+or _Infinity_ values, this spot will be skipped.   
+
+Once loaded, spots rendering can be adjusted   
+in the [[Spots rendering]]  
 
 ### Import time data 
 
 By design, in the current implementation of the BVB plugin   
 (as well as in BDV and BVV, it is based on)  
-the timepoints can only take 0 and positive integer values.   
+the timepoints can be only zero or positive integer values.   
 
 So the column with time data will be parsed/imported in a very specific way.   
 Basically, BVB will calculate all unique values   
@@ -93,12 +106,31 @@ spot3   2
 spot4   2
 spot5   3
 ``` 
-At the moment, it is a working compromise,  
+At the moment, it is a working compromise covering a relatively large number of user cases,  
 but feel free to reach out if you have other ideas.  
 
-###  Data cleanup
+### Data cleanup
 
+The general idea behind this function is to be able    
+to load "dirty" data, cleaning it up inside the plugin.   
+By "dirty" I mean an output from some SMLM plugins, for example,   
+when you have some amount of ridiculous outlier values.  
 
+The "cleanup" allows for filtering out lower and higher percentiles   
+in each of the selected imported parameters (columns).   
 
+If activated, another extra dialog appears during import:   
+<img width="220" height="206" alt="cleanup dialog" src="https://github.com/user-attachments/assets/2c594896-c5d8-4483-90c5-0439fc0b1dcb" />
+
+Here, you can choose which parameters to filter   
+and what would be the cut-off percentile values.   
+
+It is recommended to save the filtered output,   
+so you do not have to do it again (since filtering   
+of large datasets can take some time).    
+
+Of course, you can always code your own much better    
+filtering routine in any language, 
+but this one is quick and hopefully useful.   
    
 
