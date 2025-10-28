@@ -17,7 +17,7 @@ At the current moment, BVB can load and work only with 6-10 sources simultaneous
 The exact amount is defined by your GPU. But this limit should be [fixed soon](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements#high-priority).   
 
 To see how one can adjust volume appearance/rendering,   
-please refer to [[Volumes rendering]] page.
+please refer to [[Sources (volumes) render] page.
 
 ## Loading large files
 
