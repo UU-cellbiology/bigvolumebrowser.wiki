@@ -14,7 +14,7 @@ To hide cards panel, use shortcut **`⌃ Ctrl`** + **`P`**,
 to show it, just **`P`**.   
 
 Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
-and "Add shapes" panel loads [[point clouds]](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)) and [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) (shapes). 
+and "Add shapes" panel loads [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)) and [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) (shapes). 
 
 > **NB:** As with everything 3D, the BVB uses a GPU to render things.  
 > The amount of loaded data (volumes/shapes) that it can handle  
