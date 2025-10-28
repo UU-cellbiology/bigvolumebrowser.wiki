@@ -6,7 +6,7 @@ This is a [FIJI](https://fiji.sc/) plugin for 3D exploration of multiple large d
 
 BVB can load and show multiple volumetric microscopy datasets, SMLM data and  
 geometric shapes (point clouds and meshes) in different rendering modes,  
-performs clipping, 3D transforms, and supports timelapse data.   
+performs clipping, performs arbitrary 3D transforms of objects, and supports timelapse data.   
 
 **Begin with:**
 * **[[How to install plugin]]**
