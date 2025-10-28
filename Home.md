@@ -17,4 +17,7 @@ performs clipping, performs arbitrary 3D transforms of objects, and supports tim
 * **Load [volumetric data](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data)** / **[meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes)** / **[point cloud (SMLM data)](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data))**
 * **[[Selecting objects]]**
 * **[Volumes render](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Sources-(volumes)-render)**
-<br />
+<br /> 
+
+What's next? See the development [roadmap](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements).  
+Want to contribute? Submit a PR.
