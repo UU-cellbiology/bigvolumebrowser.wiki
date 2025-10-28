@@ -19,7 +19,13 @@ performs clipping, performs arbitrary 3D transforms of objects, and supports tim
 * **[Volumes render](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Sources-(volumes)-render)**
 <br /> 
 
-Not happy with it? Something is missing? Consider [alternative open-source tools for 3D viewing](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Alternative-3D-viewers).    
+**Questions with answers**   
+
 What's next here? See the development [roadmap](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements).  
+
 Want to contribute? Submit a [PR](https://en.wikipedia.org/wiki/Fork_and_pull_model). Or create an [issue](https://github.com/UU-cellbiology/bigvolumebrowser/issues).  
-Wanna see live progress on development? Check [this feed](https://bsky.app/hashtag/bigvolumebrowser). 
+
+Wanna see live progress on development? Check [this feed](https://bsky.app/hashtag/bigvolumebrowser).   
+
+Not happy with it? Something is fundamentally wrong?  
+Consider [alternative open-source tools for 3D viewing](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Alternative-3D-viewers).   
