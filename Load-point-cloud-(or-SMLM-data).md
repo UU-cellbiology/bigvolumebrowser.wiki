@@ -99,7 +99,7 @@ spot5   0.4
 
 it will be loaded as 
 ```md
-        TimePoint
+        BVB TimePoint
 spot1   0
 spot2   1
 spot3   2
