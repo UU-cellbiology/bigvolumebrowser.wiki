@@ -20,4 +20,4 @@ performs clipping, performs arbitrary 3D transforms of objects, and supports tim
 <br /> 
 
 What's next? See the development [roadmap](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements).  
-Want to contribute? Submit a PR.
+Want to contribute? Submit a [PR](https://en.wikipedia.org/wiki/Fork_and_pull_model). Or create an [issue](https://github.com/UU-cellbiology/bigvolumebrowser/issues).
