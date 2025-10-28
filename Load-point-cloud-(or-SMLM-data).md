@@ -72,8 +72,8 @@ in the FIJI's progress bar.
 If any of the parsed columns have _NaN_ (Not-A-Number)    
 or _Infinity_ values, this spot will be skipped.   
 
-Once loaded, spots rendering can be adjusted   
-in the [[Spots rendering]]  
+Once loaded, spots will appear in the "Shapes" and "All objects" card panels.   
+The render parameters can be adjusted in the [[Shapes render]] panel.   
 
 ### Import time data 
 
