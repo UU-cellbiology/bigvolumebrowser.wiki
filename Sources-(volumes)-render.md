@@ -146,7 +146,7 @@ It can be found in the "Sources render" card panel,
 two buttons under the "Voxels" caption.    
 They represent two options: nearest-neighbor and trilinear interpolation.   
 If you zoom in to a level of individual voxels, you will see   
-that the nearest-neighbor render is pixelated, while the trilinear is much smoother.   
+that the trilinear render is smooth, while the nearest-neighbor is pixelated.   
 
 <img width="633" height="231" alt="intensity interpolation" src="https://github.com/user-attachments/assets/567cdaaa-9143-436b-913c-d5b85d786f42" />
 
