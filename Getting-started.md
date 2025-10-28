@@ -26,9 +26,9 @@ Now it is a good time to check how to use [[Navigation]].
 Then we advise going through the [[Selecting objects]] and [[Modifying objects]] concepts.
   
 For more info on volumetric data rendering,   
-please refer to [[Volumes rendering]].   
+please refer to [[Sources (volumes) render]].   
 
-Geometric data appearance can be tweaked in [[Shapes rendering]].  
+Geometric data appearance can be tweaked in [[Shapes render]].  
 
 Both sources and shapes can be clipped and transformed.   
 
