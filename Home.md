@@ -1,7 +1,7 @@
 **Welcome to the BigVolumeBrowser (BVB) wiki!**
 
 
-This is a [FIJI](https://fiji.sc/) plugin 3D exploration of multiple large datasets and shapes  
+This is a [FIJI](https://fiji.sc/) plugin for 3D exploration of multiple large datasets and shapes  
 (using [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) for visualization). 
 
 BVB can load and show multiple volumetric microscopy datasets, SMLM data and  
