@@ -18,4 +18,6 @@ and exported to one of the supported above.
 For WRL format containing Imaris segmentations, it is possible   
 to group meshes of the same color (channel) into one object (in the follow-up dialog).  
 
+Loaded meshes will appear in the "Shapes" and "All objects" card panels.    
+
 The appearance of meshes can be configured in [[???]].
