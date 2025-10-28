@@ -168,7 +168,6 @@ resulting in a weird render, see below.
 
 Usually, segmentation volumetric data is best   
 observed in the "Volumetric" mode with some "random" colors LUT   
-(like [Glasbey](https://imagej.net/plugins/glasbey))   
-and **α** slinder range set to [0, 1].  
+(like [Glasbey](https://imagej.net/plugins/glasbey))  and **α** slinder range set to [0, 1].  
 
 
