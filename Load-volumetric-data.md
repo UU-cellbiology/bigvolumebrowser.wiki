@@ -15,7 +15,7 @@ as a separate source/object.
 
 In the case of timelapse data, a time slider should appear   
 at the bottom of 3D canvas. Timepoints can be changed    
-using shortcuts **`N`** and **`M`**.
+using shortcuts **`N`** and **`M`** (or **`[`** and **`]`**) .
 
 At the current moment, BVB can load and work only with 6-10 sources simultaneously.   
 The exact amount is defined by your GPU. But this limit should be [fixed soon](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements#high-priority).   
