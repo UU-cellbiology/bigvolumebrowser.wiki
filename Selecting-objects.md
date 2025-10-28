@@ -30,6 +30,8 @@ and vice versa.
 Clicking **`Right Mouse button`** removes all selections  
 (on each of the three panels independently).  
 
+**`⌃ Ctrl`** + **`A`** selects all objects.  
+
 ### Selecting using 3D canvas   
 You can select an object rendered on the 3D canvas   
 by positioning the mouse cursor on top of it and pressing shortcut **`E`**.  
