@@ -19,8 +19,8 @@ to handle transparent object. You can switch between them
 using the combo box located in the "Shapes render" card panel,   
 at the "General tab", called "Transparency".   
 The modes are:
-1) Weight OIT (i.e., [weighted order independent transparency](https://jcgt.org/published/0002/02/09/))
-2) Alpha OVER (i.e., [alpha-blending](https://en.wikipedia.org/wiki/Alpha_compositing) depending on the render order).  
+1) **Weight OIT** (i.e., [weighted order independent transparency](https://jcgt.org/published/0002/02/09/))
+2) **Alpha OVER** (i.e., [alpha-blending](https://en.wikipedia.org/wiki/Alpha_compositing) depending on the render order).  
 
 In short, "Weight OIT" produces an effect close   
 to the true transparency and is independent of the render order/sequence.  
@@ -41,7 +41,12 @@ And here is the same scene in the "Alpha OVER" mode.
 
 The picture on the left corresponds to the case when   
 the green spots are rendered first (so they are higher in the list).   
-In the right picture, the red spots are rendered first.  
+In the right picture, the red spots are rendered first.   
+So the spots that are rendered later basically   
+use "[alpha compositing](https://en.wikipedia.org/wiki/Alpha_compositing)" **over** operator on top of the already drawn.    
+
+Why keep "Alpha OVER" at all, you may ask?   
+I don't know, maybe for some applications it can be handy.   
 
 Those are the practical differences.   
 
