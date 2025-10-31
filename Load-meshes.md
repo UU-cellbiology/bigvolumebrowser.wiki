@@ -18,6 +18,10 @@ and exported to one of the supported above.
 For WRL format containing Imaris segmentations, it is possible   
 to group meshes of the same color (channel) into one object (in the follow-up dialog).  
 
+Since glTF format contains not only meshes, but also their   
+transforms, they would be automatically loaded and applied to the meshes.   
+Later, they can be tweaked in [[Transform objects]].
+
 Loaded meshes will appear in the "Shapes" and "All objects" card panels.    
 
-The appearance of meshes can be configured in [[???]].
+The appearance of meshes can be configured in [[Mesh render]].
