@@ -52,7 +52,7 @@ It allows adjusting the overall spots' transparency/opacity.
 
 ## Rendering SMLM data    
 
-A couple of advice on setting up SMLM data render.   
+Some advice on setting up SMLM data render.   
 When you are [importing localizations](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)), make sure  
 that you've set up **Units** and **Size is** fields properly.  
 
