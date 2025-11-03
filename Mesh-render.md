@@ -3,15 +3,19 @@ Depending on the file type/source, [loaded meshes](https://github.com/UU-cellbio
 Mesh render properties can be changed in the "Shapes render" card panel,   
 under the "Mesh" tab.    
 
-### Color 
-Mesh color can be changed using **Color** button   
-that will show the color selection dialog.  
-Notice, that in the same dialog, you can change the [transparency](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shapes-render#transparency)    
+### Color & Texture
+Mesh color can be changed using **Color** button,   
+which will show the color selection dialog.  
+Notice that in the same dialog, you can change the [transparency](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shapes-render#transparency)    
 (look for the **Alpha** slider in the RGB/CMYK tabs, for example).   
-Here the cyan mesh is transparent, while the magenta is not.    
+Here, the cyan mesh is transparent, while the magenta is not.    
 
 <img width="479" height="320" alt="mesh_transparent" src="https://github.com/user-attachments/assets/187f6735-c0ae-4707-aeba-74f42238fbc5" />
 
+If the loaded mesh has a texture associated with it,   
+the additional checkbox **Texture** specifies   
+if the texture will be used to assign color to the surface instead of a single color.   
+All the rendering settings below still apply to this mesh render.    
 
 ### Render type 
 
@@ -52,7 +56,7 @@ You can change them in the "General" tab of "Shape render"
 
 Defines how quickly the outline is decaying   
 for the "Silhouette" mesh surface mode.    
-Here shown ont the left value 0.5 and right is 2.0.
+Here shown on the left value 0.5 and right is 2.0.
 
 <img width="469" height="274" alt="mesh_sil_decay-1" src="https://github.com/user-attachments/assets/1106ff93-3468-42d3-ac98-6620f49c3cea" />
 
