@@ -2,7 +2,7 @@ This is a generic shapes render landing page.
 Its first purpose is to redirect you to pages  
 of two available shape types:
 
-* **[[Point cloud render]]**
+* **[[Point cloud (spots) render]]**
 * **[[Mesh render]]**  
 
 The second purpose is to describe the rendering of transparent objects.   
