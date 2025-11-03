@@ -28,7 +28,8 @@ By clicking on **Lookup table** icon, you can choose the LUT
 for the color mapping (among those installed in your FIJI).  
 The checkbox **Inv** inverts the order of the lookup table.   
 
-![spots_colorcode](https://github.com/user-attachments/assets/a8c419f4-1116-4df3-84c1-6100daef38e4)
+![spots_colorcode](https://github.com/user-attachments/assets/8454924a-9004-4d42-a727-00a837aa8f75)
+
 
 The range slider (with two knobs) defines the LUT mapping interval (range)  
 for each of the chosen parameters.   
