@@ -1,8 +1,4 @@
-Depending on the file type, [loaded meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) can contain surface texture or not.   
-
-At the current moment, the rendering of textured meshes cannot be modified,  
-but they still can be clipped and transformed (it is on the [TODO](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements) list).      
-Everything below applies to "colored" meshes (surface specified by color).   
+Depending on the file type/source, [loaded meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) can contain surface texture or not.   
 
 Mesh render properties can be changed in the "Shapes render" card panel,   
 under the "Mesh" tab.    
