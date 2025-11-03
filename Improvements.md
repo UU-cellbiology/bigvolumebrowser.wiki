@@ -28,4 +28,3 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - add annotations;
 - add "depth-of-field" rendering effect;
 - add mesh smooth normals rendering a-la [Paintera](https://github.com/saalfeldlab/paintera);
-- merge colored and textured meshes into a single class; 
