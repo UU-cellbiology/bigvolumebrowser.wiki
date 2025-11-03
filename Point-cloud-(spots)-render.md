@@ -77,18 +77,24 @@ To "tone it down" you can use the "Extra opacity coefficient" slider
 at the top of the "Opacity" tab. Or scale down all point sizes using   
 **Size scale** field in the "Shape" tab.  
 
-![spots_SMLM](https://github.com/user-attachments/assets/bf4c5272-2d9f-4fc2-b1a2-dc3473a2b9c0)
-
+![spots_SMLM](https://github.com/user-attachments/assets/bf4c5272-2d9f-4fc2-b1a2-dc3473a2b9c0)   
 
 ## Limitations    
 
-The maximum rendered diameter of an individual spot on the canvas,   
-in pixels, is limited/clamped to the OpenGL implementation of your GPU.   
+For the tested performance, it runs smoothly on a regular laptop    
+rendering a cloud of ~10 M points.   
+It is possible that larger datasets are going to need   
+optimization (send some data!).  
+
+The maximum rendered diameter of an individual spot on the 3D canvas   
+(in screen pixels) is limited/clamped to the OpenGL implementation of your GPU. 
+  
 Usually, it is somewhere around 60 pixels.   
 It manifests itself if you zoom in on some spot   
 and at some point, it stops becoming larger.  
 
-Hopefully it should be fixed in the future.  
+Usually, it is not a bottleneck, but if it is,
+please, file an [issue](https://github.com/UU-cellbiology/bigvolumebrowser/issues). 
 
 
 
