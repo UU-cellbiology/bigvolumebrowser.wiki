@@ -17,6 +17,9 @@ the additional checkbox **Texture** specifies
 if the texture will be used to assign color to the surface instead of a single color.   
 All the rendering settings below still apply to this mesh render.    
 
+<img width="468" height="232" alt="mesh_texture" src="https://github.com/user-attachments/assets/494e81b9-1018-40df-a9b7-da3cff24c769" />
+
+
 ### Render type 
 
 You can choose between "Points", rendering mesh vertices mode (left)   
