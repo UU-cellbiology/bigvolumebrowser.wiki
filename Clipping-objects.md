@@ -130,22 +130,22 @@ can give a feeling of what is possible.
 But once you get used to this concept of "same and different" parameters,   
 you may realize that it allows you to make a whole set of different combinations.   
 
-Let's give one more handy example.    
+Let's give one more example.    
 
 We [select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) two objects of the same size and position,   
 but for one of them, we will set the "Clipping" to "Out"   
 and another to "In".   
 The "Clipping" dropbox is "inconsistent" red, but it is fine.   
 
-If now we change the size or position of the common clipping box now,   
-we should see a "curtain" splitting two object views   
-at the boundary of the clipping box.   
+If we change the size or position of the common clipping box now,   
+we should see a visual "curtain" splitting two object clipped views   
+at its boundary.   
 
-Here is an example of how it will look like:
+This is how it will look:
 
 
-Now, in principle, the objects do not have to be   
-the same size, if they overlap, in "global" coordinates   
+The objects do not have to be the same size,   
+if they spatially overlap, in "global" coordinates   
 the clipping will produce the same result.   
 
 
