@@ -15,8 +15,10 @@ performs clipping, arbitrary 3D object transforms, and supports timelapse data.
 **Manuals**
 * **[[Navigation]]**
 * **Load [volumetric data](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data)** / **[meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes)** / **[point cloud (SMLM data)](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data))**
-* **[Selecting](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects), [modifying](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects) objects**
+* **[Select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects), [modify](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects) objects**
 * **Render [volumes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Sources-(volumes)-render), [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Mesh-render), [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Point-cloud-(spots)-render)**
+* **[Clip](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects), [transform](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects) objects**
+
 <br /> 
 
 **Questions with answers**   
