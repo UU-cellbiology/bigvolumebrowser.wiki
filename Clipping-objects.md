@@ -117,7 +117,38 @@ of each volume individually, to find the setting when they exactly overlap.
 But if we switch to the "global" system mode display and adjust/sync   
 clipping box parameters there, it becomes easy:   
 
-![clip_global](https://github.com/user-attachments/assets/0d8bbbd0-5d7f-49cd-9cd1-ae9288e92c60)
+![clip_global](https://github.com/user-attachments/assets/0d8bbbd0-5d7f-49cd-9cd1-ae9288e92c60)   
+
+## Other tricks
+
+In the beginning, it is relatively hard to wrap the head   
+around this kind of interface.   
+You have to keep in mind multiple things/object properties.   
+I hope just fiddling with it and watching the visual outcome  
+can give a feeling of what is possible.
+
+But once you get used to this concept of "same and different" parameters,   
+hopefully, you realize that it allows you to make a whole set of different combinations.   
+
+Let's give one more handy example.    
+
+We [select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) two objects of the same size and position,   
+but for one of them, we will set the "Clipping" to "Out"   
+and another to "In".   
+The "Clipping" dropbox is "inconsistent" red, but it is fine.   
+
+If now we change the size or position of the common clipping box now,   
+we should see a "curtain" splitting two object views   
+at the boundary of the clipping box.   
+
+Here is an example of how it will look like:
+
+
+Now, in principle, the objects do not have to be   
+the same size, if they overlap, in "global" coordinates   
+the clipping will produce the same result.   
+
+
 
 
  
