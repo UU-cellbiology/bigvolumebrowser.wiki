@@ -30,8 +30,7 @@ The checkbox **Inv** inverts the order of the lookup table.
 
 ![spots_colorcode](https://github.com/user-attachments/assets/8454924a-9004-4d42-a727-00a837aa8f75)
 
-
-The range slider (with two knobs) defines the LUT mapping interval (range)  
+The [range slider](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders) (with two knobs) defines the LUT mapping interval (range)  
 for each of the chosen parameters.   
 A (single knob) slider specifies a gamma correction factor to the mapping.   
 The button with red X <img width="38" height="38" alt="button_X_single" src="https://github.com/user-attachments/assets/d5dc0555-95b0-4d9a-8a88-8916ee8ffb5a" /> resets the range and gamma to default values.   
@@ -42,7 +41,7 @@ Similar to mapping a color to one of the spots' properties,
 you can independently map opacity.
 The **α mapping** dropbox defines the parameter,   
 the **Inv** checkbox inverts the mapping.   
-The range slider and gamma slider at the bottom   
+The [range slider](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders) and gamma slider at the bottom   
 define the mapping interval/range and gamma correction.    
 
 In addition, there is an extra slider at the top   
