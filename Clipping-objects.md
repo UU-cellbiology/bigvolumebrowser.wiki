@@ -88,8 +88,8 @@ the clipping box, but changes the values of the sliders.
 This is not so relevant if a single object is selected.  
 Or objects have the same position/size/scale.   
 
-But it becomes important in the case of multiple different selected objects,  
-since different outcomes happen during property [modifications](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects).   
+But it becomes important if multiple different objects are selected,  
+since joint property [modifications](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects) will produce different outcomes.   
 
 Let's consider a couple of examples.   
 
@@ -115,7 +115,7 @@ we would need to position and adjust each clipping box
 of each volume individually, to find the setting when they exactly overlap.    
 
 But if we switch to the "global" system mode display and adjust/sync   
-clipping box parameters there, it should be easy:   
+clipping box parameters there, it becomes easy:   
 
 ![clip_global](https://github.com/user-attachments/assets/0d8bbbd0-5d7f-49cd-9cd1-ae9288e92c60)
 
