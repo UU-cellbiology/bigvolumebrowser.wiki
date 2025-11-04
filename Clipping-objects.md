@@ -124,7 +124,7 @@ clipping box parameters there, it becomes easy:
 In the beginning, it is relatively hard to wrap the head   
 around this kind of interface.   
 You have to keep in mind multiple things/object properties.   
-Hopefullu, just fiddling with it and watching the visual outcome  
+Hopefully, just fiddling with it and watching the visual outcome  
 can give a feeling of what is possible.
 
 But once you get used to this concept of "same and different" parameters,   
