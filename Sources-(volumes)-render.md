@@ -12,10 +12,12 @@ First, let's [select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Se
 Now, we will roughly adjust the "Brightness & contrast" (or LUT mapping),   
 so we start to see some details of the volume.      
 It can be done either by
-1) Using the range slider at the bottom of the "Sources" tab (top red rectangle);   
+1) Using the [range slider](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders) at the bottom of the "Sources" tab (top red rectangle);   
 2) Or in a separate window dialog invoked by shortcut **`S`** (bottom rectangle); 
 
 <img width="734" height="388" alt="volume_adjust" src="https://github.com/user-attachments/assets/0e441e5b-70ce-4417-a097-29c196f93a9b" />
+
+The interface of those sliders can be a bit tricky, [check this page](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders).
 
 Both range sliders are synchronized; if you change one, the other one is changed too.   
 The difference is that the first one can be "common" for multiple selected sources   
