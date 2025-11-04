@@ -86,8 +86,9 @@ Toggling the "Coordinate system" button does not change
 the clipping box, but changes the values of the sliders.   
 
 This is not so relevant if a single object is selected.  
+Or objects have the same position/size/scale.   
 
-But it becomes important in the case of multiple selected objects,  
+But it becomes important in the case of multiple different selected objects,  
 since different outcomes happen during property [modifications](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects).   
 
 Let's consider a couple of examples.   
@@ -104,13 +105,16 @@ the values of "Range" become inconsistent (reddish).
 
 That makes sense, since one of the objects is shifted with respect to another,   
 so the "absolute" or "world" coordinates of the clipping box limits are different    
-(while local remain the same).   
+(while in local they remain the same).   
 
 But now imagine that we would want to clip some specific   
-area in the "world" space. If we stay in the "local" system,   
+area in the "world" space from both objects, and one of them is shifted. 
+
+If we stay in the "local" system,   
 we would need to position and adjust each clipping box   
 of each volume individually, to find the setting when they exactly overlap.    
-But if we switch to the "global" system and adjust/sync   
+
+But if we switch to the "global" system mode display and adjust/sync   
 clipping box parameters there, it should be easy:   
 
 ![clip_global](https://github.com/user-attachments/assets/0d8bbbd0-5d7f-49cd-9cd1-ae9288e92c60)
