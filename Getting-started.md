@@ -29,6 +29,6 @@ please refer to [[Sources (volumes) render]].
 
 Geometric data appearance can be tweaked in [[Shapes render]].  
 
-Both sources and shapes can be clipped and transformed.   
+Both sources and shapes can be [clipped](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and transformed.   
 
 Good luck with your data exploration!
