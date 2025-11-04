@@ -58,7 +58,25 @@ It must be added that in the case of sliders with a bounded range
 the min max range bounds values are also taken into account when   
 the "consistency" status is decided.   
 
+## Range and regular sliders
 
+Many parameters in BVB are modified using   
+range (with two knobs, min and max) or regular (single knob) sliders.  
+These sliders often have a bounded change range (small numbers  
+on the right side):   
+<img width="495" height="52" alt="slider_bounds" src="https://github.com/user-attachments/assets/6c16f59e-fc76-478a-ac24-74940e8d9531" />
+
+But using **`Right Mouse button`** click on these numbers,   
+you can call a pop-up dialog allowing you to change this bounded range.  
+Often, it is convenient to focus on a smaller range.
+
+![range_slider](https://github.com/user-attachments/assets/1f30bd59-b622-4c21-9c72-e3c1bf6ef2aa)
+
+Some extra tricks for the range slider (shown above).   
+If you click **`Left Mouse button`** on the middle bar between knobs and hold/drag,   
+you can move both min and max knob simultaneously.   
+Double-clicking on the bar sets both slider knobs to the bounds limits.   
+Double-clicking on the min or max knobs separately sets them to their corresponding limit.     
 
    
 
