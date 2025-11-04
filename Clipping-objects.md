@@ -124,11 +124,11 @@ clipping box parameters there, it becomes easy:
 In the beginning, it is relatively hard to wrap the head   
 around this kind of interface.   
 You have to keep in mind multiple things/object properties.   
-I hope just fiddling with it and watching the visual outcome  
+Hopefullu, just fiddling with it and watching the visual outcome  
 can give a feeling of what is possible.
 
 But once you get used to this concept of "same and different" parameters,   
-hopefully, you realize that it allows you to make a whole set of different combinations.   
+you may realize that it allows you to make a whole set of different combinations.   
 
 Let's give one more handy example.    
 
