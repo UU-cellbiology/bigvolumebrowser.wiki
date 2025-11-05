@@ -8,7 +8,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - adding animation function/panel;
 - add "Navigation" panel, rotating view around axes at specified angle + positioning;
 - add option to remove (delete) object;
-- change color of messages and volume info upon background color change;
+- change color volume info upon background color change;
 
 ### middle priority
 
