@@ -1,11 +1,11 @@
 To use this plugin, you would need to install the latest version of [FIJI](https://fiji.sc/) on your computer first (and update it).  
 BVB works both with Fiji-stable and Fiji-latest, just choose one for your OS.   
 
-**The recommended** way to install the plugin in FIJI is to add the update site (https://sites.imagej.net/BigVolumeBrowser/):
+**The recommended** way to install the plugin in FIJI is to add the `BigVolumeBrowser` update site:
 
 * go to Help -> Update and press "Manage update sites" button
 * press "Add update site" button and put the following link there https://sites.imagej.net/BigVolumeBrowser/
-* tick a check box next to it.
+* tick a check box next to it, if it is not selected.
 
 
 **If this method somehow didn't work**, you can try an alternative option.   
