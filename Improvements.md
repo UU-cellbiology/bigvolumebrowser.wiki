@@ -20,6 +20,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - make "manual transform" mode for the clipping box?;
 - MoBIE integration;
 - loading of TrackMate XML;
+- implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
 
 ### low priority
 
