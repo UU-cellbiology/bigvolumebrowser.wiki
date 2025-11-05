@@ -1,16 +1,14 @@
 **Welcome to the BigVolumeBrowser (BVB) wiki!**
 
+This is a [FIJI](https://fiji.sc/) plugin for interactive 3D exploration of multiple large (and small) volumetric datasets  
+and geometric shapes, built on [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) ([fork](https://github.com/UU-cellbiology/bvv-playground)).  
 
-This is a [FIJI](https://fiji.sc/) plugin for 3D exploration of multiple large volumetric datasets and shapes  
-(using [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) for visualization). 
+It can show volumetric microscopy data, SMLM datasets, and geometric objects   
+(point clouds and meshes) in various rendering modes.   
+Objects can be clipped and transformed freely in 3D, and it works with timelapse data.
 
-BVB can load and show multiple volumetric microscopy datasets, SMLM data and  
-geometric shapes (point clouds and meshes) in different rendering modes,  
-performs clipping, arbitrary 3D object transforms, and supports timelapse data.    
-
-BVB performs lazy loading and visualization of large volumetric datasets    
-and supports a multi-scale pyramidal data formats,   
-allowing smooth interaction with the data exceeding GPU memory size.   
+BVB performs lazy loading and supports a multi-scale pyramidal data formats,   
+allowing smooth exploration of datasets larger than GPU memory.
 
 **Begin with:**
 * **[[How to install plugin]]**
