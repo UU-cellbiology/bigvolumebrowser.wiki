@@ -19,7 +19,7 @@ allowing smooth exploration of datasets [larger than GPU memory](https://github.
 * **Load [volumetric data](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data)** / **[meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes)** / **[point cloud (SMLM data)](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data))**
 * **[Select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects), [modify](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects) objects**
 * **Render [volumes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Sources-(volumes)-render), [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Mesh-render), [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Point-cloud-(spots)-render)**
-* **Objects [clipping](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and [transform](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects)**
+* **Objects [clipping](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and [transformation](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects)**
 
 <br /> 
 
