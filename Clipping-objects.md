@@ -72,6 +72,8 @@ is not the same as rotating 90 degrees around Y first and then X.
 This tab does not depend on the "Coordinate system" state,  
 it always rotates around the current center of the clipping box.   
 
+Lastly, for transform enthusiasts, there is no [gimbal lock](https://en.wikipedia.org/wiki/Gimbal_lock).
+
 ## Center tab
 
 In this tab, each range slider specifies the position of the clipping box   
@@ -86,9 +88,9 @@ Toggling the "Coordinate system" button does not change
 the clipping box, but changes the values of the sliders.   
 
 This is not so relevant if a single object is selected.  
-Or objects have the same position/size/scale.   
+Or all selected objects have the same position/size/scale.   
 
-But it becomes important if multiple different objects are selected,  
+But it becomes important if multiple _different_ objects are selected,  
 since joint property [modifications](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects) will produce different outcomes.   
 
 Let's consider a couple of examples.   
@@ -135,7 +137,8 @@ Let's give one more example.
 We [select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) two objects of the same size and position,   
 but for one of them, we will set the "Clipping" to "Out"   
 and another to "In".   
-The "Clipping" dropbox is "inconsistent" red, but it is fine.   
+
+The "Clipping" dropbox turns "inconsistent" red, but it is fine.   
 
 If we change the size or position of the common clipping box now,   
 we should see a visual "curtain" splitting two object clipped views   
@@ -143,6 +146,11 @@ at its boundary.
 
 This is how it will look:
 
+![clip_curtain](https://github.com/user-attachments/assets/695f68a9-9b25-4dc6-b0aa-95def3515a5e)
+
+In this example, we used mixed objects: gray volumetric data    
+and SMLM point cloud shape . But you can do the same with only   
+volumetric (different channels) or only shapes.   
 
 The objects do not have to be the same size,   
 if they spatially overlap, in "global" coordinates   
