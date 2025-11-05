@@ -121,7 +121,7 @@ clipping box parameters there, it becomes easy:
 
 ![clip_global](https://github.com/user-attachments/assets/0d8bbbd0-5d7f-49cd-9cd1-ae9288e92c60)   
 
-## Other tricks
+## Other considerations
 
 In the beginning, it is relatively hard to wrap the head   
 around this kind of interface.   
@@ -149,7 +149,7 @@ This is how it will look:
 ![clip_curtain](https://github.com/user-attachments/assets/695f68a9-9b25-4dc6-b0aa-95def3515a5e)
 
 In this example, we used mixed objects: gray volumetric data    
-and SMLM point cloud shape . But you can do the same with only   
+and SMLM point cloud shape (red/yellow). But you can do the same with only   
 volumetric (different channels) or only shapes.   
 
 The objects do not have to be the same size,   
