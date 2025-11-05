@@ -1,5 +1,4 @@
-All loaded objects (sources and shapes) can be clipped   
-using "Clipping" cards panel.    
+All loaded objects (sources and shapes) can be clipped using the "Clipping" cards panel.    
 
 The status of the clipping GUI elements reflects currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects)   
 (details on GUI behavior can be found at [[Modifying objects]] page).   
@@ -48,20 +47,17 @@ once we deal with the basics.
 ## Range tab
 
 In this tab, each range slider specifies the range (size) of the clipping box in each dimension.   
-You can click and drag the middle of the slider (bar) to change min and max  
-simultaneously.  
+You can click and drag the middle of the slider (bar) to change min and max simultaneously.  
  
-Depending on the state of the "Coordinates system" button, the sliders show either   
-range in the "global world" or "local object" coordinates.   
+Depending on the state of the "Coordinates system" button, the sliders show  
+either range in the "global world" or "local object" coordinates.   
 
-A change in the range naturally causes a change in  
-the "Center" position of the clipping box.
+A change in the range naturally causes a change in the "Center" position of the clipping box.
 
 ## Rotate tab 
 
-In this tab, each range slider specifies   
-rotation of the clipping box along each axis (in degrees, [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)),   
-with respect to its center.   
+In this tab, each range slider specifies rotation of the clipping box   
+along each axis (in degrees, [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)), with respect to its center.   
 
 Take notice that the rotations are not commutative,   
 they depend on the order of the application.    
