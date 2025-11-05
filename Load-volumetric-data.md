@@ -10,17 +10,15 @@ Right now, only 8-bit and 16-bit images are supported.
 If the loading is successful, a new render should appear on the 3D canvas  
 and a corresponding new entry in the "Sources" and "All objects" panels.   
 
-In the case of multi-channel data, each channel is treated   
-as a separate source/object.   
+In the case of multi-channel data, each channel is treated as a separate source/object.   
 
-In the case of timelapse data, a time slider should appear   
-at the bottom of 3D canvas. Timepoints can be changed    
-using shortcuts **`N`** and **`M`** (or **`[`** and **`]`**) .
+In the case of timelapse data, a time slider should appear at the bottom of 3D canvas.  
+Timepoints can be changed using shortcuts **`N`** and **`M`** (or **`[`** and **`]`**).  
 
 At the current moment, BVB can load and work only with 6-10 volumetric sources simultaneously.   
 The exact amount is defined by your GPU. But this limit should be [fixed soon](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements#high-priority).   
 
-To see how one can adjust volume appearance/rendering,   
+To see how one can adjust volume appearance/rendering,  
 please refer to [[Sources (volumes) render]] page.
 
 ## Loading large files
@@ -84,4 +82,20 @@ XML file in BVB using the last button.
 You can also [make an XML](https://forum.image.sc/t/bdv-imaris-files/90715/3) from Imaris file.
 
 Support of other multi-resolution formats (Zarr, n5, etc) is [in the future plans](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements),   
-most probably, it will be done through [MoBIE](https://mobie.github.io/) integration.
+most probably, it will be done through [MoBIE](https://mobie.github.io/) integration.   
+
+## Voxel positioning 
+
+The rendering of a single voxel with integer coordinates `(i,j,k)` in continuous 3D render space   
+happens under the assumption that the center of the voxel is exactly at `(i,j,k)`   
+and it spans from `(i - 0.5*x_voxel_size, j - 0.5*y_voxel_size, k - 0.5*z_voxel_size)`   
+to `(i + 0.5*x_voxel_size, j + 0.5*y_voxel_size, k + 0.5*z_voxel_size)`.  
+
+So the dataset of 10 voxels with a size of 1 will span from -0.5 to 9.5.   
+
+For different viewpoints and general discussion on this matter, you can read [this thread](https://imagesc.zulipchat.com/#narrow/channel/327238-Fiji/topic/Voxel.20position.20with.20respect.20to.20coordinates.20origin/with/512551228).   
+
+
+
+
+
