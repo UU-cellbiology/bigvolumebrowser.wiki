@@ -22,6 +22,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - MoBIE integration;
 - loading of TrackMate XML;
 - implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
+- drag-and-drop files from the OS file manager to the BVB window.
 
 ### low priority
 
