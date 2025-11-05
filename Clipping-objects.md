@@ -4,7 +4,7 @@ using "Clipping" cards panel.
 The status of the clipping GUI elements reflects currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects)   
 (details on GUI behavior can be found at [[Modifying objects]] page).   
 
-<img width="415" height="207" alt="clipping panel" src="https://github.com/user-attachments/assets/73e69c1c-24f1-4a1e-b678-4aa9c490cd5e" />  
+<img width="371" height="235" alt="panel_clipping" src="https://github.com/user-attachments/assets/e4eee52e-baa3-4c89-bb6e-2f85c61e7b0b" />
 
 The general idea of clipping is to define a 3D box    
 and "omit" rendering of an object outside of it (or inside).  
