@@ -17,7 +17,7 @@ In the case of timelapse data, a time slider should appear
 at the bottom of 3D canvas. Timepoints can be changed    
 using shortcuts **`N`** and **`M`** (or **`[`** and **`]`**) .
 
-At the current moment, BVB can load and work only with 6-10 sources simultaneously.   
+At the current moment, BVB can load and work only with 6-10 volumetric sources simultaneously.   
 The exact amount is defined by your GPU. But this limit should be [fixed soon](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements#high-priority).   
 
 To see how one can adjust volume appearance/rendering,   
@@ -25,10 +25,16 @@ please refer to [[Sources (volumes) render]] page.
 
 ## Loading large files
 
-When working with TIF/Bio-Formats data, BVB will try   
-to load everything to GPU/RAM, whose size could be less than   
-the dataset.   
-In this case, only some fraction of the data will be shown.    
+When working with TIF/Bio-Formats data, BVB will try to lazy-load everything to GPU/RAM.   
+In this context, "lazy" means that it will read parts of the volume from disk     
+in "chunks", 3D sub-blocks. As soon as a "chunk" is loaded, it will be displayed on the 3D canvas.  
+So visually, the volume will appear "block" by "block" (especially if it is large).   
+
+In case when the dataset size exceeds the size of the RAM,    
+only some fraction of the data will be shown (loaded "chunks").     
+
+One solution to this problem is to increase available memory in [[BVV settings]],   
+but it can still not be enough (buy better GPU? hehe).
 
 To work with "larger than RAM" datasets, it is recommended   
 to convert them to a pyramidal format   
@@ -37,9 +43,34 @@ to convert them to a pyramidal format
 Using this kind of format allows loading only blocks of resolution   
 that fits the current view, eliminating RAM load.
 
+> **How and why does it work?**  
+> Let's assume you have 10000 x 10000 x 10000 voxels volume (10000<sup>3</sup>) 
+> and you want to have a whole volume overview image.  
+>  
+> But your screen resolution in pixels is around 2000 x 1000.   
+> Even if you load the whole volume into memory and render it, at this screen resolution,  
+> the fine details will be lost, so there is no real need for that.    
+> Multi-resolution pyramidal formats create downsampled copies 
+> of the original data (1000<sup>3</sup>, 100<sup>3</sup>) and   
+> create "chunks" of data (3D subblocks).   
+> At the stage of rendering, depending on the current view,   
+> BVB will load to GPU/RAM only the visible parts at the optimal resolution.   
+>
+> If you are looking at the whole volume, it makes sense to load only rescaled 1000<sup>3</sup> pyramid level.  
+> The loss in the quality of the final render picture will be negligible, but we save _a lot_ of RAM.   
+>  
+> Now, assume that you zoom in on some part of the volume, its corner,   
+> and want to see it in full detail with original voxels.   
+> Again, there is no need to load the whole 10000<sup>3</sup> dataset,   
+> since what will fit in the screen/zoomed view would be only ~1000<sup>3</sup> "chunk"   
+> (some 3D sub-block) of the original full-resolution data.   
+> The BVV will then unload the previous "coarse" level and the 3D chunk of this local part   
+> at the original 10000<sup>3</sup> resolution will be (lazy) loaded.   
+> In summary, if the data is prepared in a multi-resolution "chunked" format,    
+> the GPU/RAM size stops being a bottleneck, rather the speed of loading/unloading.  
 
 Our suggestion is to use [BDV](https://imagej.net/plugins/bdv/) XML/HDF5 format.   
-Here are short instructions on how to do it.
+Here are short instructions on how to do it.   
 
 1) Open your file in [FIJI](https://fiji.sc/) as a _Virtual stack_. 
 * If opening regular TIFFs, use _File->Import->TIFF Virtual Stack_ command.
@@ -48,6 +79,9 @@ Here are short instructions on how to do it.
 In the _Export path_ box choose a destination folder and file name of the converted dataset. Click _OK_.
 3) It will usually take some time to export the data, follow the _Log_ window update. 
 4) Once "done" is displayed in the _Log_ window, the export is finished and you can open created   
-XML file in BVB using the last button.
+XML file in BVB using the last button.  
 
+You can also [make an XML](https://forum.image.sc/t/bdv-imaris-files/90715/3) from Imaris file.
 
+Support of other multi-resolution formats (Zarr, n5, etc) is [in the future plans](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements),   
+most probably, it will be done through [MoBIE](https://mobie.github.io/) integration.
