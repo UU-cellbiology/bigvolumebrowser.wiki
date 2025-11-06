@@ -27,13 +27,13 @@ The tabbed pane at the bottom specifies the size ("Range" tab),
 orientation ("Rotate") and position ("Center") of the clipping cube.   
 
 Each tab has three sliders (with adjustable bounds, [see here](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders)),   
-corresponding to X (red), Y (green), and Z (blue) axis (from top to bottom).  
+corresponding to X (red), Y (green), and Z (blue) axes (from top to bottom).  
 
 The single red X button <img width="38" height="38" alt="button_X_single" src="https://github.com/user-attachments/assets/b8b8e225-3d37-4d88-be6a-e107da0ae6d7" /> resets to default the settings   
-of a single, currently selected tab ("Range", "Rotate" or "Center").  
+of a single, currently selected tab ("Range", "Rotate", or "Center").  
 
 The double red X button <img width="36" height="36" alt="button_XX_double" src="https://github.com/user-attachments/assets/309a8a3e-3a53-4cfd-95fd-4a9bc4df1620" /> resets all clipping settings to default,  
-i.e. clipping box snaps to the size of the object.  
+i.e., clipping box snaps to the size of the object.  
 
 The toggle button next to the "Clipping" dropbox specifies the system of coordinates   
 that is used by the GUI. It can be in two states:   
