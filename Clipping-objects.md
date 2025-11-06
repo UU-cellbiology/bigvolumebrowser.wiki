@@ -35,7 +35,7 @@ of a single, currently selected tab ("Range", "Rotate", or "Center").
 The double red X button <img width="36" height="36" alt="button_XX_double" src="https://github.com/user-attachments/assets/309a8a3e-3a53-4cfd-95fd-4a9bc4df1620" /> resets all clipping settings to default,  
 i.e., clipping box snaps to the size of the object.  
 
-The toggle button next to the "Clipping" dropbox specifies the system of coordinates   
+The toggle button next to the "Clipping" dropbox specifies the coordinate system mode      
 that is used by the GUI. It can be in two states:   
 - <img width="36" height="36" alt="button_coord_local" src="https://github.com/user-attachments/assets/cf08ae37-cdb0-4079-9739-f4a6fc0fbf39" /> local coordinate system of the object. The origin (zero) is located   
 at the center of the object's bounding box;  
