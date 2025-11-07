@@ -1,5 +1,5 @@
 All loaded objects (sources and shapes) can be transformed (scaled, translated, rotated)   
-using either the "**Transform**" cards panel or "**Manual transformation mode**" (see below).    
+using either the "**Transform**" cards panel or "[Manual transformation mode](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects#manual-transformation-mode)" (see below).    
 
 The status of the transform GUI elements reflects currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects)   
 (details on GUI behavior can be found at [[Modifying objects]] page).   
@@ -31,7 +31,7 @@ at the center of the object's bounding box;
 - <img width="36" height="36" alt="button_coord_global" src="https://github.com/user-attachments/assets/74a3a08e-1986-4dcf-94a7-07a9d8d3ca0e" /> global "world" coordinates.   
 
 The status of the "Coordinate system" button affects both the GUI    
-and "Manual transformation" modes (see below).  
+and "[Manual transformation](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects#manual-transformation-mode)" modes (see below).  
 
 ## Initial transform   
 
@@ -95,6 +95,9 @@ but rather applied to [selected objects](https://github.com/UU-cellbiology/bigvo
 
 You can use **`Left Mouse button`** drag to rotate objects    
 and **`Right Mouse button`** drag to translate them in the plane of view.   
+
+![transform_manual](https://github.com/user-attachments/assets/ea421b19-7b24-41ff-8050-b0744409f584)
+
 
 The rotation transformation center depends on the coordinate system mode,   
 for local, the center is at the object's center, for global, the center of the viewport.   
