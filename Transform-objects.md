@@ -30,9 +30,46 @@ that is used by the GUI. It can be in two states:
 at the center of the object's bounding box;  
 - <img width="36" height="36" alt="button_coord_global" src="https://github.com/user-attachments/assets/74a3a08e-1986-4dcf-94a7-07a9d8d3ca0e" /> global "world" coordinates.   
 
-The status of the "Coordinate system" button affects both GUI    
+The status of the "Coordinate system" button affects both the GUI    
 and "Manual transformation" modes (see below).  
 
 ## Initial transform   
 
+During [loading of volumetric data](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data), BVB will read corresponding metadata   
+and apply it as an initial data transform. It is assumed to be "zero state".   
+The changes that will happen at this tab will be applied on top of this.   
+Meaning, that if you have a 10 x 10 x 10 volume with voxel size 0.5,   
+the BVB will display 5 x 5 x 5 volume and initial scale transform   
+in this tab will be equal to 1.    
+Apart from scale, more transforms can be loaded from BioFormat and BDV sources,   
+and all of them will be applied first and considered "zero state".    
 
+## Center/Translate tab
+
+If the <img width="36" height="36" alt="button_coord_local" src="https://github.com/user-attachments/assets/cf08ae37-cdb0-4079-9739-f4a6fc0fbf39" /> local coordinate system mode is activated, the tab is called "Center",   
+and [range sliders](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders) show the centers of the object's bounding box.   
+
+In the <img width="36" height="36" alt="button_coord_global" src="https://github.com/user-attachments/assets/74a3a08e-1986-4dcf-94a7-07a9d8d3ca0e" /> global world coordinate system mode, the tab is called "Translate",   
+and the sliders reflect the displacement (translation) of the object compared to its initial position.   
+
+The coordinate system mostly matters if you change the value of multiple "inconsistent" properties.  
+In "local" the centers will be aligned, while in "global" same translation applied.
+
+![transform_translate](https://github.com/user-attachments/assets/2c4ea544-2713-4248-98d4-2efa06a76c47)
+
+## Rotate (L/W) tab  
+
+Here range sliders define the rotation of object   
+along each axis (in degrees, [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)).   
+
+In the <img width="36" height="36" alt="button_coord_local" src="https://github.com/user-attachments/assets/cf08ae37-cdb0-4079-9739-f4a6fc0fbf39" /> local coordinate system mode, rotation happens around object's center.   
+
+In the <img width="36" height="36" alt="button_coord_global" src="https://github.com/user-attachments/assets/74a3a08e-1986-4dcf-94a7-07a9d8d3ca0e" /> global world coordinate system mode, rotation happens around the center of the 3D viewport (screen).   
+
+![transform_rotate](https://github.com/user-attachments/assets/9a4fb38d-64c6-464d-baef-46f668af9f89)
+
+Take notice that the rotations are not commutative; they depend on the order of the application.    
+I.e., rotating 90 degrees around the X axis and 90 degrees around Y   
+is not the same as rotating 90 degrees around Y first and then X.  
+
+Lastly, for transform enthusiasts, there is no [gimbal lock](https://en.wikipedia.org/wiki/Gimbal_lock).
