@@ -3,14 +3,13 @@ You can also start typing its name in the FIJI's [Search bar](https://imagej.net
 
 Once you run it, a new BVB window should appear.  
 
-
 <img width="423" height="340" alt="BVB_window_overview" src="https://github.com/user-attachments/assets/bf39c491-9507-44fc-aec0-673bbcbb289c" />   
 
 The larger left panel is the 3D canvas, which should show  
 some random animation (it can be switched off in [view settings](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/View-card-panel#settings)).  
 The panel on the right is the main control panel (cards panel).  
 It has many subpanels (cards) that could be collapsed or opened.    
-To hide cards panel, use shortcut **`⌃ Ctrl`** + **`P`**, to show it, just **`P`**.   
+To hide cards panel, use [shortcut](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shortcuts) **`⌃ Ctrl`** + **`P`**, to show it, just **`P`**.   
 
 Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
 and "Add shapes" panel loads [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)) and [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) (shapes). 
@@ -29,6 +28,6 @@ please refer to [[Sources (volumes) render]].
 
 Geometric data appearance can be tweaked in [[Shapes render]].  
 
-Both sources and shapes can be [clipped](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and transformed.   
+Both sources and shapes can be [clipped](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and [transformed](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects).   
 
 Good luck with your data exploration!
