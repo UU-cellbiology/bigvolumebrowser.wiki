@@ -87,7 +87,7 @@ It does not depend on the coordinate system.
 
 ## Manual transformation mode 
 
-Using [[Shortcuts]] **`T`** toggles "Manual transformation mode"   
+Using [shortcut](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shortcuts) **`T`** toggles "Manual transformation mode"   
 (a message appears at the bottom right corner of the canvas).
 
 In this mode [[Navigation]], mouse actions do not change the view,   
