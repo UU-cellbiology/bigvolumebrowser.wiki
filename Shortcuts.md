@@ -15,4 +15,4 @@ The list of available shortcuts:
 - **`← Left`**, **`→ Right`** rotate clockwise or counter-clockwise around the chosen rotation axis.
 - **`↑ Up`**, **`↓ Down`** zoom in or out.					
 - **`M`** /- **`N`**  timepoint +/-;
-- **`F10`**- BVV (canvas) settings
+- **`F10`**- BVV (canvas) [settings](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/BVV-settings).
