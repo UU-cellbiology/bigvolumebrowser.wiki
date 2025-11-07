@@ -117,8 +117,7 @@ clipping box parameters there, it becomes easy:
 
 ## Other considerations
 
-In the beginning, it is relatively hard to wrap the head   
-around this kind of interface.   
+In the beginning, it is relatively hard to wrap one's head around this kind of interface.   
 You have to keep in mind multiple things/object properties.   
 Hopefully, just fiddling with it and watching the visual outcome  
 can give a feeling of what is possible.
