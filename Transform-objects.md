@@ -62,9 +62,11 @@ In "local" the centers will be aligned, while in "global" same translation appli
 Here range sliders define the rotation of object   
 along each axis (in degrees, [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)).   
 
-In the <img width="36" height="36" alt="button_coord_local" src="https://github.com/user-attachments/assets/cf08ae37-cdb0-4079-9739-f4a6fc0fbf39" /> local coordinate system mode, rotation happens around object's center.   
+In the <img width="36" height="36" alt="button_coord_local" src="https://github.com/user-attachments/assets/cf08ae37-cdb0-4079-9739-f4a6fc0fbf39" /> local coordinate system mode (tab name has L),   
+rotation happens around object's center.   
 
-In the <img width="36" height="36" alt="button_coord_global" src="https://github.com/user-attachments/assets/74a3a08e-1986-4dcf-94a7-07a9d8d3ca0e" /> global world coordinate system mode, rotation happens around the center of the 3D viewport (screen).   
+In the <img width="36" height="36" alt="button_coord_global" src="https://github.com/user-attachments/assets/74a3a08e-1986-4dcf-94a7-07a9d8d3ca0e" /> global world coordinate system mode (tab name has W),   
+rotation happens around the center of the 3D viewport (screen).   
 
 ![transform_rotate](https://github.com/user-attachments/assets/9a4fb38d-64c6-464d-baef-46f668af9f89)
 
@@ -72,4 +74,30 @@ Take notice that the rotations are not commutative; they depend on the order of 
 I.e., rotating 90 degrees around the X axis and 90 degrees around Y   
 is not the same as rotating 90 degrees around Y first and then X.  
 
-Lastly, for transform enthusiasts, there is no [gimbal lock](https://en.wikipedia.org/wiki/Gimbal_lock).
+Lastly, for transform enthusiasts, there is no [gimbal lock](https://en.wikipedia.org/wiki/Gimbal_lock).  
+
+## Scale tab
+
+This tab has numeric fields with a scale coefficient for each axis.   
+For the volumetric data, the labels on the right side   
+show the final voxel size (otherwise NA for shapes).   
+You can change scale values to adjust object size (or correct voxel size).   
+
+It does not depend on the coordinate system.  
+
+## Manual transformation mode 
+
+Using [[Shortcuts]] **`T`** toggles "Manual transformation mode"   
+(a message appears at the bottom right corner of the canvas).
+
+In this mode [[Navigation]], mouse actions do not change the view,   
+but rather applied to [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects).  
+
+You can use **`Left Mouse button`** drag to rotate objects    
+and **`Right Mouse button`** drag to translate them in the plane of view.   
+
+The rotation transformation center depends on the coordinate system mode,   
+for local, the center is at the object's center, for global, the center of the viewport.   
+
+You can change the coordinate system mode while in the manual transform mode,   
+also you can change [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) using **`E`** (+ **`⇧ Shift`**  or + **`⌃ Ctrl`**) shortcuts.
