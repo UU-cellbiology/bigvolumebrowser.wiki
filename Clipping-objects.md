@@ -56,11 +56,10 @@ A change in the range naturally causes a change in the "Center" position of the 
 
 ## Rotate tab 
 
-In this tab, each range slider specifies rotation of the clipping box   
+In this tab, each range slider specifies the rotation of the clipping box   
 along each axis (in degrees, [Euler angles](https://en.wikipedia.org/wiki/Euler_angles)), with respect to its center.   
 
-Take notice that the rotations are not commutative,   
-they depend on the order of the application.    
+Take notice that the rotations are not commutative, they depend on the order of the application.    
 I.e., rotating 90 degrees around the X axis and 90 degrees around Y   
 is not the same as rotating 90 degrees around Y first and then X.  
 
