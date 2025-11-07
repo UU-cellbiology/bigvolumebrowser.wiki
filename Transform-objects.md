@@ -103,5 +103,5 @@ and **`Right Mouse button`** drag to translate them in the plane of view.
 The rotation transformation center depends on the coordinate system mode,   
 for local, the center is at the object's center, for global, the center of the viewport.   
 
-You can change the coordinate system mode while in the manual transform mode,   
-as well as a set of currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) using **`E`** (+ **`⇧ Shift`**  or + **`⌃ Ctrl`**) shortcuts.
+You can change the coordinate system mode while in the manual transform mode (via button),   
+as well as a set of currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) (using **`E`** (+ **`⇧ Shift`**  or + **`⌃ Ctrl`**) shortcuts).
