@@ -96,7 +96,8 @@ but rather applied to [selected objects](https://github.com/UU-cellbiology/bigvo
 You can use **`Left Mouse button`** drag to rotate objects    
 and **`Right Mouse button`** drag to translate them in the plane of view.   
 
-![transform_manual](https://github.com/user-attachments/assets/ea421b19-7b24-41ff-8050-b0744409f584)
+![transform_manual](https://github.com/user-attachments/assets/8b3b57b6-6998-4ded-a149-2a4b6ae0c2f6)
+
 
 
 The rotation transformation center depends on the coordinate system mode,   
