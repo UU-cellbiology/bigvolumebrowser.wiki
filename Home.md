@@ -8,7 +8,8 @@ This is a [FIJI](https://fiji.sc/) plugin for interactive 3D exploration of mult
 It can show volumetric microscopy data, SMLM datasets, and geometric objects (point clouds and meshes) in various rendering modes.    
 Objects can be clipped and transformed freely in 3D, and it works with timelapse data.
 
-BVB performs lazy loading and supports a multi-scale pyramidal data formats, allowing smooth exploration of datasets [larger than GPU memory](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files).
+BVB performs lazy loading and supports a multi-scale pyramidal data formats,   
+allowing smooth exploration of datasets [larger than GPU memory](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files).
 
 **Begin with:**
 * **[[How to install plugin]]**
