@@ -1,7 +1,7 @@
 **Welcome to the BigVolumeBrowser (BVB) wiki!**
 
-<img width="272" height="155" alt="BVB logo" align="right" src="https://github.com/user-attachments/assets/1f107bfa-f6c1-4d22-80ae-a0b956386f6c" />
 
+<img width="249" height="140" alt="Untitled_130" align="right" src="https://github.com/user-attachments/assets/c0eaae28-a1d2-4399-b793-ef34bdeb59b1" />
 
 This is a [FIJI](https://fiji.sc/) plugin for interactive 3D exploration of multiple large (and small) volumetric datasets  
 and geometric shapes, built on [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) ([fork](https://github.com/UU-cellbiology/bvv-playground)).  
