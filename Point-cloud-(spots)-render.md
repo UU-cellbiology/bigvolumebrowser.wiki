@@ -79,7 +79,7 @@ at the top of the "Opacity" tab. Or scale down all point sizes using
 ![spots_SMLM](https://github.com/user-attachments/assets/bf4c5272-2d9f-4fc2-b1a2-dc3473a2b9c0)   
 
 Additionally, you can "filter out" spots with bad localization   
-precision using the mapping range slider.  
+precision using the mapping range slider (in the "Opacity" tab).  
 
 ## Limitations    
 
