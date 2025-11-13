@@ -53,7 +53,7 @@ It allows adjusting the overall spots' transparency/opacity.
 
 Some advice on setting up SMLM data render.   
 When you are [importing localizations](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)), make sure  
-that you've set up **Units** and **Size is** fields properly.  
+that you've set up "**Units**" and "**Size is**" fields properly.  
 
 I suppose as a size parameter, you will need 
 to use localization precision.
@@ -85,8 +85,8 @@ precision using the mapping range slider (in the "Opacity" tab).
 
 For the tested performance, it runs smoothly on a regular laptop    
 rendering a cloud of ~10 M points.   
-It is possible that larger datasets are going to need   
-optimization (send some data!).  
+It is possible that larger datasets are going to need a bigger/faster GPU or  
+maybe code optimization (then send some data!).  
 
 The maximum rendered diameter of an individual spot on the 3D canvas   
 (in screen pixels) is limited/clamped to the OpenGL implementation of your GPU. 
