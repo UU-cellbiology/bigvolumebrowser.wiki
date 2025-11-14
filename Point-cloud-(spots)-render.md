@@ -51,16 +51,30 @@ It allows adjusting the overall spots' transparency/opacity.
 
 ## Rendering SMLM data    
 
-Some advice on setting up SMLM data render.   
+In principle, there are different ways to render SMLM data, including your own.   
+You can play with the settings described above to achieve a nice result  
+(render as opaque or translucent points, etc).    
+This paragraph focused on achieving a render closest to the "classic" Gaussian rendering    
+as it was originally proposed in [this 2006 paper](https://www.science.org/doi/10.1126/science.1127344).    
+I.e., each localization (molecule) is rendered as a Gaussian with:
+- the standard deviation equal to the localization precision;
+- centered at located position;
+- consistently normalized so that the integral over its space is equal to 1 (or a constant).  
+
 When you are [importing localizations](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)), make sure  
-that you've set up "**Units**" and "**Size is**" fields properly.  
+that you've set up "**Units**" field correctly. Default BVB units are microns,   
+so if your localization table is in nanometers, they would be converted.    
 
-I suppose as a size parameter, you will need 
-to use localization precision.
+As a spots' size parameter, I suppose you will provide localization precision.    
+Then make sure that the field "**Size is**" is equal to SD (standard deviation).  
+The spot's size becomes 6*SD in micrometers, this would be   
+the size that BVB operates (displayed in GUI).   
 
-For the "classic" rendering, I suggest setting spots   
-**Shape** to "Round" and **Render** to "Gauss" values    
-(in the "Shape" tab).   
+Now it is important to set spots **Shape** property to "Round"   
+and **Render** to "Gauss" values (in the "Shape" tab).    
+
+Given the spot size (diameter) of _D_, BVB will render a Gaussian with SD of _D_/6,   
+i.e. 99.7% of "intensity" inside the spot.    
 
 The next thing is to map opacity to "Size" (in "Opacity" tab described above)  
 parameter and check "Inv" checkbox.   
