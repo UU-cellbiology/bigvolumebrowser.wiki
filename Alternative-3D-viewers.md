@@ -14,5 +14,5 @@ The (not-complete) list of open-source tools to visualize volumes and shapes:
 ### standalone and other
 - [3D Slicer](https://www.slicer.org/)
 - [Microscopy Nodes](https://extensions.blender.org/add-ons/microscopynodes/)
+- [ChimeraX](https://www.rbvi.ucsf.edu/chimerax/)  
 - [ParaView](https://www.paraview.org/)
-- [ChimeraX](https://www.rbvi.ucsf.edu/chimerax/)
