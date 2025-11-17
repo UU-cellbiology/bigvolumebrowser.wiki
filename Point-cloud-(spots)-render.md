@@ -63,37 +63,37 @@ I.e., each localization (molecule) is rendered as a Gaussian with:
 
 When you are [importing localizations](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)), make sure  
 that you've set up "**Units**" field correctly. Default BVB units are microns,   
-so if your localization table is in nanometers, they would be converted.    
+so if your localization table is in nanometers, they would be converted (multiplied by 10<sup>3</sup>).    
 
 As a spots' size parameter, I suppose you will provide localization precision.    
 Then make sure that the field "**Size is**" is equal to SD (standard deviation).  
 The spot's size becomes 6*SD in micrometers, this would be   
-the size that BVB operates (displayed in GUI).   
+the final size that BVB operates (displayed in GUI).   
 
-Now it is important to set spots **Shape** property to "Round"   
+Now it is important to set the **Shape** property to "Round"   
 and **Render** to "Gauss" values (in the "Shape" tab).    
 
 Given the spot size (diameter) of _D_, BVB will render a Gaussian with SD of _D_/6,   
-i.e. 99.7% of "intensity" inside the spot.    
+i.e. 99.7% of "intensity" inside the spot. 
+So specifying "**Size is**" field will take care of that.   
 
 The next thing is to map opacity to "Size" (in "Opacity" tab described above)  
-parameter and check "Inv" checkbox.   
-I.e. spots with a larger size (low localization precision)  
-should have a smaller opacity.   
-I also recommend setting the gamma slider of opacity mapping at 0.33,   
-i.e. the opacity would be proportional to the volume of the Gaussian.   
+parameter.   
+If we want to normalize the integral of Gaussian by the spot size,    
+we need to set the gamma slider of opacity mapping to the value of minus 3.   
+Basically, the gamma should be normalized to the "volume" of the spot,    
+specified by its size, specified by the localization precision.     
 
-It can happen that even after following these instructions, 
-the rendered picture still looks saturated. 
-
-To "tone it down" you can use the "Extra opacity coefficient" slider   
-at the top of the "Opacity" tab. Or scale down all point sizes using   
-**Size scale** field in the "Shape" tab.  
-
-![spots_SMLM](https://github.com/user-attachments/assets/bf4c5272-2d9f-4fc2-b1a2-dc3473a2b9c0)   
+This factor will greatly increase absolute opacity, so we will need to "tone it down" a bit.    
+For that, set the "Extra opacity coefficient" value to 0.001.   
 
 Additionally, you can "filter out" spots with bad localization   
-precision using the mapping range slider (in the "Opacity" tab).  
+precision using the mapping range slider (in the "Opacity" tab).   
+The reasonable top (right) value of the slider is in the range   
+of 0.3 and 0.6 um, corresponding to a localization precision of 50 to 100 nanometers.   
+
+![SMLM_render](https://github.com/user-attachments/assets/2b1b832d-0859-4bbf-8e6c-af197aacd551)
+
 
 ## Limitations    
 
