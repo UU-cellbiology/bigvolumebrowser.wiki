@@ -44,7 +44,7 @@ the **Inv** checkbox inverts the mapping.
 The [range slider](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders) and gamma slider at the bottom   
 define the mapping interval/range and gamma correction.    
 
-In addition, there is an extra slider at the top   
+In addition, there is an extra field at the top   
 that defines an "extra opacity" coefficient. 
 Opacities of all spots will be pre-multiplied by this factor.   
 It allows adjusting the overall spots' transparency/opacity.  
