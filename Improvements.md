@@ -1,9 +1,10 @@
-This is the approximate roadmap for the future new features/bugfixes/improvements
+This is the approximate roadmap for the future new features/bugfixes/improvements.  
+If you feel like the priority level should be changed, please reach out.
 
 ### high priority
 
 - make BVB work with an arbitrary number of sources;
-- add support of 32-bit images;
+- add support for 32-bit images;
 - make high-quality render mode for volumes (fixed raytracing step);
 - adding animation function/panel;
 - add "Navigation" panel, rotating view around axes at specified angle + positioning;
@@ -19,7 +20,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 - add "Grid" panel to arrange objects in a grid pattern;
 - add "dragging a rectangle" to select objects on 3D canvas option;
 - make "manual transform" mode for the clipping box?;
-- add spots colorcode not in local, but "world" coordinates;
+- add spots color code not in local, but "world" coordinates;
 - add [LAS and LAZ lidar data](https://bsky.app/profile/ekatrukha.bsky.social/post/3m5tnwkueps27) loading via [laszip4j](https://github.com/mreutegg/laszip4j)
 - MoBIE integration;
 - loading of TrackMate XML;
@@ -28,7 +29,7 @@ This is the approximate roadmap for the future new features/bugfixes/improvement
 
 ### low priority
 
-- add "surface" rendering mode for volumes;
+- add ["surface" rendering mode](https://bsky.app/profile/ekatrukha.bsky.social/post/3m65lrx4buc2g) for volumes;
 - add "scattering" effect for volumetric rendering;
 - add annotations;
 - add "depth-of-field" [rendering effect](https://bsky.app/profile/ekatrukha.bsky.social/post/3lxex32p5kc2w);
