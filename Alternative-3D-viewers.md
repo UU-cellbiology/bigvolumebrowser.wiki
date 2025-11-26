@@ -4,6 +4,7 @@ The (not-complete) list of open-source tools to visualize volumes and shapes:
 - [sciview](https://github.com/scenerygraphics/sciview)
 - [3D Viewer](https://imagej.net/plugins/3d-viewer/)
 - [VolumeViewer](https://imagej.net/ij/plugins/volume-viewer.html)   
+- [3DScript](https://bene51.github.io/3Dscript/)
 - [ClearVolume](https://clearvolume.github.io/)
 
 ### Python
