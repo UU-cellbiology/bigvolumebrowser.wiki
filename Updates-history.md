@@ -1,3 +1,7 @@
+## 0.0.5 (coming soon)
+
+- added detection and "on-the-fly" deskewing of LLS data (including Zeiss LLS7);
+
 ## 0.0.4
 
 - Fixed undefined texture coordinate value in mesh vertex/fragment shader, not working on macOS (thx [@odinsbane](https://github.com/odinsbane));
