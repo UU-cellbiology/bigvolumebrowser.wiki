@@ -1,6 +1,7 @@
 ## 0.0.5 (coming soon)
 
 - added detection and "on-the-fly" deskewing of LLS data (including Zeiss LLS7);
+- fixed view ray/object's cuboid intersection detection for "inverted" cuboids.
 
 ## 0.0.4
 
