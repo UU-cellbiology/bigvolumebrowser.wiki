@@ -176,7 +176,7 @@ the trilinear method is preferred.
 
 Unless you work with intentionally discrete data,   
 for example, volumetric segmentation masks.  
-In this type of data "intensities" of voxels 
+In this type of data, "intensities" of voxels 
 in a detected subvolume shape/object are all equal   
 to the "table" integer number of a detected object.   
 In this case, trilinear interpolation will blur (interpolate)    
@@ -188,6 +188,6 @@ Usually, segmentation volumetric data is best
 observed in the "Surface" or "Volumetric" mode with:
 * shaded light;
 * some "random" colors LUT (like [Glasbey](https://imagej.net/plugins/glasbey)); 
-* **α** slinder range set to [0, 1].  
+* **α** slider range set to [0, 1].  
 
 
