@@ -16,7 +16,7 @@ In the case of timelapse data, a time slider should appear at the bottom of 3D c
 Timepoints can be changed using shortcuts **`N`** and **`M`** (or **`[`** and **`]`**).  
 
 Additionally, you can load skewed (lattice) light sheet data (from [LLS7](https://www.zeiss.com/microscopy/en/products/light-microscopes/light-sheet-microscopes/lattice-lightsheet-7.html) or custom setups (Snouty, OPM, etc))   
-and they will be deskewed "on the fly", see below.
+and they will be deskewed "on the fly", [see below](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-skewed-lattice-light-sheet-data).
 
 At the current moment, BVB can load and work only with 10-12 volumetric sources simultaneously.   
 The exact amount is defined by your GPU. But this limit should be [fixed soon](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements#high-priority).   
