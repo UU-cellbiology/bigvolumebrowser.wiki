@@ -90,8 +90,8 @@ most probably, it will be done through [MoBIE](https://mobie.github.io/) integra
 ## Loading skewed (lattice) light sheet data
 
 You can load and "on-the-fly" deskew data coming from (lattice) light sheet systems.  
-For that, if you use "BioFormats" button, your filename should contain "LLS".   
-If you are loading directly from FIJI, the image title should contain the "LLS" word.   
+For that, if you use "BioFormats"/"BDV" buttons, your filename should contain "LLS".   
+If you are loading directly from FIJI, the image title should include the word "LLS".   
 In this case, a dialog will appear asking if you want to apply the deskew transform.   
 The custom deskewing angle can be specified in [the settings dialog](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/View-card-panel#settings) of View card panel (default value 30 degrees).   
 It is assumed that the data is skewed (sheared) in the YZ direction.   
@@ -109,8 +109,3 @@ to `(i + 0.5*x_voxel_size, j + 0.5*y_voxel_size, k + 0.5*z_voxel_size)`.
 So the dataset of 10 voxels with a size of 1 will span from -0.5 to 9.5.   
 
 For different viewpoints and general discussion on this matter, you can read [this thread](https://imagesc.zulipchat.com/#narrow/channel/327238-Fiji/topic/Voxel.20position.20with.20respect.20to.20coordinates.20origin/with/512551228).   
-
-
-
-
-
