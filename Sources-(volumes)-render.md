@@ -8,6 +8,7 @@ Do not despair, let's do things slowly and step by step.
 ### Rough initial adjustment
 
 First, let's [select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) the loaded volume.  
+For now, we assume we use "maximum intensity" rendering mode.   
 
 Now, we will roughly adjust the "Brightness & contrast" (or LUT mapping),   
 so we start to see some details of the volume.      
@@ -61,13 +62,14 @@ If a single color is assigned, rectangles will be filled with the color.
 If LUT is assigned, its values are rendered inside the rectangles as a gradient.   
 (shown at the end of the video above)    
 
-### Volume rendering mode  
+### Volume rendering modes 
 
 Now it is a good time to decide on the rendering mode.   
-Currently, BVB supports two modes: "Maximum intensity projection"
-and "Volumetric" (alpha-blending).   
+Currently, BVB supports three modes (from left to right):   
+"Maximum intensity projection", "Volumetric" (alpha-blending), and "Surface".   
 
-<img width="763" height="281" alt="render_style" src="https://github.com/user-attachments/assets/2273a416-e0b1-4051-a973-4874b376a9b1" />
+<img width="800" height="342" alt="volume_render_mode" src="https://github.com/user-attachments/assets/a6fe83fe-933f-4a59-b009-355a3095a370" />
+
 
 For each source, you can select a render style   
 in the "Sources render" card panel (Render buttons).   
@@ -82,6 +84,12 @@ has opacity (often denoted as **α** alpha). The rendering
 engine travels through a view ray front-to-back and   
 "accumulates opacity" (or transparency) along the ray.   
 This gives the illusion of depth and transparency.   
+
+In the "Surface" mode, the image is thresholded    
+by the value defined by the max knob of the alpha range slider.    
+I.e., ray tracing ignores smaller values and   
+stops once it reaches the value defined by the threshold.   
+
 
 ### Fine adjustment
 
