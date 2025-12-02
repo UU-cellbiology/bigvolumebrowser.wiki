@@ -15,6 +15,9 @@ In the case of multi-channel data, each channel is treated as a separate source/
 In the case of timelapse data, a time slider should appear at the bottom of 3D canvas.  
 Timepoints can be changed using shortcuts **`N`** and **`M`** (or **`[`** and **`]`**).  
 
+Additionally, you can load skewed (lattice) light sheet data (from LLS7 or custom setups)   
+and they will be deskewed "on the fly", see below.
+
 At the current moment, BVB can load and work only with 10-12 volumetric sources simultaneously.   
 The exact amount is defined by your GPU. But this limit should be [fixed soon](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements#high-priority).   
 
@@ -83,6 +86,18 @@ You can also [make an XML](https://forum.image.sc/t/bdv-imaris-files/90715/3) fr
 
 Support of other multi-resolution formats (Zarr, n5, etc) is [in the future plans](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements),   
 most probably, it will be done through [MoBIE](https://mobie.github.io/) integration.   
+
+## Loading skewed (lattice) light sheet data
+
+You can load and "on-the-fly" deskew data coming from (lattice) light sheet systems.  
+For that, if you use "BioFormats" button, your filename should contain "LLS".   
+If you are loading directly from FIJI, the image title should contain the "LLS" word.   
+In this case, a dialog will appear asking if you want to apply the deskew transform.   
+The custom deskewing angle can be specified in [the settings dialog](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/View-card-panel#settings) of View card panel (default value 30 degrees).   
+It is assumed that the data is skewed (sheared) in the YZ direction.   
+The plugin will read and apply voxel sizes from the data,  
+the voxels depth (Z size) should correspond to the displacement 
+along "unskewed" Z-axis (_not_ perpendicular to slices).
 
 ## Voxel positioning 
 
