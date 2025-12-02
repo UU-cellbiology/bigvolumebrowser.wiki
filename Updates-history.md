@@ -3,7 +3,8 @@
 - added detection and "on-the-fly" deskewing of LLS data (including Zeiss LLS7);
 - added isosurface rendering mode for volumes;
 - added shaded/shiny lighting modes for volumetric/surface source rendering modes;
-- fixed view ray/object's cuboid intersection detection for "inverted" cuboids.
+- fixed view ray/object's cuboid intersection detection for "inverted" cuboids;
+- bump to scijava pom 42.0.0.
 
 ## 0.0.4
 
