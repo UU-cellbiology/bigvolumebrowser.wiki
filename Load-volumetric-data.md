@@ -15,7 +15,7 @@ In the case of multi-channel data, each channel is treated as a separate source/
 In the case of timelapse data, a time slider should appear at the bottom of 3D canvas.  
 Timepoints can be changed using shortcuts **`N`** and **`M`** (or **`[`** and **`]`**).  
 
-Additionally, you can load skewed (lattice) light sheet data (from LLS7 or custom setups)   
+Additionally, you can load skewed (lattice) light sheet data (from [LLS7](https://www.zeiss.com/microscopy/en/products/light-microscopes/light-sheet-microscopes/lattice-lightsheet-7.html) or custom setups (Snouty, OPM, etc))   
 and they will be deskewed "on the fly", see below.
 
 At the current moment, BVB can load and work only with 10-12 volumetric sources simultaneously.   
