@@ -3,7 +3,7 @@ If you feel like the priority level should be changed, please reach out.
 
 ### high priority
 
-- make BVB work with an arbitrary number of sources;
+- make BVB work with an arbitrary number of sources (now max is ~10);
 - add support for 32-bit images;
 - make high-quality render mode for volumes (fixed raytracing step);
 - adding animation function/panel;
@@ -15,22 +15,27 @@ If you feel like the priority level should be changed, please reach out.
 
 - add shear to objects;
 - add "flip axis" transform;
-- auto-transform LLS datasets;
 - add color-coding volumes by coordinates;
 - add "Grid" panel to arrange objects in a grid pattern;
 - add "dragging a rectangle" to select objects on 3D canvas option;
 - make "manual transform" mode for the clipping box?;
 - add spots color code not in local, but "world" coordinates;
+- add possibility to load spots of different color;
 - add [LAS and LAZ lidar data](https://bsky.app/profile/ekatrukha.bsky.social/post/3m5tnwkueps27) loading via [laszip4j](https://github.com/mreutegg/laszip4j)
 - MoBIE integration;
 - loading of TrackMate XML;
 - implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
-- drag-and-drop files from the OS file manager to the BVB window.
+- drag-and-drop files from the OS file manager to the BVB window;
+- load Imaris mesh/spots/etc data from ims file ([check this one](https://github.com/PeterBeemiller/ImarisReader/tree/master)).
 
 ### low priority
 
-- add ["surface" rendering mode](https://bsky.app/profile/ekatrukha.bsky.social/post/3m65lrx4buc2g) for volumes;
 - add "scattering" effect for volumetric rendering;
 - add annotations;
 - add "depth-of-field" [rendering effect](https://bsky.app/profile/ekatrukha.bsky.social/post/3lxex32p5kc2w);
 - add mesh smooth normals rendering a-la [Paintera](https://github.com/saalfeldlab/paintera);
+
+### done
+- add ["surface" rendering mode](https://bsky.app/profile/ekatrukha.bsky.social/post/3m65lrx4buc2g) for volumes;
+- add "lighting" (shaded/shiny) to the volumetric/surface rendering modes;
+- auto-transform LLS datasets;
