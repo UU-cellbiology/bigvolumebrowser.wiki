@@ -25,9 +25,11 @@ Hopefully, **Show scale bar/MultiBox**, **Highlight selected objects**, **Highli
 It specifies what fraction of the screen (canvas) the focused object will occupy at the end of the centering/focus.   
 **Focus on loaded objects** will auto-zoom to anything new loaded to BVB.   
 
-Finally, **Show random shader on startup** option is responsible for the random animation at the start of BVB.   
+**Show random shader on startup** option is responsible for the random animation at the start of BVB.   
 Apart from trying to liven things up a bit, it serves the purpose of testing   
-if the basics of OpenGL work in general. Useful for troubleshooting.
+if the basics of OpenGL work in general. Useful for troubleshooting.  
+
+**LLS deskew angle (degrees)** specifies the applied "shear" angle while loading skewed datasets.
  
  
 
