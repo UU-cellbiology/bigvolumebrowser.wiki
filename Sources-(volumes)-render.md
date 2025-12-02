@@ -73,7 +73,7 @@ Currently, BVB supports three modes (from left to right):
 
 
 For each source, you can select a render style   
-in the "Sources render" card panel (Render buttons).   
+in the "Sources render" card panel (Render / Mode buttons).   
 Or you can toggle all sources render mode with a shortcut **`O`** (letter).  
 
 In the "Maximum intensity" mode plugin renders the voxel with   
