@@ -185,7 +185,9 @@ the boundaries of each mask, resulting in a weird render, see below.
 <img width="611" height="307" alt="segmentation_interpolation" src="https://github.com/user-attachments/assets/f687c3ba-a9c6-43eb-aede-567cc1fe1ee6" />  
 
 Usually, segmentation volumetric data is best   
-observed in the "Volumetric" mode with some "random" colors LUT   
-(like [Glasbey](https://imagej.net/plugins/glasbey))  and **α** slinder range set to [0, 1].  
+observed in the "Surface" or "Volumetric" mode with:
+* shaded light;
+* some "random" colors LUT (like [Glasbey](https://imagej.net/plugins/glasbey)); 
+* **α** slinder range set to [0, 1].  
 
 
