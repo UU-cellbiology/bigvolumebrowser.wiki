@@ -8,7 +8,7 @@ Do not despair, let's do things slowly and step by step.
 ### Rough initial adjustment
 
 First, let's [select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) the loaded volume.  
-For now, we assume we use "maximum intensity" rendering mode.   
+For now, we assume we use "maximum intensity" [rendering mode](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Sources-(volumes)-render#volume-rendering-modes).   
 
 Now, we will roughly adjust the "Brightness & contrast" (or LUT mapping),   
 so we start to see some details of the volume.      
@@ -64,7 +64,8 @@ If LUT is assigned, its values are rendered inside the rectangles as a gradient.
 
 ### Volume rendering modes 
 
-Now it is a good time to decide on the rendering mode.   
+Now it is a good time to decide on the rendering mode.  
+You can switch between them in the "Sources render" card panel.    
 Currently, BVB supports three modes (from left to right):   
 "Maximum intensity projection", "Volumetric" (alpha-blending), and "Surface".   
 
@@ -86,9 +87,11 @@ engine travels through a view ray front-to-back and
 This gives the illusion of depth and transparency.   
 
 In the "Surface" mode, the image is thresholded    
-by the value defined by the max knob of the alpha range slider.    
+by the value defined by the max knob of the **α** alpha range slider.    
 I.e., ray tracing ignores smaller values and   
 stops once it reaches the value defined by the threshold.   
+You can still use the "LUT" range slider to adjust   
+the color of the surface.   
 
 
 ### Fine adjustment
@@ -147,6 +150,11 @@ should be smaller than the range of **α** (shown in the video).
 But in general, there is no universal recipe for all kinds of data.   
 So playing with those sliders and observing the result   
 remains the most solid approach.    
+
+### Render lighting modes
+
+You can change the "sources" render lighting using "Light" toggle buttons in the "Sources render" card panel. 
+They are handy for the "Volumetric" and especially "Surface" rendering modes.   
 
 ### Voxel interpolation mode  
 
