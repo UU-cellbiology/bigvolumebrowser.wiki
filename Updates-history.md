@@ -3,6 +3,8 @@
 - added detection and "on-the-fly" deskewing of LLS data (including Zeiss LLS7);
 - added isosurface rendering mode for volumes;
 - added shaded/shiny lighting modes for volumetric/surface source rendering modes;
+- added "dark" modes and LookAndFeel sync with FIJI thanks to [@kwolbachia](https://github.com/kwolbachia) [feedback](https://github.com/UU-cellbiology/bigvolumebrowser/issues/13);
+- added an option to render round filled spots as "shaded", "more 3D";
 - fixed view ray/object's cuboid intersection detection for "inverted" cuboids;
 - bump to scijava pom 42.0.0.
 
