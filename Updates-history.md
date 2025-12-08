@@ -6,7 +6,9 @@
 - added "dark" GUI modes and LookAndFeel sync with FIJI thanks to [@kwolbachia](https://github.com/kwolbachia) [feedback](https://github.com/UU-cellbiology/bigvolumebrowser/issues/13);
 - added an option to render round filled spots as "shaded", "more 3D";
 - fixed view ray/object's cuboid intersection detection for "inverted" cuboids;
-- bump to scijava pom 42.0.0.
+- added import of [LAS/LAZ files](https://en.wikipedia.org/wiki/LAS_file_format) (lidar point data);
+- bump to scijava pom 42.0.0;
+- bump to bvv-playground 0.5.1;
 
 ## 0.0.4
 
