@@ -92,8 +92,8 @@ most probably, it will be done through [MoBIE](https://mobie.github.io/) integra
 You can load and "on-the-fly" deskew data coming from (lattice) light sheet systems.  
 For that, if you use "BioFormats"/"BDV" buttons, your filename should contain "LLS".   
 If you are loading directly from FIJI, the image title should include the word "LLS".   
-In this case, a dialog will appear asking if you want to apply the deskew transform.   
-The custom deskewing angle can be specified in [the settings dialog](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/View-card-panel#settings) of View card panel (default value 30 degrees).   
+In this case, a dialog will appear asking if you would like to apply the deskew transform
+and specify the deskew angle (the default initial value 30 degrees).   
 It is assumed that the data is skewed (sheared) in the YZ direction.   
 The plugin will read and apply voxel sizes from the data,  
 the voxels depth (Z size) should correspond to the displacement 
