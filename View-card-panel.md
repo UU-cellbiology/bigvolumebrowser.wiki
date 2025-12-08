@@ -28,8 +28,6 @@ It specifies what fraction of the screen (canvas) the focused object will occupy
 **Show random shader on startup** option is responsible for the random animation at the start of BVB.   
 Apart from trying to liven things up a bit, it serves the purpose of testing   
 if the basics of OpenGL work in general. Useful for troubleshooting.  
-
-**LLS deskew angle (degrees)** specifies the applied "shear" angle while [loading skewed datasets](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-skewed-lattice-light-sheet-data).
  
  
 
