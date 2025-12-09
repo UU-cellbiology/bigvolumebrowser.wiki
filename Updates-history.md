@@ -8,6 +8,7 @@
 - added an option to render round filled spots as "shaded" ("more 3D"), thanks to [@tischi](https://github.com/tischi);
 - fixed view ray/object's cuboid intersection detection for "inverted" cuboids;
 - added import of [LAS/LAZ files](https://en.wikipedia.org/wiki/LAS_file_format) (lidar point data);
+- auto-pyramidization is now always on for BioFormats imported data;
 - bump to scijava pom 42.0.0;
 - bump to bvv-playground 0.5.1;
 
