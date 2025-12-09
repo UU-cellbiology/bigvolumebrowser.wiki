@@ -1,10 +1,11 @@
 ## 0.0.5 (coming soon)
 
-- added detection and "on-the-fly" deskewing of LLS data (including Zeiss LLS7);
 - added isosurface rendering mode for volumes;
 - added shaded/shiny lighting modes for volumetric/surface source rendering modes;
 - added "dark" GUI modes and LookAndFeel sync with FIJI thanks to [@kwolbachia](https://github.com/kwolbachia) [feedback](https://github.com/UU-cellbiology/bigvolumebrowser/issues/13);
-- added an option to render round filled spots as "shaded", "more 3D";
+- added detection and "on-the-fly" deskewing of LLS data with arbitrary angle (including Zeiss LLS7);
+- added an option to assign different individual colors to each spot in `Spots` object;
+- added an option to render round filled spots as "shaded" ("more 3D"), thanks to [@tischi](https://github.com/tischi);
 - fixed view ray/object's cuboid intersection detection for "inverted" cuboids;
 - added import of [LAS/LAZ files](https://en.wikipedia.org/wiki/LAS_file_format) (lidar point data);
 - bump to scijava pom 42.0.0;
