@@ -22,7 +22,8 @@ If you feel like the priority level should be changed, please reach out.
 - add spots color code not in local, but "world" coordinates;
 - add possibility to load spots of different color;
 - add [LAS and LAZ lidar data](https://bsky.app/profile/ekatrukha.bsky.social/post/3m5tnwkueps27) loading via [laszip4j](https://github.com/mreutegg/laszip4j)
-- MoBIE integration;
+- [MoBIE](https://mobie.github.io/) integration;
+- [SNT](https://imagej.net/plugins/snt/) integration;
 - loading of TrackMate XML;
 - implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
 - drag-and-drop files from the OS file manager to the BVB window;
