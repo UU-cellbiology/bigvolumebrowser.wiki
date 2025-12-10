@@ -1,4 +1,4 @@
-## 0.0.5 (coming soon)
+## 0.0.5
 
 - added isosurface rendering mode for volumes;
 - added shaded/shiny lighting modes for volumetric/surface source rendering modes;
