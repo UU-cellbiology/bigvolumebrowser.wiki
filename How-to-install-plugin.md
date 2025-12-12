@@ -3,10 +3,14 @@ BVB works both with Fiji-stable and Fiji-latest, just choose one for your OS.
 
 **The recommended** way to install the plugin in FIJI is to add the `BigVolumeBrowser` update site:
 
-* go to Help -> Update and press "Manage update sites" button
-* press "Add update site" button and put the following link there https://sites.imagej.net/BigVolumeBrowser/
-* tick a check box next to it, if it is not selected.
+* Open FIJI and go to _Help -> Update_ in the menu
+* Click `[ Manage Update Sites ]`
+* Scroll down to click the checkbox next to `BigVolumeBrowser`
+* Click `[ Apply and Close ]`
+* Restart Fiji
+
+Find all the MoBIE functionality in _Plugins > BigVolumeBrowser X.X.X > ..._
 
 
-**If this method somehow didn't work**, you can try an alternative option.   
+**If this method somehow didn't work** (only then), you can try an alternative option.   
 Download the zip file, extract, and copy a set of binary jar files from the [latest release](https://github.com/UU-cellbiology/bigvolumebrowser/releases) to the _jar_ folder of FIJI.
