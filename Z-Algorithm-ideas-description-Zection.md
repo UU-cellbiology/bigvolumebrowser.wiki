@@ -16,6 +16,7 @@ Why **Z**? So these pages are at the bottom of the contents list.
 This is work in progress, here is what I intend to cover:
 (red links are not covered)
 - [[Z How different volume rendering modes work]];
+- [[Z How dither works]];
 - [[Z Solid and transparent objects]];
 - [[Z Rendering pipeline in details]];
 - [[Z Uploading data to GPU]];
