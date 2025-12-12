@@ -1,0 +1,22 @@
+Welcome to the **Z** part of this wiki!
+
+Here, I try to describe the general ideas behind the code/algorithms/data structures of BVB.  
+It is intended mostly for developers and curious minds.   
+
+From my experience, user manuals are too coarse, focused on practical things.  
+On the other hand, reading the raw code sometimes is too hard,   
+too many details to get lost in it, without the general idea behind.
+
+In this "secret" part of wiki I will try to explain and illustrate the code and concepts behind it   
+somewhere in the middle ground.  
+
+Why **Z**? So these pages are at the bottom of the contents list.  
+(no one will gonna really read them)
+
+This is work in progress, here is what I intend to cover:
+(red links are not covered)
+- [[Z How different volume rendering modes work]];
+- [[Z Solid and transparent objects]];
+- [[Z Rendering pipeline in details]];
+- [[Z Uploading data to GPU]];
+- [[Z Dealing with large volume data]].
