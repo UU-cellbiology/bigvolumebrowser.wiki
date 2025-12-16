@@ -5,15 +5,15 @@ It is intended mostly for developers and curious minds.
 
 From my experience, user manuals are too coarse, focused on practical things.  
 On the other hand, reading the raw code sometimes is too hard,   
-too many details to get lost in it, without the general idea behind.
+too many details to become lost, without the general idea behind.
 
 In this "secret" part of wiki I will try to explain and illustrate the code and concepts behind it   
 somewhere in the middle ground.  
 
-Why **Z**? So these pages are at the bottom of the contents list.  
+Why **Z**? Because then these pages will be at the bottom of the contents list.  
 (no one will gonna really read them)
 
-This is work in progress, here is what I intend to cover:
+This is a work in progress. Here is what I intend to cover:
 (red links are not covered)
 - [[Z How different volume rendering modes work]];
 - [[Z How dither works]];
