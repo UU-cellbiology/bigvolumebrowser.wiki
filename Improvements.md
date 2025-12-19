@@ -4,7 +4,6 @@ If you feel like the priority level should be changed, please reach out.
 ### high priority
 
 - make BVB work with an arbitrary number of sources (now max is ~10);
-- add support for 32-bit images;
 - make high-quality render mode for volumes (fixed raytracing step);
 - adding animation function/panel;
 - add "Navigation" panel, rotating view around axes at specified angle + positioning;
@@ -35,8 +34,9 @@ If you feel like the priority level should be changed, please reach out.
 - add mesh smooth normals rendering a-la [Paintera](https://github.com/saalfeldlab/paintera);
 
 ### done
-- add ["surface" rendering mode](https://bsky.app/profile/ekatrukha.bsky.social/post/3m65lrx4buc2g) for volumes;
-- add "lighting" (shaded/shiny) to the volumetric/surface rendering modes;
-- auto-transform LLS datasets;
-- add [LAS and LAZ lidar data](https://bsky.app/profile/ekatrukha.bsky.social/post/3m5tnwkueps27) loading via [laszip4j](https://github.com/mreutegg/laszip4j)
+- added support for 32-bit images;
+- added "Deskew" panel in the Transforms card panel;
+- added ["surface" rendering mode](https://bsky.app/profile/ekatrukha.bsky.social/post/3m65lrx4buc2g) for volumes;
+- added "lighting" (shaded/shiny) to the volumetric/surface rendering modes;
+- added [LAS and LAZ lidar data](https://bsky.app/profile/ekatrukha.bsky.social/post/3m5tnwkueps27) loading via [laszip4j](https://github.com/mreutegg/laszip4j)
 - [MoBIE](https://mobie.github.io/) integration;
