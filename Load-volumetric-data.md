@@ -89,15 +89,14 @@ most probably, it will be done through [MoBIE](https://mobie.github.io/) integra
 
 ## Loading skewed (lattice) light sheet data
 
-You can load and "on-the-fly" deskew data coming from (lattice) light sheet systems.  
-For that, if you use "BioFormats"/"BDV" buttons, your filename should contain "LLS".   
-If you are loading directly from FIJI, the image title should include the word "LLS".   
-In this case, a dialog will appear asking if you would like to apply the deskew transform
-and specify the deskew angle (the default initial value 30 degrees).   
+You can load and "on-the-fly" deskew data coming from (lattice) light sheet systems.
+Just load non-deskewed data as usual (see above) and go to Transform card panel  
+and set the angle to the desired value in the "Deskew" tab.     
 It is assumed that the data is skewed (sheared) in the YZ direction.   
-The plugin will read and apply voxel sizes from the data,  
-the voxels depth (Z size) should correspond to the displacement 
-along "unskewed" Z-axis (_not_ perpendicular to slices).
+Keep in mind that the plugin reads and applies voxel sizes from the data 
+(you can change it using "Scale" tab of Transform panel).
+It is assumed that the voxel depth (Z size) corresponds to the displacement 
+along "unskewed" Z-axis (i.e., stage or sheet displacement, _not_ perpendicular to slices).
 
 ## Voxel positioning 
 
