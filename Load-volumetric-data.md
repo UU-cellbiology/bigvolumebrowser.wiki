@@ -5,7 +5,7 @@ Depending on the data type, you can use buttons:
 - <img width="44" height="42" alt="button_Fiji" src="https://github.com/user-attachments/assets/4feec292-d020-4f85-b898-a3e64baa71f6" /> to load dataset currently opened in Fiji;
 - <img width="44" height="42" alt="button_BDV" src="https://github.com/user-attachments/assets/c7cd7cd1-5485-425b-873c-db712242589e" /> to load [custom XML/HDF5](https://imagej.net/plugins/bdv/#multi-view-data-converted-to-xmlhdf5) BDV dataset or [XML made for Imaris](https://forum.image.sc/t/bdv-imaris-files/90715/3?u=ekatrukha) format.   
 
-Right now, only 8-bit and 16-bit images are supported. 
+Right now, 8-, 16-, and 32-bit images are supported. 
 
 If the loading is successful, a new render should appear on the 3D canvas  
 and a corresponding new entry in the "Sources" and "All objects" panels.   
@@ -79,7 +79,7 @@ Here are short instructions on how to do it.
 2) Run the following command: _Plugins->BigDataViewer->Export Current Image as XML/HDF5_. Usually, default settings are fine.  
 In the _Export path_ box choose a destination folder and file name of the converted dataset. Click _OK_.
 3) It will usually take some time to export the data, follow the _Log_ window update. 
-4) Once "done" is displayed in the _Log_ window, the export is finished and you can open created   
+4) Once "done" is displayed in the _Log_ window, the export is finished and you can open the created   
 XML file in BVB using the last button.  
 
 You can also [make an XML](https://forum.image.sc/t/bdv-imaris-files/90715/3) from Imaris file.
