@@ -1,3 +1,8 @@
+## 0.0.6 (coming soon)
+
+- added 32-bit support for all input data (bump in `bvv-playground` version);
+- changed the way the input `Source` is wrapped, instead of converting eveything to 16-bit, 8-bit and 32-bit sources are wrapped in their own way. So there is less memory required for 8-bit and no need for conversion og 32-bit data (relevant for MoBIE integration); 
+
 ## 0.0.5
 
 - added isosurface rendering mode for volumes;
