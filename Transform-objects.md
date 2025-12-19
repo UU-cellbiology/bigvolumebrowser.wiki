@@ -1,23 +1,23 @@
-All loaded objects (sources and shapes) can be transformed (scaled, translated, rotated)   
+All loaded objects (sources and shapes) can be transformed (scaled, translated, rotated, deskewed)   
 using either the "**Transform**" cards panel or "[Manual transformation mode](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects#manual-transformation-mode)" (see below).    
 
 The status of the transform GUI elements reflects currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects)   
 (details on GUI behavior can be found at [[Modifying objects]] page).   
 
-<img width="371" height="238" alt="panel_transform" src="https://github.com/user-attachments/assets/1b85fac5-848d-43c8-8987-19defb0e2679" />  
+<img width="361" height="266" alt="panel_transform2" src="https://github.com/user-attachments/assets/6b3651fa-0ebd-481e-82af-02333ab488bb" />  
    
   
 For volumetric data, each channel is treated in BVB as a separate source,  
 so if you want to clip all channels together, [select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) them all.  
 
 The tabbed pane at the bottom modifies object's transformation:  
-the position ("Center/Translate" tab), orientation ("Rotate (L/W)") and scale ("Scale").  
+position ("Center/Translate" tab), orientation ("Rotate (L/W)"), scale ("Scale"), and shear ("Deskew").  
 
-Each tab has three sliders (with adjustable bounds, [see here](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders)),   
+Each of the first three tabs has three sliders (with adjustable bounds, [see here](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects#range-and-regular-sliders)),   
 corresponding to X (red), Y (green), and Z (blue) axes (from top to bottom).  
 
 The single red X button <img width="38" height="38" alt="button_X_single" src="https://github.com/user-attachments/assets/b8b8e225-3d37-4d88-be6a-e107da0ae6d7" /> resets to default the settings   
-of a single, currently selected tab ("Center", "Rotate" or "Scale").  
+of a single, currently selected tab ("Center", "Rotate", "Scale" or "Deskew").  
 
 The double red X button <img width="36" height="36" alt="button_XX_double" src="https://github.com/user-attachments/assets/309a8a3e-3a53-4cfd-95fd-4a9bc4df1620" /> resets all transformation settings to default (initial).   
 
@@ -25,7 +25,7 @@ The double red X button <img width="36" height="36" alt="button_XX_double" src="
 of the corresponding [clipping cubes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) (if present).    
 
 The toggle button next to it specifies the coordinate system mode      
-that is used by the GUI. It can be in two states:   
+that is used by the plugin. It can be in two states:   
 - <img width="36" height="36" alt="button_coord_local" src="https://github.com/user-attachments/assets/cf08ae37-cdb0-4079-9739-f4a6fc0fbf39" /> local coordinate system of the object. The origin (zero) is located   
 at the center of the object's bounding box;  
 - <img width="36" height="36" alt="button_coord_global" src="https://github.com/user-attachments/assets/74a3a08e-1986-4dcf-94a7-07a9d8d3ca0e" /> global "world" coordinates.   
@@ -85,6 +85,20 @@ You can change scale values to adjust object size (or correct voxel size).
 
 It does not depend on the coordinate system.  
 
+## Deskew tab
+
+This tab can be used to deskew "on-the-fly" (lattice) light-sheet data or data   
+that comes from custom Oblique Plane Microscopy (OPM) microscopes.   
+It is assumed that the data is skewed along YZ, i.e., XY planes are tilted.   
+
+
+  
+The applied transformation does not depend on the coordinate system and   
+it does not affect the clipping region position and shape.
+
+For a proper "coverslip transform", you can add rotation via deskew angle   
+in the "Rotation" tab.
+
 ## Manual transformation mode 
 
 Using [shortcut](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shortcuts) **`T`** toggles "Manual transformation mode"   
@@ -100,8 +114,8 @@ and **`Right Mouse button`** drag to translate them in the plane of view.
 
 
 
-The rotation transformation center depends on the coordinate system mode,   
-for local, the center is at the object's center, for global, the center of the viewport.   
+The rotation transformation center depends on the coordinate system mode:   
+for local, the center is at the object's center. For global, the center of the viewport.   
 
 You can change the coordinate system mode while in the manual transform mode (via button),   
 as well as a set of currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) (using **`E`** (+ **`⇧ Shift`**  or + **`⌃ Ctrl`**) shortcuts).
