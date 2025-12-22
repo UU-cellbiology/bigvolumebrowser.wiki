@@ -91,13 +91,9 @@ This tab can be used to deskew "on-the-fly" (lattice) light-sheet data or data
 that comes from custom Oblique Plane Microscopy (OPM) microscopes.   
 It is assumed that the data is skewed along YZ, i.e., XY planes are tilted.   
 
-
+![deskew](https://github.com/user-attachments/assets/7321d1de-d89d-4337-bb62-966c8810e056)
   
-The applied transformation does not depend on the coordinate system and   
-it does not affect the clipping region position and shape.
-
-For a proper "coverslip transform", you can add rotation via deskew angle   
-in the "Rotation" tab.
+The applied transformation does not depend on the coordinate system.
 
 ## Manual transformation mode 
 
