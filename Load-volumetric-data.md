@@ -91,7 +91,7 @@ most probably, it will be done through [MoBIE](https://mobie.github.io/) integra
 
 You can load and "on-the-fly" deskew data coming from (lattice) light sheet systems.
 Just load non-deskewed data as usual (see above) and go to Transform card panel  
-and set the angle to the desired value in the "Deskew" tab.     
+and set the angle to the desired value in the ["Deskew" tab](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects#deskew-tab).     
 It is assumed that the data is skewed (sheared) in the YZ direction.   
 Keep in mind that the plugin reads and applies voxel sizes from the data 
 (you can change it using "Scale" tab of Transform panel).
