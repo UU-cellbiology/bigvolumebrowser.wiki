@@ -1,4 +1,8 @@
-## 0.0.6 (coming soon)
+## 0.0.7
+
+- fixed deskew/translate/rotate transform order.
+
+## 0.0.6
 
 - added a separate "Deskew" panel to the Transform card panel + removed filename check for LLS;
 - added 32-bit support for all input volume data (bump in `bvv-playground` version);
