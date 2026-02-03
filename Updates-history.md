@@ -1,3 +1,8 @@
+## 0.0.8 (coming soon)
+
+- added animation panel;
+- loading data with auto-pyramidize is an option (TODO);
+
 ## 0.0.7
 
 - fixed deskew/translate/rotate transform order.
