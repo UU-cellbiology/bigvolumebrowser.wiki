@@ -2,6 +2,9 @@
 
 - added animation panel;
 - loading data with auto-pyramidize is an option (TODO);
+- changed location of icons and shaders in `resources` to avoid conflicts with other plugins;
+- deskew angle GUI is now limited to the range values (to avoid singularities);
+- visual `AffineTransform3D` interpolation is now straightforward;
 
 ## 0.0.7
 
@@ -11,7 +14,7 @@
 
 - added a separate "Deskew" panel to the Transform card panel + removed filename check for LLS;
 - added 32-bit support for all input volume data (bump in `bvv-playground` version);
-- changed the way the input `Source` is wrapped, instead of converting eveything to 16-bit, 8-bit and 32-bit sources are wrapped in their own way. So there is less memory required for 8-bit and no need for conversion og 32-bit data (relevant for MoBIE integration); 
+- changed the way the input `Source` is wrapped. Instead of converting everything to 16-bit, now 8-bit and 32-bit sources are wrapped in their own way. So there is less memory required for 8-bit and no need for conversion og 32-bit data (relevant for MoBIE integration); 
 
 ## 0.0.5
 
