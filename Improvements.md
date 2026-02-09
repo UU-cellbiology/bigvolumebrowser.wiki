@@ -9,6 +9,7 @@ If you feel like the priority level should be changed, please reach out.
 - add "Navigation" panel, rotating view around axes at specified angle + positioning;
 - add option to remove (delete) object;
 - change color volume info upon background color change;
+- fix rendering of clipped planes in surface/lighting modes;
 
 ### middle priority
 
