@@ -6,7 +6,8 @@ or using 3D rendering canvas.
 
 All visible objects can be selected on the canvas using **`⌃ Ctrl`** + **`A`** shortcut.   
 
-If the display of bounding boxes is activated, the image of the selected objects' bounding box becomes highlighted.  
+If the display of bounding boxes is activated, 
+the outline of the selected objects' bounding boxes become highlighted.  
 
 Once selected, you can quickly [focus on them](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#centering-view-on-selected-objects).
 
