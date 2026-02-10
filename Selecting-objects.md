@@ -44,10 +44,11 @@ It will select a single object.
 ![selection_canvas3D](https://github.com/user-attachments/assets/f2d0debf-387c-4c37-8f59-f0392c0b6568)
 
 
-If there are multiple objects positioned along   
-the mouse click ray in 3D space, **`E`** will select the closest to the camera.  
+If there are multiple objects positioned along the mouse click ray in 3D space,    
+**`E`** will select the closest to the camera.  
 The same applies to **`⌃ Ctrl`** + **`E`**, which toggles the selection of the closest object.   
 **`⇧ Shift`** + **`E`** is going to add (again) the closest to the camera   
 object _that is not currently selected_.    
-If you "click" shortcut **`E`** in an empty space,  
-the selection is going to be cleared.   
+If you "click" shortcut **`E`** in an empty space, the selection is going to be cleared.   
+And one more reminder, **`⌃ Ctrl`** + **`A`** select all visible objects.   
+
