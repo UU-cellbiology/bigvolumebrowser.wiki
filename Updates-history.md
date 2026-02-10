@@ -5,7 +5,7 @@
 - changed location of icons and shaders in `resources` to avoid conflicts with other plugins;
 - deskew angle GUI is now limited to the range values (to avoid singularities);
 - visual `AffineTransform3D` interpolation is now straightforward;
-- added "Ctrl + A" canvas shortcut/action to select all visible objects.
+- added **`⌃ Ctrl`** + **`A`** canvas shortcut/action to select all visible objects.
 
 ## 0.0.7
 
