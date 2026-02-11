@@ -5,7 +5,9 @@
 - changed location of icons and shaders in `resources` to avoid conflicts with other plugins;
 - deskew angle GUI is now limited to the range values (to avoid singularities);
 - visual `AffineTransform3D` interpolation is now straightforward;
-- added **`⌃ Ctrl`** + **`A`** canvas shortcut/action to select all visible objects.
+- added **`⌃ Ctrl`** + **`A`** canvas shortcut/action to select all visible objects;
+- fixed (hopefully) restoration of viewer/camera transform after restart (now async);
+- fixed restart throwing exception caused by early addition of `TimePointListener`.
 
 ## 0.0.7
 
