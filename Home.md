@@ -15,7 +15,7 @@ allowing smooth exploration of datasets [larger than GPU memory](https://github.
 
 **Begin with:**
 * **[[How to install plugin]]**
-* **[[Getting started]]**
+* **[[Getting started]] (text) or [video tutorial](https://www.youtube.com/watch?v=c0frU3WpfwE)** (thanks to [@jomaydc](https://forum.image.sc/u/jomaydc/summary))
 
 **Manuals**
 * **[[Navigation]]**
