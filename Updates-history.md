@@ -1,6 +1,7 @@
 ## 0.0.8 (coming soon)
 
 - added animation panel;
+- added "Center view" and "Toggle visibility" buttons to the View panel;
 - loading data with auto-pyramidize is an option (TODO);
 - changed location of icons and shaders in `resources` to avoid conflicts with other plugins;
 - deskew angle GUI is now limited to the range values (to avoid singularities);
