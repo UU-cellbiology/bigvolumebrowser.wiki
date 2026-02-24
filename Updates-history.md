@@ -3,13 +3,15 @@
 - added animation panel;
 - added "Center view" and "Toggle visibility" buttons to the [[View card panel]];
 - loading data with auto-pyramidize is an option;
+- added initial loading of volumetric data in a separate thread before adding it to BVV; 
 - changed location of icons and shaders in `resources` to avoid conflicts with other plugins;
 - deskew angle GUI is now limited to the range values (to avoid singularities);
 - visual `AffineTransform3D` interpolation is now straightforward;
 - added **`⌃ Ctrl`** + **`A`** canvas shortcut/action to select all visible objects;
 - "focus on loaded objects" option now also selects loaded objects;
 - fixed (hopefully) restoration of viewer/camera transform after restart (now async);
-- fixed restart throwing exception caused by early addition of `TimePointListener`.
+- fixed restart throwing exception caused by early addition of `TimePointListener`;
+- changed some ``SwingWorker`` methods to properly ``publish`` the progress in UI.
 
 ## 0.0.7
 
