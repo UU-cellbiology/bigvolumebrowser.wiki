@@ -18,6 +18,7 @@ and "Add shapes" panel loads [point clouds](https://github.com/UU-cellbiology/bi
 > The amount of loaded data (volumes/shapes) that it can handle  
 > will depend on the GPU card memory. So for "heavy load duty" applications  
 > a card with a large amount of GPU memory is recommended.  
+> You need to set available GPU memory in [[BVV settings]].  
 
 Once some 3D data is loaded, it should appear in the "All objects" tree view.  
 Now it is a good time to check how to use [[Navigation]].  
