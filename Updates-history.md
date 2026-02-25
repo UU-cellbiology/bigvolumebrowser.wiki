@@ -2,6 +2,8 @@
 
 - added animation panel;
 - added "Center view" and "Toggle visibility" buttons to the [[View card panel]];
+- modified BDV MultiBox overlay to include shapes and their visibility;
+- added optional "Blender style" XYZ axis rotation gizmo overlay; 
 - data loading with auto-pyramidize can now be specified in the settings;
 - added initial loading of volumetric data in a separate thread before adding it to BVV; 
 - changed location of icons and shaders in `resources` to avoid conflicts with other plugins;
