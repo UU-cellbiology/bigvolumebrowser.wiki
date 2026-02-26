@@ -10,6 +10,7 @@
 - deskew angle GUI is now limited to the range values (to avoid singularities);
 - visual `AffineTransform3D` interpolation is now straightforward;
 - changed behaviour of BDV alignment to XY, ZY, and ZX planes (independent of the source, to world planes); 
+- changed alignment to those planes in a more "3D-friendly" way (so Z is up or towards the viewer);
 - added **`⌃ Ctrl`** + **`A`** canvas shortcut/action to select all visible objects;
 - "focus on loaded objects" option now also selects loaded objects;
 - fixed (hopefully) restoration of viewer/camera transform after restart (now async);
