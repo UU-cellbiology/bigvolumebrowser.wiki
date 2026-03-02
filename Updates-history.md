@@ -1,9 +1,11 @@
 ## 0.0.8 (coming soon)
 
 - added animation panel;
-- added "Center view" and "Toggle visibility" buttons to the [[View card panel]];
+- added many new camera (view) navigation buttons to the [[View card panel]];
+- added save/load scene state buttons/fi
 - modified BDV MultiBox overlay to include shapes and their visibility;
-- added optional "Blender style" XYZ axis rotation gizmo overlay; 
+- added optional "Blender style" XYZ axes rotation gizmo overlay; 
+- added "transform mode" overlay rendering;
 - data loading with auto-pyramidize can now be specified in the settings;
 - added initial loading of volumetric data in a separate thread before adding it to BVV; 
 - changed location of icons and shaders in `resources` to avoid conflicts with other plugins;
