@@ -2,7 +2,7 @@
 
 - added [[Animation panel]] + the whole bunch of things around it;
 - added many new camera (view) navigation buttons to the [[View card panel]];
-- added save/load scene state buttons/fi
+- added save/load scene state buttons/functionality;
 - modified BDV MultiBox overlay to include shapes and their visibility;
 - added optional "Blender style" XYZ axes rotation gizmo overlay; 
 - added "transform mode" overlay rendering;
