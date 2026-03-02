@@ -1,6 +1,6 @@
 ## 0.0.8 (coming soon)
 
-- added [[Animation card panel]];
+- added [[Animation panel]];
 - added many new camera (view) navigation buttons to the [[View card panel]];
 - added save/load scene state buttons/fi
 - modified BDV MultiBox overlay to include shapes and their visibility;
