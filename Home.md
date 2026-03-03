@@ -11,7 +11,9 @@ It can show volumetric microscopy data, SMLM datasets, and geometric objects (po
 Objects can be clipped and transformed freely in 3D, and it works with timelapse data.
 
 BVB performs lazy loading and supports a multi-scale pyramidal data formats,   
-allowing smooth exploration of datasets [larger than GPU memory](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files).
+allowing smooth exploration of datasets [larger than GPU memory](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files).  
+
+It supports rendering of 3D visualization movies using key frame animation interface.
 
 **Begin with:**
 * **[[How to install plugin]]**
@@ -23,6 +25,7 @@ allowing smooth exploration of datasets [larger than GPU memory](https://github.
 * **[Select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects), [modify](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects) objects**
 * **Render [volumes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Sources-(volumes)-render), [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Mesh-render), [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Point-cloud-(spots)-render)**
 * **Objects [clipping](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and [transformation](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects)**
+* **[[Animation panel]]**
 
 <br /> 
 
@@ -32,4 +35,5 @@ What's next here? See the development [roadmap](https://github.com/UU-cellbiolog
 Want to contribute? Submit a [PR](https://en.wikipedia.org/wiki/Fork_and_pull_model). Or create an [issue](https://github.com/UU-cellbiology/bigvolumebrowser/issues).  
 Wanna see live progress on development? Check [this feed](https://bsky.app/hashtag/bigvolumebrowser).  
 Not happy with it? Something is fundamentally wrong?  
-Consider [alternative open-source tools for 3D viewing](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Alternative-3D-viewers).   
+Consider [alternative open-source tools for 3D viewing](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Alternative-3D-viewers).  
+Like it? Give it a star on GitHub.    
