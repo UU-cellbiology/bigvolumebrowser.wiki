@@ -91,8 +91,8 @@ Animation rendering settings can be specified in the dialog behind
 **Render scalebar** is an option to show/include the scalebar in the rendered movie. 
 
 **Maximum frame render limit (s)** puts a cap on the maximum time that BVB spends rendering a single output movie frame.  
-Why it is needed and what happens? After switching to a new movie timepoint render, BVV/BVB waits for all volumetric data to be loaded at the best possible resolution.  
+Why is it needed and what happens? After switching to a new movie timepoint render, BVV/BVB waits for all volumetric data to be loaded at the best possible resolution.  
 
 For large pyramidal datasets, it can take some time for BVV to load, cache, and render the volumetric dataset from disk or network. So the rendering can appear "stuck".
 In many cases, full loading is not necessary, and the rendered time frame picture already looks good. 
-Therefore, this limit prevents BVV stalling and speeds up the loading process.  
+Therefore, this limit prevents BVV stalling and speeds up the rendering process.  
