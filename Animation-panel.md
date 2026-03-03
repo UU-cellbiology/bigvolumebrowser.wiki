@@ -29,9 +29,12 @@ storing the scene and **currently present** objects' states.
 If some initial keyframes are created, and then a new object (volume or mesh) is added to BVB,   
 it will not be present in those keyframes, only in the newly made ones after addition.   
 If you want to add this object, double-click on any of the previous keyframe,   
-set the object settings and press **Replace** button.
+set the object settings and press **Replace** button.   
 
-Here is a short illustration of the idea:  
+The button **Edit** allows to change the keyframe name, its position in the timeline   
+and the style of transition ([easing](https://easings.net/)) to the next keyframe (linear, easy-in, easy-out, easy-in-out).
+
+Here is a simple illustration of the workflow:  
 
 ![animation_example](https://github.com/user-attachments/assets/198969b4-f4ef-457f-81b1-3971a0ce5589)
 
