@@ -13,6 +13,7 @@ The addition of a new keyframe can change this numbering.
 
 The vertical bar and slider on the left side of the list represent the duration of the animation,  
 and the time slider knob marks the current position in the "animation movie" timeframe.   
+You can move the slider to navigate along it.   
 
 The positions of keyframes are marked with corresponding numbers on the left, while corresponding   
 time ticks are shown on the right.   
@@ -23,8 +24,12 @@ Switching off the "**Slider update**" toggle button disables this function.
 Double-clicking on the keyframe in the list snaps the time slider to its position.     
 
 The buttons on the right side can **Add**, **Replace**, **Edit** or **Delete** keyframes in the list.  
-When the button **Add** is pressed, a new keyframe is created, storing the current scene/object states   
-at the current position of the slider.  
+When the button **Add** is pressed, a new keyframe is created at the current position of the slider,  
+storing the scene and **currently present** objects' states.    
+If some initial keyframes are created, and then a new object (volume or mesh) is added to BVB,   
+it will not be present in those keyframes, only in the newly made ones after addition.   
+If you want to add this object, double-click on any of the previous keyframe,   
+set the object settings and press **Replace** button.
 
 Here is a short illustration of the idea:  
 
@@ -59,5 +64,20 @@ During the animation rendering, the card panel is hidden, and the 3D canvas is r
 The progress is displayed in the FIJI progress bar.  
 The render can be interrupted at any moment by pressing the **`Esc`** button. 
   
+### Saving and loading animation timeline
 
+As their names suggest, the buttons **Save** and **Load** perform saving and loading   
+of the current animation timeline in the [JSON](https://en.wikipedia.org/wiki/JSON) text (readable) format.   
+
+
+It is important to keep in mind that loading of the stored timeline   
+**does not load objects itself**,   
+you will need to do it yourself (the order of addition is not important).  
+It just applies saved settings to existing objects.   
+
+
+If some new objects are loaded in BVB that were not present at the moment of the timeline saving, 
+their state will not be changed upon loading.  
+If some objects were present at the saving moment, but not loaded to BVB,   
+they will be skipped (a warning will be printed in Log window).
   
