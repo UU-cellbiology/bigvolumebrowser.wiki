@@ -1,4 +1,6 @@
-## 0.0.8 (coming soon)
+## 0.0.8 
+
+Major update
 
 - added [[Animation panel]] + the whole bunch of things around it;
 - added many new camera (view) navigation buttons to the [[View card panel]];
@@ -27,9 +29,11 @@
 
 - added a separate "Deskew" panel to the Transform card panel + removed filename check for LLS;
 - added 32-bit support for all input volume data (bump in `bvv-playground` version);
-- changed the way the input `Source` is wrapped. Instead of converting everything to 16-bit, now 8-bit and 32-bit sources are wrapped in their own way. So there is less memory required for 8-bit and no need for conversion og 32-bit data (relevant for MoBIE integration); 
+- changed the way the input `Source` is wrapped. Instead of converting everything to 16-bit, now 8-bit and 32-bit sources are wrapped in their own way. So there is less memory required for 8-bit and no need for conversion of 32-bit data (relevant for MoBIE integration); 
 
 ## 0.0.5
+
+Major update 
 
 - added isosurface rendering mode for volumes;
 - added shaded/shiny lighting modes for volumetric/surface source rendering modes;
