@@ -36,4 +36,4 @@ Want to contribute? Submit a [PR](https://en.wikipedia.org/wiki/Fork_and_pull_mo
 Wanna see live progress on development? Check [this feed](https://bsky.app/hashtag/bigvolumebrowser).  
 Not happy with it? Something is fundamentally wrong?  
 Consider [alternative open-source tools for 3D viewing](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Alternative-3D-viewers).  
-Like it? Give it a star on GitHub.    
+Like it? Spread the word and give it a star on GitHub.    
