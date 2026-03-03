@@ -2,22 +2,38 @@ The "View" card panel provides means to help navigation/camera positioning and a
    
 <img width="377" height="170" alt="ViewPanel" src="https://github.com/user-attachments/assets/e61b0f5f-1afc-49d7-b8e3-81cb39212e37" />
 
-## Appearance
+### Appearance
 
 * <img width="44" height="44" alt="toggle_visibility" src="https://github.com/user-attachments/assets/966d8715-d9b1-4ee8-8498-75b6c099b503" /> button toggles (on/off) visibility of [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects), also shortcut **`V`**. 
 
 * <img width="44" height="44" alt="button_bounding_box" src="https://github.com/user-attachments/assets/26dff539-4bee-4c0e-acdf-cfd8aa2adc30" /> toggle button switches on/off the visibility of bounding boxes around objects.  
 
 * <img width="44" height="44" alt="button_proj_perspective" src="https://github.com/user-attachments/assets/d1234bfa-2d28-4489-8063-2518553513a1" /> perspective and <img width="44" height="44" alt="button_proj_ortho" src="https://github.com/user-attachments/assets/f362bbde-93cb-49e1-88db-5d244b6cbfe1" />
- orthographic [3D projections](https://en.wikipedia.org/wiki/3D_projection) are toggled by this button.
+ orthographic [3D projections](https://en.wikipedia.org/wiki/3D_projection) are toggled by this button.  
 
-## Camera views
+* <img width="42" height="42" alt="axesGizmo" src="https://github.com/user-attachments/assets/eb3b33b6-6188-4ffb-82c2-24191253bcc1" /> button toggles [Navigation gizmo](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#3d-axes-navigation-gizmo) (scene XYZ axes visualization)
+
+### Camera views
 
 * <img width="44" height="44" alt="center_icon" src="https://github.com/user-attachments/assets/736a4e52-87c6-4072-95f5-668df4af34d1" />  button will put [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects) in the middle of the canvas (center, focus on them), shortcut **`C`**.   
+* <img width="42" height="42" alt="alignX" src="https://github.com/user-attachments/assets/f4d855c9-171e-4850-a658-30e2a347b927" /> <img width="42" height="42" alt="alignY" src="https://github.com/user-attachments/assets/7228ab9a-914a-42ac-95fb-0dc1805335c0" /> <img width="42" height="42" alt="alignZ" src="https://github.com/user-attachments/assets/f36688d1-2071-40f3-846d-85ace357d96f" /> buttons rotate view, so the corresponding axis looks towards the camera.
 
-* <img width="44" height="44" alt="button_settings" src="https://github.com/user-attachments/assets/a2a52e36-78af-4c1a-9323-f3d988869db5" /> button invokes the view settings dialog.   
+
+### Rotate views 90 degrees
+
+<img width="42" height="42" alt="rotateX" src="https://github.com/user-attachments/assets/cf1d110a-2b34-430a-a31a-f039323d8e8d" />
+<img width="42" height="42" alt="rotateY" src="https://github.com/user-attachments/assets/1884e58f-3a88-4e20-a9b3-5e822014c42e" />
+<img width="42" height="42" alt="rotateZ" src="https://github.com/user-attachments/assets/9e208359-b1e4-4541-9968-4210b4dcf5e0" /> buttons rotate view by 90 degrees along X, Y, or Z axis.  
+    
+If the first (toggle)
+<img width="42" height="42" alt="cameraView" src="https://github.com/user-attachments/assets/7bee97a3-64e8-414a-ac9a-5be721a7782c" />
+ button in this row displays camera, rotation will happen around current viewport axes.   
+If it is in the "world" state <img width="36" height="36" alt="world_view" src="https://github.com/user-attachments/assets/fb60b947-7577-462a-82b2-4e33ed6b6a2b" />, the rotation will happen around scene primary axes (reflected by [Navigation gizmo](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#3d-axes-navigation-gizmo)).   
+
 
 ### Settings 
+
+<img width="44" height="44" alt="button_settings" src="https://github.com/user-attachments/assets/a2a52e36-78af-4c1a-9323-f3d988869db5" /> button invokes the view settings dialog.  
 
 **Background color** specifies 3D canvas background color. 
 
