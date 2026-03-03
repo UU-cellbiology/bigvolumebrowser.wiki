@@ -29,7 +29,11 @@ buttons of the [[View card panel]], or
 In the top right corner of the canvas (by default) a Navigation gizmo (the XYZ axis visualizer) is displayed.   
 <img width="96" height="103" alt="navigation_gizmo" src="https://github.com/user-attachments/assets/64d758f9-2729-4b52-b13a-e9c81af197da" />
 It is used to align the camera view.     
-Click on the X, Y, or Z axis letters to instantly align the view to that orientation. 
+Click on the X, Y, or Z axis letters to instantly align the view to that orientation.   
+
+![axes_gizmo_teddy](https://github.com/user-attachments/assets/85ade5bf-d22f-4a64-b10f-268c163ed721)
+
+
 
 ### Centering view on selected objects
 
@@ -37,7 +41,7 @@ If the mouse cursor is inside BVB window and the shortcut **`C`** is pressed,
 BVB will "focus" on the currently [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects)  
 (position the view so they are at the center).  
 Alternatively, you can use 
-<img width="44" height="44" alt="centerButton" src="https://github.com/user-attachments/assets/519433a6-c191-46ba-b2aa-205013f0eaf4" /> button in the [[View card panel]].
+<img width="44" height="44" alt="centerButton" src="https://github.com/user-attachments/assets/519433a6-c191-46ba-b2aa-205013f0eaf4" /> button in the [[View card panel]] (read for more info).
 
 
 ![centering](https://github.com/user-attachments/assets/ca9c82d0-32ec-4f57-aacd-47b023abed11)
@@ -52,6 +56,11 @@ The view can be rotated by 90 degrees along X, Y, or Z axis using
 <img width="42" height="42" alt="rotateY" src="https://github.com/user-attachments/assets/1884e58f-3a88-4e20-a9b3-5e822014c42e" />
 <img width="42" height="42" alt="rotateZ" src="https://github.com/user-attachments/assets/9e208359-b1e4-4541-9968-4210b4dcf5e0" />
  buttons of the [[View card panel]].
+
+### Save and load scene/objects state
+
+It is possible to store/restore the current camera view, time point, and all object settings   
+using [[View card panel]] save and load buttons.  
 
 ### Bookmarks
 
