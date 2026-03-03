@@ -12,19 +12,20 @@ it has its sequential number in the square brackets before its name.
 The addition of a new keyframe can change this numbering.   
 
 The vertical bar and slider on the left side of the list represent the duration of the animation,  
-and the slider knob marks the current position of the "animation movie".   
+and the time slider knob marks the current position in the "animation movie" timeframe.   
 
 The positions of keyframes are marked with corresponding numbers on the left, while corresponding   
-time marks are shown on the right.   
+time ticks are shown on the right.   
 
 If the slider is positioned between two adjacent keyframes, BVB automatically interpolates   
-the scene and objects settings/properties between those two keyframes (if more than one keyframe is present).   
-Switching off the "**Slider update**" toggle button disables this function.   
+the scene and objects' settings/properties between those two keyframes (if more than one keyframe is present).   
+Switching off the "**Slider update**" toggle button disables this function.  
+Double-clicking on the keyframe in the list snaps the time slider to its position.     
 
 The buttons on the right side can **Add**, **Replace**, **Edit** or **Delete** keyframes in the list.  
 When the button **Add** is pressed, a new keyframe is created, storing the current scene/object states   
 at the current position of the slider.
 
-Changing the value of **Total time (s)**  field adjusts the duration of the animation.  
+Changing the value of the **Total time (s)** field adjusts the duration of the animation.  
 In this case, a new dialog appears with different options to remap the positions of existing keyframes.
  
