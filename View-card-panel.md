@@ -38,7 +38,7 @@ and
 <img width="42" height="42" alt="sceneLoad" src="https://github.com/user-attachments/assets/656f3227-69f6-454d-b597-1e7b3559ae1b" /> allow to save and load current scene state:   
 the camera orientation, time point and state of all **currently present** objects.   
 
-It **does not** load objects itself, you will need to do it yourself.   
+It **does not** load objects itself, you will need to do it yourself (the order of addition is not important).   
 If some new objects appeared since the save, their state will not be changed upon loading.   
 If some objects are missing, they will be skipped (a warning will be printed in Log window).  
 
