@@ -19,7 +19,7 @@ The "View" card panel provides means to help navigation/camera positioning and a
 * <img width="42" height="42" alt="alignX" src="https://github.com/user-attachments/assets/f4d855c9-171e-4850-a658-30e2a347b927" /> <img width="42" height="42" alt="alignY" src="https://github.com/user-attachments/assets/7228ab9a-914a-42ac-95fb-0dc1805335c0" /> <img width="42" height="42" alt="alignZ" src="https://github.com/user-attachments/assets/f36688d1-2071-40f3-846d-85ace357d96f" /> buttons rotate view, so the corresponding axis looks towards the camera.
 
 
-### Rotate views 90 degrees
+### Rotate view 90 degrees
 
 <img width="42" height="42" alt="rotateX" src="https://github.com/user-attachments/assets/cf1d110a-2b34-430a-a31a-f039323d8e8d" />
 <img width="42" height="42" alt="rotateY" src="https://github.com/user-attachments/assets/1884e58f-3a88-4e20-a9b3-5e822014c42e" />
@@ -29,6 +29,21 @@ If the first (toggle)
 <img width="42" height="42" alt="cameraView" src="https://github.com/user-attachments/assets/7bee97a3-64e8-414a-ac9a-5be721a7782c" />
  button in this row displays camera, rotation will happen around current viewport axes.   
 If it is in the "world" state <img width="36" height="36" alt="world_view" src="https://github.com/user-attachments/assets/fb60b947-7577-462a-82b2-4e33ed6b6a2b" />, the rotation will happen around scene primary axes (reflected by [Navigation gizmo](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#3d-axes-navigation-gizmo)).   
+
+### Save and load scene state
+
+Buttons 
+<img width="42" height="42" alt="sceneSave" src="https://github.com/user-attachments/assets/746cfa6e-55fd-4d95-a487-16fa16be9fb1" />
+and 
+<img width="42" height="42" alt="sceneLoad" src="https://github.com/user-attachments/assets/656f3227-69f6-454d-b597-1e7b3559ae1b" /> allow to save and load current scene state:   
+the camera orientation, time point and state of all **currently present** objects.   
+
+It **does not** load objects itself, you will need to do it yourself.   
+If some new objects appeared since the save, their state will not be changed upon loading.   
+If some objects are missing, they will be skipped (a warning will be printed in Log window).  
+
+The scene state is saved in [JSON](https://en.wikipedia.org/wiki/JSON) text format,    
+hopefully it is self-explanatory and can be edited in text editor.   
 
 
 ### Settings 
