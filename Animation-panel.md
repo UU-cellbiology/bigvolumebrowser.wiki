@@ -86,7 +86,7 @@ Animation rendering settings can be specified in the dialog behind
 <img width="44" height="44" alt="button_settings" src="https://github.com/user-attachments/assets/a549af32-e627-4882-ac32-140353d86935" />
  button.  
 
-**Render BVV multibox option** specifies if you want to include a multibox (usually rendered in the top left corner of the canvas) in the final render.
+**Render BVV multibox option** shows a multibox (usually rendered in the top left corner of the canvas) in the final render.
 
 **Render scalebar** is an option to show/include the scalebar in the rendered movie. 
 
