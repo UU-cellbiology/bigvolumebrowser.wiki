@@ -103,8 +103,8 @@ Using [shortcut](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shortcu
 In this mode [[Navigation]], mouse actions do not change the view,   
 but rather applied to [selected objects](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects).  
 
-You can use **`Left Mouse button`** drag to rotate objects    
-and **`Right Mouse button`** drag to translate them in the plane of view.   
+You can use <img width="10" src="https://upload.wikimedia.org/wikipedia/commons/2/27/LMB_click.svg">**`Left Mouse button`** drag to rotate objects    
+and <img width="10" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/RMB_click.svg">**`Right Mouse button`** drag to translate them in the plane of view.   
 
 ![transform_manual](https://github.com/user-attachments/assets/8b3b57b6-6998-4ded-a149-2a4b6ae0c2f6)
 
