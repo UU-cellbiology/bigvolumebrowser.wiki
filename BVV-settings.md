@@ -1,32 +1,54 @@
-Rendering settings of 3D canvas ([BVV](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) behind it) dialog   
-can be called using **`F10`** shortcut.   
+For the proper BVB usage, it is important to setup the rendering parameters of 3D canvas ([BVV = BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) behind it)   
+using the dialog below (shortcut **`F10`**).   
 
-<img width="587" height="544" alt="BVV_settings" src="https://github.com/user-attachments/assets/6f8de006-08cd-465d-995b-a8486b7ce355" />
+<img width="618" height="681" alt="BVV_settings" src="https://github.com/user-attachments/assets/ccbdd421-2f4e-43c9-8e69-03fd6002b3c7" />
 
-The change in some settings (all apart from the last three) will cause BVB restart   
-and reloading all the data. So some object parameters can be lost.
 
-**GPU cache size (in MB)** defines how much of the volumetric data can be uploaded to the GPU and finally shown on the screen.  
-In principle, it should be more than the summary size of all loaded volumes (at each time point).  
-A safe starting value is 90% of your GPU memory. Many modern GPU   
-can use "a regular" RAM when they are out of their own, so you can    
-try increasing this value even larger.      
+The change in some settings (all top apart from the last three) will cause BVB restart   
+and all the data/objects inside are going to be reloaded.   
+It is not a very clean process, so some object parameters can be lost.   
+So it is better to make it with an empty BVB.
+
+### GPU usage settings
+
+**GPU cache size (in MB)** probably is the most important parameter.  
+It defines how much of the volumetric data can be uploaded to the GPU and finally shown on the screen.  
+For the "raw", single resolution data, it should be more than the summary size of all loaded volumes (at each time point).   
+Otherwise, only a subset will be loaded and shown on the screen.   
+For the pyramidal data/file formats, it is not crucial (BDV XML, Imaris, OME-Zarr),   
+since different smaller resolution levels can be loaded.   
+
+In short, a safe starting value is 70-90% of your GPU (video) memory.  
+Many modern GPU (especially on laptops) can use "a regular" RAM when they are out of their own,  
+so you can try increasing this value even larger and check the BVB performance.      
 For really large input files, please refer to [loading large files](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files). 
+
+**GPU cache tile size** defines how the size of data chunks that are loaded into GPU memory.  
+Depending on the [specific GPU architecture](https://blender.stackexchange.com/questions/79384/what-is-gpu-tile-size-contingent-upon), optimal tile size can be different.   
+A good initial default size is 32. Decreasing its value will make the appearance of chunks fragments   
+faster (smaller chunks can be loaded faster), but it comes with an overhead.  
+
+### Viewport render resolution
 
 **Render width** and **height** specify the true "rendering resolution".   
 The rendered picture of these dimensions will be fitted to the current BVB window size.    
 The smaller resolution makes dataset navigation faster,   
 so typical settings for work are 800x600 or so (higher for a more detailed picture).  
 
+### Dither
 
-**Dither window size** and **number of dither samples**. The dither technique allows   
-rendering a dataset faster by raytracing fewer "screen" pixels and interpolating the values of unsampled pixels.  
-The overall picture becomes a bit blurry, but it appears faster.   
-Try to increase the window size/decrease samples number if there is a substantial delay in rendering.    
+**Dither window size** and **number of dither samples**.   
+The dither technique allows rendering a dataset faster by raytracing fewer "screen" pixels 
+and interpolating the values of the rest (unsampled) pixels.  
+The overall picture becomes a bit blurry, but it appears faster.  
+For example, if you rotate a volume with a mouse really fast, the dither is used, and the volume appears blurry,   
+since the full high-resolution rendering will require too much time to look smooth.   
+But once you stop mouse cursor interaction, there is a bit more time,   
+so the full resolution is rendered.   
+It is handy and used for manual interactive browsing and does not affect the rendering of animation movies.    
+Try to increase the window size/decrease the number of samples if there is a substantial delay in rendering.    
 
-**GPU cache tile size** defines how GPU memory is split into chunks for data loading. Depending on the [specific GPU architecture](https://blender.stackexchange.com/questions/79384/what-is-gpu-tile-size-contingent-upon), optimal tile size can be different. A good initial default size is 32, but increasing its size can speed up some renders.   
-
-### Perspective
+### Perspective camera
 
 **Camera position** and **Near/far clipping plane positions** parameters define [viewing frustum](https://en.wikipedia.org/wiki/Viewing_frustum) of the [perspective projection](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection) virtual camera.   
 See the picture below to get an idea.   
