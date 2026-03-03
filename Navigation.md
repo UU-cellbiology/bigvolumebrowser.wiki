@@ -4,7 +4,7 @@ Please, follow the link and read the page if you've never used BigDataViewer bef
 
 Once you have some object loaded, to manipulate it in 3D, start with ([similar to BDV](https://imagej.net/plugins/bdv/#basic-navigation)):
 *  **`Left Mouse button`** drag anywhere on the canvas to rotate the view.
-*  **`Right Mouse button`** anywhere on the canvas to translate the view.
+*  **`Right Mouse button`** drag anywhere on the canvas to translate the view.
 * **`⌃ Ctrl`** + **`⇧ Shift`** +  **`Mouse Wheel`**, or **`↑ Up`** and **`↓ Down`** keys to zoom in and out.
 * **`N`** and **`M`** (or **`[`** and **`]`**) pairs are used to change the current timepoint (in the case of timelapse data present).  
 
