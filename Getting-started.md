@@ -31,6 +31,6 @@ Geometric data appearance can be tweaked in [[Shapes render]].
 
 Both sources and shapes can be [clipped](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and [transformed](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects).   
 
-Finally, using [[Animation panel]] you can create a movie timeline and render the result.   
+Finally, using [[Animation panel]] you can create a visualization movie highlighting your 3D data and render the result.   
 
 Good luck with your data exploration!
