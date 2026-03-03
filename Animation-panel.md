@@ -24,8 +24,40 @@ Double-clicking on the keyframe in the list snaps the time slider to its positio
 
 The buttons on the right side can **Add**, **Replace**, **Edit** or **Delete** keyframes in the list.  
 When the button **Add** is pressed, a new keyframe is created, storing the current scene/object states   
-at the current position of the slider.
+at the current position of the slider.  
+
+Here is a short illustration of the idea:  
+
+![animation_example](https://github.com/user-attachments/assets/198969b4-f4ef-457f-81b1-3971a0ce5589)
+
 
 Changing the value of the **Total time (s)** field adjusts the duration of the animation.  
-In this case, a new dialog appears with different options to remap the positions of existing keyframes.
- 
+In this case, a new dialog appears with different options to remap the positions of existing keyframes.  
+
+The **play**/**stop** <img width="36" height="36" alt="play" src="https://github.com/user-attachments/assets/7f176200-2a10-405f-92df-1c9af31f3b4e" /> button toggles animation preview (not in the final quality).   
+If you right-click it, you can specify playing speed and the "back-and-forth" option.  
+
+### Rendering animation
+
+Once the timeline is ready, the <img width="36" height="36" alt="record" src="https://github.com/user-attachments/assets/5335d64d-266e-4224-9e02-7d0934e90db6" /> button launches the final rendering process.  
+In the newly opened dialog, you can specify "**Render FPS**": the number of Frames-Per-Second in the exported movie.    
+The values of **Render width/height (px)** determine the resolution of the output movie.  
+**NB:** two important things:
+1. The "true" viewport/3D engine rendering resolution is specified in [[BVV settings]].  
+We recommend that you set it in advance to the same value as in the render settings dialog.    
+2. The final dimensions of the output movie can be slightly different.   
+If you've set 800x600, the output can be 800x585 or similar.   
+It is going to be fixed in the future BVB releases.  
+If the real output height/width in pixels is **not an even number** (divisible by two),   
+you'd need to adjust the size to become even, since this is what all movie codecs are expecting.   
+
+In the next dialog, you'll need to select a folder to save the rendered output.  
+Currently, the animation is rendered only as a set of numbered PNG files,   
+that later can be assembled into a movie (in FIJI/ImageJ or somewhere else).  
+
+During the animation rendering, the card panel is hidden, and the 3D canvas is resized and locked.  
+The progress is displayed in the FIJI progress bar.  
+The render can be interrupted at any moment by pressing the **`Esc`** button. 
+  
+
+  
