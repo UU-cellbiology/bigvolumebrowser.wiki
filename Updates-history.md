@@ -1,6 +1,7 @@
 ## 0.0.9 (coming soon)  
 
 - fixed update synchronization for the property GUI of shapes and sources;
+- fixed saving dialogs errors with the displayed path.
 
 ## 0.0.8 
 
