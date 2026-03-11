@@ -31,9 +31,9 @@ If you feel like the priority level should be changed, please reach out.
 - add "scattering" effect for volumetric rendering;
 - add annotations;
 - add "depth-of-field" [rendering effect](https://bsky.app/profile/ekatrukha.bsky.social/post/3lxex32p5kc2w);
-- add [mesh smooth normals](https://bsky.app/profile/did:plc:ejkkydy2nv5q34y7st6zdnwz/post/3mcaiakegp222) rendering (a-la [Paintera](https://github.com/saalfeldlab/paintera));
 
 ### done
+- added [mesh smooth normals](https://www.youtube.com/watch?v=PMgjVJogIbc) rendering (a-la [Paintera](https://github.com/saalfeldlab/paintera));
 - added animation function/panel;
 - added elaborate "Navigation" panel (in View), rotating view around axes at specified angle + positioning;
 - added support for 32-bit images;
