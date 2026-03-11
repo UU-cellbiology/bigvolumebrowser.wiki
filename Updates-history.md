@@ -1,6 +1,6 @@
 ## 0.0.9 (coming soon)  
 
-- fixed shapes properties panels GUI update synchronization;
+- fixed update synchronization for the property GUI of shapes and sources;
 
 ## 0.0.8 
 
