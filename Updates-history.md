@@ -1,3 +1,7 @@
+## 0.0.9 (coming soon)  
+
+- fixed shapes properties panels GUI update synchronization;
+
 ## 0.0.8 
 
 Major update
