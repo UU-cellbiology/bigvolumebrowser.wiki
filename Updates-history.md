@@ -1,5 +1,6 @@
 ## 0.0.9 (coming soon)  
 
+- for meshes loaded without normals, perform removal of the duplicate vertices and [smooth average normal](https://www.youtube.com/watch?v=PMgjVJogIbc) calculation;
 - fixed update synchronization for the property GUI of shapes and sources;
 - fixed saving dialogs errors with the displayed path.
 
