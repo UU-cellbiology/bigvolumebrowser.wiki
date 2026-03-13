@@ -2,6 +2,7 @@
 
 - added negative axes to the [navigation gizmo](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#3d-axes-navigation-gizmo);
 - for meshes loaded without normals, perform removal of the duplicate vertices and [smooth average normal](https://www.youtube.com/watch?v=PMgjVJogIbc) calculation;
+- mapped zoom to mouse wheel scroll (+shift fast, +ctrl slow);
 - fixed update synchronization for the property GUI of shapes and sources;
 - fixed saving dialogs errors with the displayed path.
 
