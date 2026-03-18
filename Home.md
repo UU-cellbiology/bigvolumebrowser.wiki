@@ -17,7 +17,9 @@ It supports rendering of 3D visualization movies using key frame animation inter
 
 **Begin with:**
 * **[[How to install plugin]]**
-* **[[Getting started]] (text) or [video tutorial](https://www.youtube.com/watch?v=c0frU3WpfwE)** (thanks to [@jomaydc](https://forum.image.sc/u/jomaydc/summary))
+* **[[Getting started]]** (text) 
+* Short (12 min) **[video tutorial](https://www.youtube.com/watch?v=c0frU3WpfwE)** (thanks to [@jomaydc](https://forum.image.sc/u/jomaydc/summary))
+* Longer (1 h) **[extended video](https://www.youtube.com/watch?v=Z9rbxIqZNp8)**
 
 **Manuals**
 * **[[Navigation]]**
