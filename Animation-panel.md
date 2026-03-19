@@ -49,7 +49,10 @@ If you right-click it, you can specify playing speed and the "back-and-forth" op
 
 Once the timeline is ready, the <img width="36" height="36" alt="record" src="https://github.com/user-attachments/assets/5335d64d-266e-4224-9e02-7d0934e90db6" /> button launches the final rendering process.  
 In the newly opened dialog, you can specify "**Render FPS**": the number of Frames-Per-Second in the exported movie.    
-The values of **Render width/height (px)** determine the resolution of the output movie.  
+The values of **Movie width/height (px)** determine the resolution of the output movie.   
+
+If **Or use current [NNN x NNN] canvas/window size** checkbox is selected,   
+the size of output images/movie will be equal to the current BVB canvas size (displayed in the title).
 
 **NB:** One important thing:   
 The "true" viewport/3D engine rendering resolution is specified in [[3D rendering parameters]].  
@@ -87,11 +90,13 @@ they will be skipped (a warning will be printed in Log window).
 ### Settings
 Animation rendering settings can be specified in the dialog behind 
 <img width="44" height="44" alt="button_settings" src="https://github.com/user-attachments/assets/a549af32-e627-4882-ac32-140353d86935" />
- button.  
+ button. They apply both to movie render output and "make snapshot" functionality.     
 
 **Render BVV multibox option** shows a multibox (usually rendered in the top left corner of the canvas) in the final render.
 
-**Render scalebar** is an option to show/include the scalebar in the rendered movie. 
+**Render scalebar** is an option to show/include the scalebar in the rendered movie.  
+
+**Render axes gizmo** will include the [axes gizmo](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#3d-axes-navigation-gizmo) in the output.     
 
 **Maximum frame render limit (s)** puts a cap on the maximum time that BVB spends rendering a single output movie frame.  
 Why is it needed and what happens? After switching to a new movie timepoint render, BVV/BVB waits for all volumetric data to be loaded at the best possible resolution.  
