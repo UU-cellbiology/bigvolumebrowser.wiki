@@ -7,6 +7,7 @@
 - added "use current window size" option for the animation render;
 - added option to render axes gizmo in the animation;
 - renamed "BVV Settings" window to "3D rendering settings";
+- added "first start" BVB dialog and auto-invoke 3D settings (on the suggestion of [aafkegros](https://github.com/aafkegros));
 - fixed loading animation timeline (duration) in GUI;
 - fixed unintentional transform mode toggle in the animation;
 - fixed (hopefully) window and view restoration after animation or restart;
