@@ -32,8 +32,7 @@ It is used to align the camera view (similar to [Blender](https://docs.blender.o
 Click on the X, Y, or Z axis letters (or their negative counterparts)   
 to direct the scene's selected axis towards the viewer.  
 
-![axes_gizmo_teddy](https://github.com/user-attachments/assets/4a3e16e0-a4d1-4a46-911a-6a74d46d85ca)
-
+![axes_gizmo_teddy_white](https://github.com/user-attachments/assets/b4a8c4a1-4ecb-4120-80fa-227bc59c5434)
 
 
 ### Centering view on selected objects
