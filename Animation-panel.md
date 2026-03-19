@@ -50,14 +50,12 @@ If you right-click it, you can specify playing speed and the "back-and-forth" op
 Once the timeline is ready, the <img width="36" height="36" alt="record" src="https://github.com/user-attachments/assets/5335d64d-266e-4224-9e02-7d0934e90db6" /> button launches the final rendering process.  
 In the newly opened dialog, you can specify "**Render FPS**": the number of Frames-Per-Second in the exported movie.    
 The values of **Render width/height (px)** determine the resolution of the output movie.  
-**NB:** two important things:
-1. The "true" viewport/3D engine rendering resolution is specified in [[BVV settings]].  
-We recommend that you set it in advance to the same value as in the render settings dialog.    
-2. The final dimensions of the output movie can be slightly different.   
-If you've set 800x600, the output can be 800x585 or similar.   
-It is going to be fixed in the future BVB releases.  
-If the real output height/width in pixels is **not an even number** (divisible by two),   
-you'd need to adjust the size to become even, since this is what all movie codecs are expecting.   
+**NB:** One important thing:   
+The "true" viewport/3D engine rendering resolution is specified in [[3D rendering parameters]].  
+Then the image is just scaled to the specified width and height.   
+For the nice final renders, we recommend setting it up in advance   
+to the same value as in the render settings dialog.    
+
 
 In the next dialog, you'll need to select a folder to save the rendered output.  
 Currently, the animation is rendered only as a set of numbered PNG files,   
