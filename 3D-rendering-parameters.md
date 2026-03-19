@@ -2,12 +2,6 @@ For the proper BVB usage, it is important to setup the rendering parameters of 3
 
 <img width="618" height="681" alt="BVV_settings" src="https://github.com/user-attachments/assets/ccbdd421-2f4e-43c9-8e69-03fd6002b3c7" />
 
-
-The change in some settings (all top apart from the last three) will cause BVB restart   
-and all the data/objects inside are going to be reloaded.   
-It is not a very clean process, so some object parameters can be lost.   
-So it is better to make it with an empty BVB.
-
 ### GPU usage settings
 
 **GPU cache size (in MB)** probably is the most important parameter.  
