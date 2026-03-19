@@ -52,7 +52,8 @@ Using
  button, you can make a snapshot of the rendering canvas at any time while using BVB.    
 A new timestamped image window with a snapshot should appear in FIJI.    
 While making a snapshot, BVB will wait till all the data is loaded   
-and properly rendered, so in case of a very large volumetric data, it can take some time.  
+and properly rendered, so in case of a very large volumetric data, it can take some time.   
+The appearance of the overlays (multibox, scalebar) is tweaked in the settings (see below).   
 
 ### Rendering animation
 
@@ -99,7 +100,8 @@ they will be skipped (a warning will be printed in Log window).
 ### Settings
 Animation rendering settings can be specified in the dialog behind 
 <img width="44" height="44" alt="button_settings" src="https://github.com/user-attachments/assets/a549af32-e627-4882-ac32-140353d86935" />
- button. They apply both to movie render output and "make snapshot" functionality.     
+ button.   
+They apply both to movie render output and "make snapshot" functionality.     
 
 **Render BVV multibox option** shows a multibox (usually rendered in the top left corner of the canvas) in the final render.
 
