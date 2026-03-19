@@ -112,5 +112,7 @@ since what will fit in the screen/zoomed view would be only ~1000<sup>3</sup> "c
 (some 3D sub-block) of the original full-resolution data (again, just **2 Gb**).   
 The BVB will then unload the previous "coarse" level from the memory,    
 and the 3D chunk of this local, currently visible part at the original resolution will be (lazy) loaded.   
-In summary, if the data is prepared in a multi-resolution "chunked" format,    
-the GPU/RAM size stops being a bottleneck, rather the speed of loading/unloading.  
+In summary, if the data is prepared in a multi-resolution "chunked" format,     
+the GPU/RAM size stops being a bottleneck, rather the speed of loading/unloading.   
+
+All of this is possible since BVB runs on top of [BVV = BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) . 
