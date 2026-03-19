@@ -16,16 +16,16 @@ Many modern GPU (especially on laptops) can use "a regular" RAM when they are ou
 so you can try increasing this value even larger and check the BVB performance.      
 If you plan to work with really large input files, please refer to [loading large files](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files). 
 
-The "raw", regular single-resolution data file format will be loaded and shown) only partially,  
+The "raw", regular single-resolution data file format will be loaded and shown only partially,  
 if its size exceeds the available GPU cache (or an error will be thrown).   
      
 But if the data is [converted](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files) to the pyramidal file format (BDV XML, Imaris, OME-Zarr),   
 it is no longer a limitation.   
 
 
-**GPU cache tile size** defines how the size of data chunks that are loaded into GPU memory.  
+**GPU cache tile size** defines the size of data chunks that are loaded into GPU memory.  
 Depending on the [specific GPU architecture](https://blender.stackexchange.com/questions/79384/what-is-gpu-tile-size-contingent-upon), optimal tile size can be different.   
-A good initial default size is 32. Decreasing its value will make the appearance of chunks fragments   
+A good initial default size is 32. Decreasing its value will make the appearance of chunk fragments   
 faster (smaller chunks can be loaded faster), but it comes with an overhead.  
 
 ### Viewport render resolution
