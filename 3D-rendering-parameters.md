@@ -1,5 +1,4 @@
-For the proper BVB usage, it is important to setup the rendering parameters of 3D canvas ([BVV = BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) behind it)   
-using the dialog below (shortcut **`F10`**).   
+For the proper BVB usage, it is important to setup the rendering parameters of 3D canvas using the dialog below (shortcut **`F10`**).   
 
 <img width="618" height="681" alt="BVV_settings" src="https://github.com/user-attachments/assets/ccbdd421-2f4e-43c9-8e69-03fd6002b3c7" />
 
