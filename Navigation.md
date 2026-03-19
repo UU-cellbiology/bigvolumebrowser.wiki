@@ -28,7 +28,6 @@ buttons of the [[View card panel]], or
 
 In the top right corner of the canvas (by default) a Navigation gizmo (the XYZ axis visualizer) is displayed.   
 <img width="96" height="103" alt="navigation_gizmo" src="https://github.com/user-attachments/assets/64d758f9-2729-4b52-b13a-e9c81af197da" />   
-
 It is used to align the camera view (similar to [Blender](https://docs.blender.org/manual/de/2.83/editors/3dview/navigate/navigation.html#navigation-gizmo)).     
 Click on the X, Y, or Z axis letters (or their negative counterparts)   
 to direct the scene's selected axis towards the viewer.  
