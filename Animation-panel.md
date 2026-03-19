@@ -50,6 +50,7 @@ If you right-click it, you can specify playing speed and the "back-and-forth" op
 Once the timeline is ready, the <img width="36" height="36" alt="record" src="https://github.com/user-attachments/assets/5335d64d-266e-4224-9e02-7d0934e90db6" /> button launches the final rendering process.  
 In the newly opened dialog, you can specify "**Render FPS**": the number of Frames-Per-Second in the exported movie.    
 The values of **Render width/height (px)** determine the resolution of the output movie.  
+
 **NB:** One important thing:   
 The "true" viewport/3D engine rendering resolution is specified in [[3D rendering parameters]].  
 Then the image is just scaled to the specified width and height.   
@@ -62,6 +63,7 @@ Currently, the animation is rendered only as a set of numbered PNG files,
 that later can be assembled into a movie (in FIJI/ImageJ or somewhere else).  
 
 During the animation rendering, the card panel is hidden, and the 3D canvas is resized and locked.  
+(at the first start a corresponding information message should be shown).   
 The progress is displayed in the FIJI progress bar.  
 The render can be interrupted at any moment by pressing the **`Esc`** button. 
   
