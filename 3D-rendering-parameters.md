@@ -4,7 +4,7 @@ For the proper BVB usage, it is important to setup the rendering parameters of 3
 
 ### GPU usage settings
 
-**GPU cache size (in MB)** probably is the most important parameter.  
+**GPU cache size (in MB)** is probably the most important BVB parameter.  
 It defines how much of the volumetric data can be uploaded to the GPU.  
 
 In short, if you have a dedicated GPU card with a known memory size,   
