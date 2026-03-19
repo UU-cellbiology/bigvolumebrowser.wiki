@@ -11,16 +11,23 @@ So it is better to make it with an empty BVB.
 ### GPU usage settings
 
 **GPU cache size (in MB)** probably is the most important parameter.  
-It defines how much of the volumetric data can be uploaded to the GPU and finally shown on the screen.  
-For the "raw", single resolution data, it should be more than the summary size of all loaded volumes (at each time point).   
-Otherwise, only a subset will be loaded and shown on the screen.   
-For the pyramidal data/file formats, it is not crucial (BDV XML, Imaris, OME-Zarr),   
-since different smaller resolution levels can be loaded.   
+It defines how much of the volumetric data can be uploaded to the GPU.  
 
-In short, a safe starting value is 70-90% of your GPU (video) memory.  
+In short, if you have a dedicated GPU card with a known memory size,   
+a safe starting value is 70-90% of this GPU (video) memory.   
+
+If you are using an embedded/regular video card, somewhere around a couple of Gb,
+try to experiment with this value.    
 Many modern GPU (especially on laptops) can use "a regular" RAM when they are out of their own,  
 so you can try increasing this value even larger and check the BVB performance.      
-For really large input files, please refer to [loading large files](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files). 
+If you plan to work with really large input files, please refer to [loading large files](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files). 
+
+The "raw", regular single-resolution data file format will be loaded and shown) only partially,  
+if its size exceeds the available GPU cache (or an error will be thrown).   
+     
+But if the data is [converted](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data#loading-large-files) to the pyramidal file format (BDV XML, Imaris, OME-Zarr),   
+it is no longer a limitation.   
+
 
 **GPU cache tile size** defines how the size of data chunks that are loaded into GPU memory.  
 Depending on the [specific GPU architecture](https://blender.stackexchange.com/questions/79384/what-is-gpu-tile-size-contingent-upon), optimal tile size can be different.   
