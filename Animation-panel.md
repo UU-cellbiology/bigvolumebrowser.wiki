@@ -26,6 +26,7 @@ Double-clicking on the keyframe in the list snaps the time slider to its positio
 The buttons on the right side can **Add**, **Replace**, **Edit** or **Delete** keyframes in the list.  
 When the button **Add** is pressed, a new keyframe is created at the current position of the slider,  
 storing the scene and **currently present** objects' states.    
+
 If some initial keyframes are created, and then a new object (volume or mesh) is added to BVB,   
 it will not be present in those keyframes, only in the newly made ones after addition.   
 If you want to add this object, double-click on any of the previous keyframe,   
@@ -49,7 +50,8 @@ If you right-click it, you can specify playing speed and the "back-and-forth" op
 
 Using 
 <img width="36" height="36" alt="snapshot" src="https://github.com/user-attachments/assets/fafb79b9-ec72-4514-a955-8a071f3d72cc" />
- button (shortcut **`⌃ Ctrl`**+**`S`**), you can make a snapshot of the rendering canvas at any time while using BVB.    
+ button (shortcut **`⌃ Ctrl`**+**`S`**), you can make a snapshot of the rendering canvas   
+at any time while using BVB.    
 A new timestamped image window with a snapshot should appear in FIJI.    
 While making a snapshot, BVB will wait till all the data is loaded   
 and properly rendered, so in case of a very large volumetric data, it can take some time.   
