@@ -11,14 +11,14 @@ The panel on the right is the main control panel (cards panel).
 It has many subpanels (cards) that could be collapsed or opened.    
 To hide cards panel, use [shortcut](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shortcuts) **`⌃ Ctrl`** + **`P`**, to show it, just **`P`**.   
 
-When starting BVB for the first time, we highly recommend  
-to set up [[BVV settings]] rendering parameters (shortcut **`F10`**).
+When starting BVB for the first time on a new PC,  
+it will automatically open [[3D rendering parameters]] dialog (shortcut **`F10`**).
 
 > **NB:** As with everything 3D, the BVB uses a GPU to render things.  
 > The amount of loaded data (volumes/shapes) that it can handle  
 > will depend on the GPU card memory. So for "heavy load duty" applications  
 > a card with a large amount of GPU memory is recommended.  
-> You need to set available GPU memory in [[BVV settings]].  
+> You need to set available GPU memory in [[3D rendering parameters]].  
 
 Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
 and "Add shapes" panel loads [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)) and [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) (shapes). 
