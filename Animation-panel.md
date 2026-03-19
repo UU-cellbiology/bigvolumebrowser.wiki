@@ -1,7 +1,7 @@
 The animation card panel allows to create 3D visulization movies  
 using "key frames in the timeline" approach.   
 
-<img width="369" height="371" alt="AnimationPanel" src="https://github.com/user-attachments/assets/2dc7c521-1f4e-482d-9d75-e65f280271b6" />
+<img width="404" height="369" alt="AnimationPanel" src="https://github.com/user-attachments/assets/b94bf790-ecec-4ad2-9ca5-8169e4eaf78b" />
 
 The modifiable list at the center of the panel contains **keyframes**.   
 Each **keyframe** stores scene view (camera position/orientation), selected time point   
@@ -44,6 +44,15 @@ In this case, a new dialog appears with different options to remap the positions
 
 The **play**/**stop** <img width="36" height="36" alt="play" src="https://github.com/user-attachments/assets/7f176200-2a10-405f-92df-1c9af31f3b4e" /> button toggles animation preview (not in the final quality).   
 If you right-click it, you can specify playing speed and the "back-and-forth" option.  
+
+### Make a snapshot  
+
+Using 
+<img width="36" height="36" alt="snapshot" src="https://github.com/user-attachments/assets/fafb79b9-ec72-4514-a955-8a071f3d72cc" />
+ button, you can make a snapshot of the rendering canvas at any time while using BVB.    
+A new timestamped image window with a snapshot should appear in FIJI.    
+While making a snapshot, BVB will wait till all the data is loaded   
+and properly rendered, so in case of a very large volumetric data, it can take some time.  
 
 ### Rendering animation
 
