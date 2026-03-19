@@ -49,7 +49,7 @@ If you right-click it, you can specify playing speed and the "back-and-forth" op
 
 Using 
 <img width="36" height="36" alt="snapshot" src="https://github.com/user-attachments/assets/fafb79b9-ec72-4514-a955-8a071f3d72cc" />
- button, you can make a snapshot of the rendering canvas at any time while using BVB.    
+ button (shortcut **`⌃ Ctrl`**+**`S`**), you can make a snapshot of the rendering canvas at any time while using BVB.    
 A new timestamped image window with a snapshot should appear in FIJI.    
 While making a snapshot, BVB will wait till all the data is loaded   
 and properly rendered, so in case of a very large volumetric data, it can take some time.   
