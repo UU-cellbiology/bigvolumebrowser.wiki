@@ -35,7 +35,7 @@ It supports rendering of 3D visualization movies using key frame animation inter
 
 What's next here? See the development [roadmap](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements).  
 Want to contribute? Submit a [PR](https://en.wikipedia.org/wiki/Fork_and_pull_model). Or create an [issue](https://github.com/UU-cellbiology/bigvolumebrowser/issues).  
-Wanna see live progress on development? Check [this feed](https://bsky.app/hashtag/bigvolumebrowser).  
+Wanna see live progress on development? Check [this feed](https://bsky.app/hashtag/bigvolumebrowser) or less frequent updates [thread](https://forum.image.sc/t/bigvolumebrowser-a-new-3d-multi-volume-mesh-point-cloud-smlm-data-viewer/117764).  
 Not happy with it? Something is fundamentally wrong?  
 Consider [alternative open-source tools for 3D viewing](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Alternative-3D-viewers).  
 Like it? Spread the word and give it a star on GitHub.    
