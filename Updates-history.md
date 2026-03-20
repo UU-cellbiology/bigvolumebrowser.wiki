@@ -2,6 +2,7 @@
 
 - added negative axes to the [navigation gizmo](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#3d-axes-navigation-gizmo);
 - for meshes loaded without normals, perform removal of the duplicate vertices and [smooth average normal](https://www.youtube.com/watch?v=PMgjVJogIbc) calculation;
+- added a dialog to specify how to calculate mesh normals if they are absent;
 - mapped zoom to mouse wheel scroll (+**`⇧ Shift`** fast, +**`⌃ Ctrl`** slow);
 - renamed "BVV Settings" window to "3D rendering settings";
 - added "first start" BVB dialog and auto-invoke 3D settings (on the suggestion of [aafkegros](https://github.com/aafkegros));
