@@ -6,7 +6,6 @@ If you feel like the priority level should be changed, please reach out.
 - make BVB work with an arbitrary number of sources (now max is ~10);
 - make high-quality render mode for volumes (fixed raytracing step);
 - add option to remove (delete) object;
-- change color volume info upon background color change;
 - fix rendering of clipped planes in surface/lighting modes;
 
 ### middle priority
@@ -33,6 +32,7 @@ If you feel like the priority level should be changed, please reach out.
 - add "depth-of-field" [rendering effect](https://bsky.app/profile/ekatrukha.bsky.social/post/3lxex32p5kc2w);
 
 ### done
+- changed mouse overlay volume info upon background color change;
 - added [mesh smooth normals](https://www.youtube.com/watch?v=PMgjVJogIbc) rendering (a-la [Paintera](https://github.com/saalfeldlab/paintera));
 - added animation function/panel;
 - added elaborate "Navigation" panel (in View), rotating view around axes at specified angle + positioning;
