@@ -10,6 +10,7 @@
 - added "use current window size" option for the animation render;
 - added option to render axes gizmo in the animation;
 - added animation render mode message with warning/explanation;
+- added large volume loading warning for Fiji/BioFormats sources;
 - mouse position and source info overlay text color is changing with background now;
 - fixed loading animation timeline (duration) in GUI;
 - fixed unintentional transform mode toggle in the animation;
