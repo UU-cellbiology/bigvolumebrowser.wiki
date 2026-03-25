@@ -1,10 +1,11 @@
 For the proper BVB usage, it is important to setup the rendering parameters of 3D canvas using the dialog below (shortcut **`F10`**).   
 
-<img width="500" height="547" alt="3D_rendering_parameters" src="https://github.com/user-attachments/assets/40c08b85-34a4-40e6-a7da-984202255665" />
+<img width="498" height="542" alt="3D_rendering_settings" src="https://github.com/user-attachments/assets/f7986b50-792f-4e90-8bb0-c9e5c89ab481" />
+
 
 ### GPU usage settings
 
-**GPU cache size (in MB)** is probably the most important BVB parameter.  
+**GPU memory size (in MB)** is probably the most important BVB parameter.  
 It defines how much of the volumetric data can be uploaded to the GPU.  
 
 In short, if you have a dedicated GPU card with a known memory size,   
