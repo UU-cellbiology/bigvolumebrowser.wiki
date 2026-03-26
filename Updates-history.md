@@ -1,3 +1,9 @@
+## 0.1.0
+
+- fix scene transform interpolation with large shifts;
+- fix double click on the selected scene view/animation keyframe;
+- since animation now seems to be in a good shape, make one digit bump.
+
 ## 0.0.9
 
 - added negative axes to the [navigation gizmo](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Navigation#3d-axes-navigation-gizmo);
