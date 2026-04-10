@@ -1,3 +1,9 @@
+## 0.1.1 (coming soon)
+
+- fix animation slider status update on keyframe click;
+- update to bvv-playground 0.5.5;
+- this brings fixes to depth fighting and stitching;
+
 ## 0.1.0
 
 - fix scene transform interpolation with large shifts;
