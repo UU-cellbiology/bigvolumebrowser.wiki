@@ -9,7 +9,7 @@ BVB works both with Fiji-stable and Fiji-latest, just choose one for your OS.
 * Click `[ Apply and Close ]`
 * Restart Fiji
 
-Find all the MoBIE functionality in _Plugins > BigVolumeBrowser X.X.X > ..._
+The plugin should appear in _Plugins > BigVolumeBrowser X.X.X > ..._
 
 
 **If this method somehow didn't work** (only then), you can try an alternative option.   
