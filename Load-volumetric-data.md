@@ -3,9 +3,11 @@ can be done in the "Add volumes" panel.
 Depending on the data type, you can use buttons:   
 - <img width="44" height="42" alt="button_bioformats" src="https://github.com/user-attachments/assets/42064777-0b07-4cc5-8a05-638e4f197877" /> to load TIF or [Bio-Formats](https://bio-formats.readthedocs.io/en/v8.3.0/supported-formats.html) supported file formats (CZI, LIF, STK, etc);
 - <img width="44" height="42" alt="button_Fiji" src="https://github.com/user-attachments/assets/4feec292-d020-4f85-b898-a3e64baa71f6" /> to load dataset currently opened in Fiji (it works with virtual stacks too);
-- <img width="44" height="42" alt="button_BDV" src="https://github.com/user-attachments/assets/c7cd7cd1-5485-425b-873c-db712242589e" /> to load [custom XML/HDF5](https://imagej.net/plugins/bdv/#multi-view-data-converted-to-xmlhdf5) BDV dataset or [XML made for Imaris](https://forum.image.sc/t/bdv-imaris-files/90715/3?u=ekatrukha) format.   
+- <img width="44" height="42" alt="button_BDV" src="https://github.com/user-attachments/assets/c7cd7cd1-5485-425b-873c-db712242589e" /> to load [custom XML/HDF5](https://imagej.net/plugins/bdv/#multi-view-data-converted-to-xmlhdf5) BDV dataset or [XML made for Imaris](https://forum.image.sc/t/bdv-imaris-files/90715/3?u=ekatrukha) format;
+- <img width="44" height="42" alt="zarr" src="https://github.com/user-attachments/assets/a84ea250-fa05-4b84-8525-916b4ad0303c" /> to load [OME-Zarr](https://www.eurobioimaging.eu/image-data-services/tool-development/ome-zarr-tools/) / [N5](https://github.com/saalfeldlab/n5) / (raw)HDF5 as separate levels or as multiscale views. [Read more here](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-OME%E2%80%90Zarr-N5-locally-and-remotely).
+  
 
-Right now, 8-, 16-, and 32-bit images are supported. 
+Currently, 8-, 16-, and 32-bit images are supported. 
 
 If the loading is successful, a new render should appear on the 3D canvas  
 and a corresponding new entry in the "Sources" and "All objects" panels.   
