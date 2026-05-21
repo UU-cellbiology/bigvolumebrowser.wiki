@@ -14,9 +14,9 @@ Once you have some object loaded, to manipulate it in 3D, start with ([similar t
 ## Align camera view
 
 The camera view position can be tweaked by shortcuts:  
-* **`Shift`** + **`X`** rotate to the ZY-plane of the scene. Look along the scene (world) X-axis.
-* **`Shift`** + **`Y`**  or **`Shift`** + **`A`** rotate to the XZ-plane of the scene. Look along the scene (world) Y-axis.
-* **`Shift`** + **`Z`** rotate to the XY-plane of the scene. Look along the scene (world) Z-axis.  
+* **`⇧ Shift`** + **`X`** rotate to the ZY-plane of the scene. Look along the scene (world) X-axis.
+* **`⇧ Shift`** + **`Y`**  or **`Shift`** + **`A`** rotate to the XZ-plane of the scene. Look along the scene (world) Y-axis.
+* **`⇧ Shift`** + **`Z`** rotate to the XY-plane of the scene. Look along the scene (world) Z-axis.  
 
 Alternatively, you can use 
 <img width="42" height="42" alt="alignX" src="https://github.com/user-attachments/assets/f4d855c9-171e-4850-a658-30e2a347b927" /> 
