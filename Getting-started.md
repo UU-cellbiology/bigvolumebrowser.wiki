@@ -3,7 +3,8 @@ You can also start typing its name in the FIJI's [Search bar](https://imagej.net
 
 Once you run it, a new BVB window should appear.  
 
-<img width="423" height="340" alt="BVB_window_overview" src="https://github.com/user-attachments/assets/bf39c491-9507-44fc-aec0-673bbcbb289c" />   
+<img width="423" height="422" alt="bvb_overview" src="https://github.com/user-attachments/assets/8d6eaf8b-afc9-4700-97ab-3abeb843ab00" />
+
 
 The larger left panel is the 3D canvas, which should show  
 some random animation (it can be switched off in [view settings](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/View-card-panel#settings)).  
