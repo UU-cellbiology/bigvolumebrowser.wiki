@@ -1,14 +1,17 @@
-## 0.1.1 (coming soon)
+## 0.1.1
 
+- add OME-Zarr/N5/HDF5 import via [N5Viewer](https://github.com/saalfeldlab/n5-viewer);
+- add support for [midi controller navigation](https://github.com/saalfeldlab/n5-utils);
 - fix animation slider status update on keyframe click;
 - update to `bvv-playground 0.5.5`;
 - this brings fixes to depth fighting and stitching;
+- fix Swinfg block of status panels updates (hopefully).
 
 ## 0.1.0
 
 - fix scene transform interpolation with large shifts;
 - fix double click on the selected scene view/animation keyframe;
-- since animation now seems to be in a good shape, make one digit bump.
+- since animation now seems to be in good shape, make one digit bump.
 
 ## 0.0.9
 
