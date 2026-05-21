@@ -70,3 +70,15 @@ To return to it, first press **`B`** and then the button for the corresponding b
 
 For the additional shortcuts, please take a look at the corresponding [BDV documentation](https://imagej.net/plugins/bdv/#basic-navigation).  
 It is helpful to study navigation shortcuts to browse datasets easily. 
+
+### Midi controller support
+
+For tech enthusiasts, or if you have to navigate large volumes a lot, BVB supports navigation via [Behringer X-Touch Mini](https://www.google.com/search?q=Behringer+X-Touch+Mini), thanks to [@saalfeldlab](https://github.com/saalfeldlab) [implementation](https://github.com/saalfeldlab/n5-utils).   
+Just plug it in via USB **before** starting BVB and turn the knobs to see which one is which:   
+
+
+https://github.com/user-attachments/assets/2340576e-f6b3-4fe1-95e0-93762c6e76a8
+
+
+
+
