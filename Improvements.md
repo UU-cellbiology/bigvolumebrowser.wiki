@@ -32,6 +32,8 @@ If you feel like the priority level should be changed, please reach out.
 - add "depth-of-field" [rendering effect](https://bsky.app/profile/ekatrukha.bsky.social/post/3lxex32p5kc2w);
 
 ### done
+- added support for OME-Zarr/N5/HDF5 import via [N5 Viewer](https://github.com/saalfeldlab/n5-viewer)
+- added [midi controller navigation](https://github.com/saalfeldlab/n5-utils) support;
 - changed mouse overlay volume info upon background color change;
 - added [mesh smooth normals](https://www.youtube.com/watch?v=PMgjVJogIbc) rendering (a-la [Paintera](https://github.com/saalfeldlab/paintera));
 - added animation function/panel;
