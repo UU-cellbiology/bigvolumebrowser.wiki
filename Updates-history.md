@@ -1,3 +1,8 @@
+## 0.1.2
+
+- changed the way `Source`, `ImagePlus,` and `RAI` are re-cached on loading. Instead of `VolatileGlobalCache`, `WeakRefCache` is now used, with a corresponding loader based on `PrimitiveBlocks`;
+- fixed a forced interpolation of the `MultiMeshShape` color in the animation, thanks to [@odinsbane](https://github.com/odinsbane).
+
 ## 0.1.1
 
 - add OME-Zarr/N5/HDF5 import via [N5Viewer](https://github.com/saalfeldlab/n5-viewer);
