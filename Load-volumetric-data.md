@@ -61,11 +61,10 @@ XML file in BVB using the last button.
 
 You can also [make an XML](https://forum.image.sc/t/bdv-imaris-files/90715/3) from Imaris file.
 
-Other multi-resolution formats (Zarr, n5, etc) can be explored in BVB via **[MoBIE](https://mobie.github.io/)**.   
-BVB works as one of its 3D viewers with full functionality (animation, mesh loading, etc).    
+Direct opening of OME-Zarr, N5, HDF5 is [supported now](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-OME%E2%80%90Zarr-N5-locally-and-remotely). 
 
-
-Direct opening of some multi-resolution formats (OME-Zarr) is [supported now](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-OME%E2%80%90Zarr-N5-locally-and-remotely).     
+Other multi-resolution formats and sources (OMERO, etc) can be explored in BVB via **[MoBIE](https://mobie.github.io/)**.   
+BVB works as one of its 3D viewers with full functionality (animation, mesh loading, etc).        
  
 
 ## Loading skewed (lattice) light sheet data
