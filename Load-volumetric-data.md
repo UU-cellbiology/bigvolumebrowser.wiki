@@ -40,7 +40,7 @@ One solution to this problem is to increase available GPU memory in [[3D renderi
 but it can still not be enough (buy better GPU? hehe).
 
 To work with "larger than RAM" datasets, it is recommended   
-to convert them to a pyramidal format   
+to convert them to a pyramidal (multi-scale, multi-resolution) format   
 (many commercial 3D programs do exactly that before loading).   
 
 Using this kind of format allows loading only blocks of resolution   
@@ -65,7 +65,7 @@ Other multi-resolution formats (Zarr, n5, etc) can be explored in BVB via **[MoB
 BVB works as one of its 3D viewers with full functionality (animation, mesh loading, etc).    
 
 
-Direct opening of some multi-resolution formats (OME-Zarr) is [in the future plans](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Improvements).     
+Direct opening of some multi-resolution formats (OME-Zarr) is [supported now](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-OME%E2%80%90Zarr-N5-locally-and-remotely).     
  
 
 ## Loading skewed (lattice) light sheet data
