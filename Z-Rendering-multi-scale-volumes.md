@@ -25,4 +25,14 @@ and the 3D chunk of this local, currently visible part at the original resolutio
 In summary, if the data is prepared in a multi-resolution "chunked" format,     
 the GPU/RAM size stops being a bottleneck, rather the speed of loading/unloading.   
 
-All of this is possible since BVB runs on top of [BVV = BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) . 
+All of this is possible since BVB runs on top of [BVV = BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104).   
+
+Here is an example video illustrating the concept:    
+
+https://github.com/user-attachments/assets/ea3a125c-b4d3-4966-862d-773b7e970791
+
+We are looking at (intentionally long in Z) volume, where each resolution level    
+is rendered with a different color (LUT is shown above). Lower resolution levels   
+are "more blue", while higher resolution levels are "more red".   
+So the parts of the volume far from the camera are loaded in lower resolution,   
+while closest in higher.  
