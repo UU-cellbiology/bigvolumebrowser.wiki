@@ -19,5 +19,4 @@ This is a work in progress. Here is what I intend to cover:
 - [[Z How dither works]];
 - [[Z Solid and transparent objects]];
 - [[Z Rendering pipeline in details]];
-- [[Z Uploading data to GPU]];
-- [[Z Dealing with large volume data]].
+- [[Z Rendering multi-scale volumes]].
