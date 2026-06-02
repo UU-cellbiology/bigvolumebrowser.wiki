@@ -1,3 +1,8 @@
+## 0.1.3
+
+- now LUTs are stored as `IndexColorModel` in animation time, instead of `String` name. It increases the size of json file with animation settings, but should make BVB animation work better with segmentation sources in MoBIE. Previous animation storylines should be fine to load, and they work, unless new keyframes are added. BVB produces a warning for this case;
+- added `numPriorities` to `SharedQueue` in loaders.
+
 ## 0.1.2
 
 - changed the way `Source`, `ImagePlus,` and `RAI` are re-cached on loading. Instead of `VolatileGlobalCache`, `WeakRefCache` is now used, with a corresponding loader based on `PrimitiveBlocks`;
