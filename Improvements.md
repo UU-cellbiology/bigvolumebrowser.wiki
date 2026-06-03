@@ -7,6 +7,7 @@ If you feel like the priority level should be changed, please reach out.
 - make high-quality render mode for volumes (fixed raytracing step);
 - add option to remove (delete) object;
 - fix rendering of clipped planes in surface/lighting modes;
+- animation output to ImageJ stack/mp4;
 
 ### middle priority
 
@@ -19,6 +20,7 @@ If you feel like the priority level should be changed, please reach out.
 - make "manual transform" mode for the clipping box?;
 - add spots color code not in local, but "world" coordinates;
 - add possibility to load spots of different color via GUI;
+- [μManager](https://micro-manager.org/) plugin/integration;
 - [SNT](https://imagej.net/plugins/snt/) integration;
 - loading of TrackMate XML;
 - implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
