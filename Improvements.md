@@ -7,6 +7,7 @@ If you feel like the priority level should be changed, please reach out.
 - make high-quality render mode for volumes (fixed raytracing step);
 - add option to remove (delete) object;
 - fix rendering of clipped planes in surface/lighting modes;
+- fix rendering of spots (maximum size limit);
 - animation output to ImageJ stack/mp4;
 
 ### middle priority
