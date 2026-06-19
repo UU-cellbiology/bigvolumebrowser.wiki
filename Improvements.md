@@ -7,11 +7,14 @@ If you feel like the priority level should be changed, please reach out.
 - make high-quality render mode for volumes (fixed raytracing step);
 - add option to remove (delete) object;
 - fix rendering of clipped planes in surface/lighting modes;
-- fix rendering of spots (maximum size limit);
+- fix rendering of spots (maximum size limit + depth for round spots);
 - animation output to ImageJ stack/mp4;
+- make a separate [MSAA](https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing) framebuffer to render geometry;
+- make depth linear in the wOIT render;
 
 ### middle priority
 
+- make an [EDL lighting mode](https://www.eiva.com/Files/Images/EIVA-Log/2017/Three-different-visualisations-of-the-same-point-cloud-showing-the-results-when-adding-EDL_290817_3.jpg) for point cloud rendering;
 - add shear to objects;
 - add "flip axis" transform;
 - add "Blender style" translation/rotation modes;
