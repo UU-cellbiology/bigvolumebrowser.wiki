@@ -1,3 +1,7 @@
+## 0.1.4 (in progress)
+
+- added multi-sampled anti-aliasing buffer for geometry render, removing jagged edges artifacts;
+
 ## 0.1.3
 
 - now LUTs are stored as `IndexColorModel` in animation time, instead of `String` name. It increases the size of json file with animation settings, but should make BVB animation work better with segmentation sources in MoBIE. Previous animation storylines should be fine to load, and they work, unless new keyframes are added. BVB produces a warning for this case;
