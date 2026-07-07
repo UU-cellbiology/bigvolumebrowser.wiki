@@ -1,6 +1,8 @@
 ## 0.1.4 (in progress)
 
 - added multi-sampled anti-aliasing buffer for geometry render, removing jagged edges artifacts;
+- spots rendering now is not limited by `GL_POINT` max size implementation, added depth for round spots;
+- added wOIT depth linearizations and added adjustable depth weighting in parameters;
 
 ## 0.1.3
 
