@@ -21,7 +21,7 @@
 - fix animation slider status update on keyframe click;
 - update to `bvv-playground 0.5.5`;
 - this brings fixes to depth fighting and stitching;
-- fix Swinfg block of status panels updates (hopefully).
+- fix Swing block of status panels updates (hopefully).
 
 ## 0.1.0
 
