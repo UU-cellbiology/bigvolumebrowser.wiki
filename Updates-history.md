@@ -1,9 +1,12 @@
-## 0.1.4 (in progress)
+## 0.2.0 (in progress)
 
 - added an option to show animation as a stack in a Fiji window;
-- added multi-sampled anti-aliasing buffer for geometry render, removing jagged edges artifacts;
+- added multi-sampled anti-aliasing buffer for geometry render, removing jagged edge artifacts;
 - spots rendering now is not limited by `GL_POINT` max size implementation, added depth for round spots;
 - added wOIT depth linearizations and added adjustable depth weighting in parameters;
+- removed "cartesian grid" mesh rendering mode;
+- reworked on "Mesh rendering options" panel;
+- reworked on "Spots rendering options" panel;
 
 ## 0.1.3
 
