@@ -5,6 +5,7 @@
 - spots rendering now is not limited by `GL_POINT` max size implementation, added depth for round spots;
 - added wOIT depth linearizations and added adjustable depth weighting in parameters;
 - removed "cartesian grid" mesh rendering mode;
+- added per mesh "silhouette decay" property;
 - reworked on "Mesh rendering options" panel;
 - reworked on "Spots rendering options" panel;
 
