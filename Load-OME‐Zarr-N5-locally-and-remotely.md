@@ -19,12 +19,11 @@ and when you press **OK**, they will be loaded to BVB.
 
 ### OME Zarr versions
 
-Since it is a format in development, things are a bit messy and nothing is guaranteed.  
-Right now, as of May 2026, the default FIJI installation will provide libraries that support OME Zarr 0.4 and below.  
+Since the format is constantly developed, things are a bit messy and nothing is guaranteed.  
+Right now, as of August 2026, the default FIJI-latest installation should provide   
+you an opportunity to load OME-Zarr 0.5 and below.
 
-If you try to open version 0.5, the plugin will give a `"No container exists at ..."` error.
-
-If you want to open 0.5 versions, you need [to install](https://github.com/BioImageTools/ome-zarr-fiji-java#availability) the new [OME-ZARR-fiji-java plugin](https://github.com/BioImageTools/ome-zarr-fiji-java#availability)   
+If that does not work, you can [to install](https://github.com/BioImageTools/ome-zarr-fiji-java#availability) the new [OME-ZARR-fiji-java plugin](https://github.com/BioImageTools/ome-zarr-fiji-java#availability)   
 (by enabling the Fiji update site [OME-Zarr-PREVIEW](https://sites.imagej.net/OME-Zarr-PREVIEW/) in the `Help -> Update -> Manage Update Sites`).
 
 ### Opening remote cloud-stored datasets
