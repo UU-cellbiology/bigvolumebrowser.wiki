@@ -1,13 +1,16 @@
 ## 0.2.0 (in progress)
 
 - added an option to show animation as a stack in a Fiji window;
-- added multi-sampled anti-aliasing buffer for geometry render, removing jagged edge artifacts;
-- spots rendering now is not limited by `GL_POINT` max size implementation, added depth for round spots;
+- added a multi-sampled anti-aliasing buffer for geometry rendering, removing jagged edge artifacts;
+- spots rendering is not limited by `GL_POINT` max size implementation; 
+- added depth for round spots;
+- added [Eye Dome Lighting](https://docs.pyvista.org/examples/02-plot/edl.html) (EDL) mode of spots rendering; 
 - added wOIT depth linearizations and added adjustable depth weighting in parameters;
 - removed "cartesian grid" mesh rendering mode;
 - added per mesh "silhouette decay" property;
-- reworked on "Mesh rendering options" panel;
-- reworked on "Spots rendering options" panel;
+- reworked "Mesh rendering options" panel;
+- reworked "Spots rendering options" panel;
+- made spots and mesh shaders to be built as composite segments;
 - changed icons order for data loading and removed BioFormats icon.
 
 ## 0.1.3
