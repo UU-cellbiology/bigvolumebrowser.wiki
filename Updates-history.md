@@ -8,6 +8,7 @@
 - added per mesh "silhouette decay" property;
 - reworked on "Mesh rendering options" panel;
 - reworked on "Spots rendering options" panel;
+- changed icons order for data loading and removed BioFormats icon.
 
 ## 0.1.3
 
