@@ -11,7 +11,8 @@
 - reworked "Mesh rendering options" panel;
 - reworked "Spots rendering options" panel;
 - made spots and mesh shaders to be built as composite segments;
-- changed icons order for data loading and removed BioFormats icon.
+- changed icons order for data loading and removed BioFormats icon;
+- added DOI badge for citations.
 
 ## 0.1.3
 
