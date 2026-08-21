@@ -6,6 +6,7 @@
 - added depth for round spots;
 - added [Eye Dome Lighting](https://docs.pyvista.org/examples/02-plot/edl.html) (EDL) mode of spots rendering; 
 - added wOIT depth linearizations and added adjustable depth weighting in parameters;
+- reworked main rendering pipeline to a separate class;
 - removed "cartesian grid" mesh rendering mode;
 - added per mesh "silhouette decay" property;
 - reworked "Mesh rendering options" panel;
