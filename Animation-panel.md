@@ -60,7 +60,12 @@ The appearance of the overlays (multibox, scalebar) is tweaked in the settings (
 ### Rendering animation
 
 Once the timeline is ready, the <img width="36" height="36" alt="record" src="https://github.com/user-attachments/assets/5335d64d-266e-4224-9e02-7d0934e90db6" /> button launches the final rendering process.  
-In the newly opened dialog, you can specify "**Render FPS**": the number of Frames-Per-Second in the exported movie.    
+In the newly opened dialog, you can specify:
+
+**Output**, for the final animation movies, whether to "**Show in Fiji window**" or    
+"**Save as PNG sequence**".
+
+"**Render FPS**": the number of Frames-Per-Second in the exported movie.    
 The values of **Movie width/height (px)** determine the resolution of the output movie.   
 
 If **Or use current [NNN x NNN] canvas/window size** checkbox is selected,   
@@ -72,10 +77,8 @@ Then the image is just scaled to the specified width and height.
 For the nice final renders, we recommend setting it up in advance   
 to the same value as in the render settings dialog.    
 
-
-In the next dialog, you'll need to select a folder to save the rendered output.  
-Currently, the animation is rendered only as a set of numbered PNG files,   
-that later can be assembled into a movie (in FIJI/ImageJ or somewhere else).  
+If you selected output as PNG sequence, in the next dialog,  
+you'll be prompted to select a folder to save the rendered output.  
 
 During the animation rendering, the card panel is hidden, and the 3D canvas is resized and locked.  
 (at the first start a corresponding information message should be shown).   
