@@ -20,6 +20,7 @@ It supports rendering of 3D visualization movies using key frame animation inter
 * **[[Getting started]]** (text) 
 * Short **[video tutorial](https://www.youtube.com/watch?v=c0frU3WpfwE)** (thanks to [@jomaydc](https://forum.image.sc/u/jomaydc/summary)) (12 mins)
 * Longer **[extended video](https://www.youtube.com/watch?v=Z9rbxIqZNp8)** (1 hour)
+* **[[How to cite]]**
 
 **Manuals**
 * **[[Navigation]]**
