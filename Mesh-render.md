@@ -10,7 +10,8 @@ Notice that in the same dialog, you can change the [transparency](https://github
 (look for the **Alpha** slider in the RGB/CMYK tabs, for example).   
 Here, the cyan mesh is transparent, while the magenta is not.    
 
-<img width="479" height="320" alt="mesh_transparent" src="https://github.com/user-attachments/assets/187f6735-c0ae-4707-aeba-74f42238fbc5" />
+<img width="406" height="358" alt="mesh_transparent" src="https://github.com/user-attachments/assets/a1efe4cc-8701-42b5-9850-72be397c4d65" />
+
 
 If the loaded mesh has a texture associated with it,   
 the additional checkbox **Texture** specifies   
@@ -20,7 +21,7 @@ All the rendering settings below still apply to this mesh render.
 <img width="468" height="232" alt="mesh_texture" src="https://github.com/user-attachments/assets/494e81b9-1018-40df-a9b7-da3cff24c769" />
 
 
-### Render type 
+### Render 
 
 You can choose between "Points", rendering mesh vertices mode (left)   
 and "Surface", like a regular surface rendering mode (right).    
@@ -39,35 +40,19 @@ Shiny (bottom-left), Silhouette (bottom-right).
 
 <img width="474" height="460" alt="mesh_surface_types" src="https://github.com/user-attachments/assets/fbf9b219-bb8a-4108-9ba5-3f1424059298" />
 
+The surface can be rendered as continuous "Solid" (left),   
+or using "Wireframe" (right) mode.   
+Each mode can be combined with any surface render type.   
 
-### Grid   
+<img width="533" height="319" alt="grid" src="https://github.com/user-attachments/assets/79e9d450-9052-4635-b3e8-493cf23aa50a" />
 
-The surface can be rendered as continuous "Filled" (left),   
-or using "Wire" (middle) or "Cartesian" (right) grid.   
-It can be combined with any surface render type.   
-
-<img width="710" height="287" alt="mesh_grid" src="https://github.com/user-attachments/assets/cb56154a-efb5-413a-9b2b-0106eaf22dbe" />
-
-Some of the mesh rendering parameters are common    
-for all the meshes (not sure it is a good idea, but for now).    
-
-You can change them in the "General" tab of "Shape render"
-
-### General
-
-### Mesh silhouette decay
+### Silhouette decay
 
 Defines how quickly the outline is decaying   
 for the "Silhouette" mesh surface mode.    
-Here shown on the left value 0.5 and right is 2.0.
+Here, shown on the left value 10.0 and right is 1.0.
 
-<img width="469" height="274" alt="mesh_sil_decay-1" src="https://github.com/user-attachments/assets/1106ff93-3468-42d3-ac98-6620f49c3cea" />
+<img width="620" height="342" alt="silhoutte" src="https://github.com/user-attachments/assets/30aebda8-bfe4-4ee4-8f8c-82943219ceb9" />
 
-### Mesh wire line width
 
-Defines the wire thickness in the "Grid" "Wire" mode.
-
-### Mesh cartesian
-
-**step** and **fraction** parameters define how   
-the cartesian grid is built in the "Grid" "Cartesian" mode.
+Some extra parameters affecting mesh rendering can be found in [[Shapes render]] "General" tab.
