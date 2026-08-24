@@ -1,17 +1,20 @@
 This is a generic shapes render landing page.    
-Its first purpose is to redirect you to pages  
-of two available shape types:
+Its first purpose is to redirect you to pages of two available shape types:
 
 * **[[Point cloud (spots) render]]**
 * **[[Mesh render]]**  
 
-The second purpose is to describe the rendering of transparent objects.   
+The second purpose is to describe the "General" tab of the "Shapes render" panel.   
+It defines details of transparent objects rendering and some quality tweaks.  
+
+## General panel  
 
 ### Transparency
 
-You can change the transparency/opacity of any shape   
-when you select its color. For example,   
-in the color selection RGB tab look for **Alpha** slider.   
+You can change the transparency/opacity of any shape when you select its color.  
+For example, in the color selection RGB tab look for **Alpha** slider.   
+
+<img width="635" height="254" alt="alpha" src="https://github.com/user-attachments/assets/b57b55df-4df0-4db9-9de7-9181b485a039" />
 
 
 Currently, BVB implements two rendering modes    
@@ -50,5 +53,5 @@ I don't know, maybe for some applications it can be handy.
 
 Those are the practical differences.   
 
-For more details on implementation, please check [[Rendering pipeline in details]] page.
+### Weighted OIT depth decay
  
