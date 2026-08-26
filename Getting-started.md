@@ -3,7 +3,8 @@ You can also start typing its name in the FIJI's [Search bar](https://imagej.net
 
 Once you run it, a new BVB window should appear.  
 
-<img width="423" height="422" alt="bvb_overview" src="https://github.com/user-attachments/assets/8d6eaf8b-afc9-4700-97ab-3abeb843ab00" />
+<img width="691" height="573" alt="bvb_window" src="https://github.com/user-attachments/assets/c71d9180-0747-4ca8-9dbb-c8411362fac0" />
+
 
 
 The larger left panel is the 3D canvas, which should show  
