@@ -46,9 +46,7 @@ This shading works very well to improve depth perception for the dense point clo
 (like 3D SMLM data or lidar data or Gaussian splatting). As an illustration,   
 here is a render in three modes of a dense SMLM point cloud, color coded along Y axis:   
   
-<img width="748" height="164" alt="dense_cloud" src="https://github.com/user-attachments/assets/8c05cb92-c11c-4ab4-8017-1998d7d0b87a" />
-
-
+<img width="748" height="164" alt="dense_cloud" src="https://github.com/user-attachments/assets/8c05cb92-c11c-4ab4-8017-1998d7d0b87a" />  
 
 ## Colorcode tab   
 
@@ -82,26 +80,36 @@ that defines an "extra opacity" coefficient.
 Opacities of all spots will be pre-multiplied by this factor.   
 It allows adjusting the overall spots' transparency/opacity.  
 
+## Performance    
+
+For the tested performance, point cloud render runs smoothly on a regular laptop GPU       
+rendering a cloud of ~10 M points.   
+In my experience, larger datasets require a dedicated GPU   
+with larger memory capacity. 
+
+
 ## Rendering SMLM data    
 
 In principle, there are different ways to render SMLM data, including your own.   
-You can play with the settings described above to achieve a nice result  
+I would advise playing with the settings described above to achieve a nice result  
 (render as opaque or translucent points, etc).    
-This paragraph focused on achieving a render closest to the "classic" Gaussian rendering    
+Recently, I prefer opaque rendering with EDL lighting.
+
+This paragraph focused on achieving a render closest to the "classic" transparent Gaussian rendering    
 as it was originally proposed in [this 2006 paper](https://www.science.org/doi/10.1126/science.1127344).    
 I.e., each localization (molecule) is rendered as a Gaussian with:
 - the standard deviation equal to the localization precision;
-- centered at located position;
+- centered at the located position;
 - consistently normalized so that the integral over its space is equal to 1 (or a constant).  
 
 When you are [importing localizations](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)), make sure  
 that you've set up "**Units**" field correctly. Default BVB units are microns,   
 so if your localization table is in nanometers, they would be converted (multiplied by 10<sup>3</sup>).    
 
-As a spots' size parameter, I suppose you will provide localization precision.    
+As a spot's size parameter, I suppose you will provide localization precision.    
 Then make sure that the field "**Size is**" is equal to SD (standard deviation).  
-The spot's size becomes 6*SD in micrometers, this would be   
-the final size that BVB operates (displayed in GUI).   
+The spot's size becomes 6*SD in micrometers; this would be   
+the final size that BVB operates (displayed in the GUI).   
 
 Now it is important to set the **Shape** property to "Round"   
 and **Render** to "Gauss" values (in the "Shape" tab).    
@@ -112,7 +120,7 @@ So specifying "**Size is**" field will take care of that.
 
 The next thing is to map opacity to "Size" (in "Opacity" tab described above)  
 parameter.   
-If we want to normalize the integral of Gaussian by the spot size,    
+If we want to normalize the integral of the Gaussian by the spot size,    
 we need to set the gamma slider of opacity mapping to the value of minus 3.   
 Basically, the gamma should be normalized to the "volume" of the spot,    
 specified by its size, specified by the localization precision.     
@@ -126,14 +134,4 @@ The reasonable top (right) value of the slider is in the range
 of 0.3 and 0.6 um, corresponding to a localization precision of 50 to 100 nanometers.   
 
 ![SMLM_render](https://github.com/user-attachments/assets/2b1b832d-0859-4bbf-8e6c-af197aacd551)
-
-## Performance    
-
-For the tested performance, point cloud render runs smoothly on a regular laptop GPU       
-rendering a cloud of ~10 M points.   
-In my experience, larger datasets require a dedicated GPU   
-with larger memory capacity. 
-
-
-
 
