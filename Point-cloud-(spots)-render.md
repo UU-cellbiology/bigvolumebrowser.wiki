@@ -11,11 +11,14 @@ of a specified diameter (size), facing the camera.
 
 In this tab you can change spots **Color** (including transparency in **Alpha** channel).  
 
-If no information on the individual spot sizes  
-was provided during import, you can change the common **Spot size**.  
+If no information on the individual spot sizes was provided during import (all spots have the same size),   
+you can change the common **Spot size**.  
 Otherwise, you can scale all spots by a specific factor using **Scale** field.  
 You can select the **Shape** of spots: round or square.   
-And their **Render** type: filled, outline, or Gaussian.   
+And the shape form: filled, outline, or Gaussian.   
+
+## Spots shading   
+
 
 ## Colorcode tab   
 
