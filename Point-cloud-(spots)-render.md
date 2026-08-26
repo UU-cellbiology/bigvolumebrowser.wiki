@@ -13,7 +13,7 @@ In this tab you can change spots **Color** (including transparency in **Alpha** 
 
 If no information on the individual spot sizes  
 was provided during import, you can change the common **Spot size**.  
-Otherwise, you can scale all spots by a specific factor **Size scale**.  
+Otherwise, you can scale all spots by a specific factor using **Scale** field.  
 You can select the **Shape** of spots: round or square.   
 And their **Render** type: filled, outline, or Gaussian.   
 
@@ -94,24 +94,12 @@ of 0.3 and 0.6 um, corresponding to a localization precision of 50 to 100 nanome
 
 ![SMLM_render](https://github.com/user-attachments/assets/2b1b832d-0859-4bbf-8e6c-af197aacd551)
 
+## Performance    
 
-## Limitations    
-
-For the tested performance, it runs smoothly on a regular laptop    
+For the tested performance, it runs smoothly on a regular laptop GPU       
 rendering a cloud of ~10 M points.   
-It is possible that larger datasets are going to need a bigger/faster GPU or  
-maybe code optimization (then send some data!).  
-
-The maximum rendered diameter of an individual spot on the 3D canvas   
-(in screen pixels) is limited/clamped to the OpenGL implementation of your GPU. 
-  
-Usually, it is somewhere around 60 pixels.   
-It manifests itself if you zoom in on some spot   
-and at some point, it stops becoming larger.  
-
-Usually, it is not a bottleneck, but if it is,
-please, file an [issue](https://github.com/UU-cellbiology/bigvolumebrowser/issues). 
-
+In my experiendce larger datasets require a dedicated GPU   
+with larger memory capacity. 
 
 
 
