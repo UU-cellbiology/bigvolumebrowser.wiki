@@ -127,6 +127,7 @@ specified by its size, specified by the localization precision.
 
 This factor will greatly increase absolute opacity, so we will need to "tone it down" a bit.    
 For that, set the "Extra opacity coefficient" value to 0.001.   
+Or you can tweak [wOIT decay settings](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shapes-render#weighted-oit-depth-decay).
 
 Additionally, you can "filter out" spots with bad localization   
 precision using the mapping range slider (in the "Opacity" tab).   
