@@ -60,7 +60,17 @@ drops as its distance from the camera increases.
 If its value is high, you would mostly see objects close to the camera,   
 while at low values, far-away objects will contribute to the image with the same weight.   
 Let's see in action on a point cloud (3D SMLM data) consisting of a lot of transparent spots.   
-  
+
+https://github.com/user-attachments/assets/6823afc8-014d-4930-8691-0eabd141ad72
+
+Here, the points are color-coded along their Z axis, so at the Z axis limits   
+they are shown as yellow and magenta layers.    
+At the start of the video zero OIT decay makes weights in front and back equal,   
+so the final transparency is accumulated over all spots, resulting in the saturated white color.    
+When we increase the decay value, spots currently in front are more opaque.    
+Notice how the yellow layer becomes dimmer when it is in the back and   
+how it becomes brighter, with more details, as it is moved to be in the front, closer to the camera.     
+
 
 ### MSAA
 
