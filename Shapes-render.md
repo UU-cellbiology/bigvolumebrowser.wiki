@@ -68,4 +68,4 @@ Here is a comparison of meshes render with (left) and without (right) MSAA:
    
 and here is the same comparison for the spots (zoomed in view):   
 
-<img width="590" height="285" alt="MSAA_spots" src="https://github.com/user-attachments/assets/2ab2b97f-490a-412f-a0b2-bfa7f4418fdc" />
+<img width="398" height="192" alt="MSAA_spots" src="https://github.com/user-attachments/assets/f190e28f-96e4-4f43-a742-5cd5a92ef177" />
