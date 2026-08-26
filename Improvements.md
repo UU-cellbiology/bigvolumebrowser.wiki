@@ -24,7 +24,8 @@ If you feel like the priority level should be changed, please reach out.
 - loading of TrackMate XML;
 - implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
 - drag-and-drop files from the OS file manager to the BVB window;
-- load Imaris mesh/spots/etc data from ims file ([check this one](https://github.com/PeterBeemiller/ImarisReader/tree/master)).
+- load Imaris mesh/spots/etc data from ims file ([check this one](https://github.com/PeterBeemiller/ImarisReader/tree/master));
+- add Gaussian splatting geometry objects (finish [this prototype](https://github.com/UU-cellbiology/bigvolumebrowser/tree/plySpotsReader))? no real data/need for that so far;
 
 ### low priority
 
