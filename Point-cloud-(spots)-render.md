@@ -96,9 +96,9 @@ of 0.3 and 0.6 um, corresponding to a localization precision of 50 to 100 nanome
 
 ## Performance    
 
-For the tested performance, it runs smoothly on a regular laptop GPU       
+For the tested performance, point cloud render runs smoothly on a regular laptop GPU       
 rendering a cloud of ~10 M points.   
-In my experiendce larger datasets require a dedicated GPU   
+In my experience, larger datasets require a dedicated GPU   
 with larger memory capacity. 
 
 
