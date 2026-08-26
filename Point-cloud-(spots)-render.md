@@ -17,7 +17,37 @@ Otherwise, you can scale all spots by a specific factor using **Scale** field.
 You can select the **Shape** of spots: round or square.   
 And the shape form: filled, outline, or Gaussian.   
 
+## Spots transparency    
+
+Point clouds in BVB can be rendered as either opaque or transparent objects, depending on your settings.   
+
+A point cloud is rendered as **transparent** if: 
+* The spots are rendered with a Gaussian shape.
+* The color's alpha value is less than 1.
+* Opacity mapping is enabled in the Opacity tab (see below).
+
+To fine-tune transparency parameters, refer to the [wOIT decay settings](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shapes-render#weighted-oit-depth-decay).  
+For **opaque** rendering, additional controls can be configured in the Spots Shading tab (described in the next section).
+
 ## Spots shading   
+These settings only take effect if the spots are considered **opaque** (see above).   
+The "**Shading**" drop-down box has three settings: "None", "Individual" and "EDL".    
+* "None" mode, spots are rendered as flat discs.  
+* "Individual" mode, spots are rendered as spheres with individual shaded lighting upon them.  
+* "EDL" mode ([Eye Dome Lighting](https://docs.pyvista.org/examples/02-plot/edl.html)), spots are spheres with "global" light cast on their cumulative depth.  
+Here is an illustrative comparison of these modes using a relatively sparse point cloud:  
+
+<img width="862" height="265" alt="sparse_spots" src="https://github.com/user-attachments/assets/2b5d4930-1022-4a9b-9867-59dec4a245ed" />
+
+The "**EDL**" mode is a shading technique designed to improve depth perception 
+for the point cloud data.   
+It is possible to adjust the "length" of the shade (**Radius** field) and its **Strength**.   
+This shading works very well to improve depth perception for the dense point clouds   
+(like 3D SMLM data or lidar data or Gaussian splatting). As an illustration,   
+here is a render in three modes of a dense SMLM point cloud, color coded along Y axis:   
+  
+<img width="748" height="164" alt="dense_cloud" src="https://github.com/user-attachments/assets/8c05cb92-c11c-4ab4-8017-1998d7d0b87a" />
+
 
 
 ## Colorcode tab   
