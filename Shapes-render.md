@@ -53,7 +53,14 @@ I don't know, maybe for some applications it can be handy.
 
 Those are the practical differences.   
 
-### Weighted OIT depth decay
+### Weighted OIT depth decay   
+
+This parameter controls how sharply a _transparent_ geometry fragments (meshes or spots) weight   
+drops as its distance from the camera increases.   
+If its value is high, you would mostly see objects close to the camera,   
+while at low values, far-away objects will contribute to the image with the same weight.   
+Let's see in action on a point cloud (3D SMLM data) consisting of a lot of transparent spots.   
+  
 
 ### MSAA
 
