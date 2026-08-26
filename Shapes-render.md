@@ -54,4 +54,18 @@ I don't know, maybe for some applications it can be handy.
 Those are the practical differences.   
 
 ### Weighted OIT depth decay
- 
+
+### MSAA
+
+MSAA stands for the [multisample anti-aliasing](https://en.wikipedia.org/wiki/Multisample_anti-aliasing) and it basically   
+allows anti-aliased (smooth edges) rendering of geometry at the cost of extra GPU calculations.  
+This means that the edges become less "pixelated" (see pictures below).    
+In principle, for a nice render, both boxes should be selected,     
+unless you work with a very large number of meshes or spots.    
+In that case deselecting them would give a bit of a speed boost.   
+Here is a comparison of meshes render with (left) and without (right) MSAA:   
+<img width="404" height="192" alt="MSAA_meshes" src="https://github.com/user-attachments/assets/7f59e6d7-f14d-4e7d-9ff5-694df6881e82" />   
+   
+and here is the same comparison for the spots (zoomed in view):   
+
+<img width="590" height="285" alt="MSAA_spots" src="https://github.com/user-attachments/assets/2ab2b97f-490a-412f-a0b2-bfa7f4418fdc" />
