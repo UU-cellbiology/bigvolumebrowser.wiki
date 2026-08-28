@@ -59,7 +59,8 @@ This parameter controls how sharply a _transparent_ geometry fragments (meshes o
 drops as its distance from the camera increases.   
 If its value is high, you would mostly see objects close to the camera,   
 while at low values, far-away objects will contribute to the image with the same weight.   
-Let's see in action on a point cloud (3D SMLM data) consisting of a lot of transparent spots.   
+Let's see in action on a point cloud (3D SMLM data) consisting of a lot of transparent spots
+(but it also affects other transparent geometry objects, like meshes).     
 
 <img width="500" height="216" alt="wOIT_decay" src="https://github.com/user-attachments/assets/682f1627-3a45-4419-b13f-b0bfeded6eeb" />
 
