@@ -102,5 +102,6 @@ The sorting happens on the CPU, so depending on the number of spots, it can be s
 This is an experimental feature, and if you feel that it should be improved (sped up),   
 please reach out. 
 
-Here is an example of Gaussian splat rendering without and with sorting.  
+Here is an example of Gaussian splatting rendering without and with sorting.  
 
+<img width="500" height="276" alt="sort_spots_alpha" src="https://github.com/user-attachments/assets/b7a18e9c-ffe4-46d3-8070-3d42d2165fd8" />
