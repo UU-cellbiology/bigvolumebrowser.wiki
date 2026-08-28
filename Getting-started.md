@@ -23,7 +23,7 @@ it will automatically open [[3D rendering parameters]] dialog (shortcut **`F10`*
 > You need to set available GPU memory in [[3D rendering parameters]].  
 
 Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
-and "Add shapes" panel loads [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data)) and [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) (shapes). 
+and "Add shapes" panel loads [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-data) and [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) (shapes). 
 
 Once some 3D data is loaded, it should appear in the "All objects" tree view.  
 Now it is a good time to check how to use [[Navigation]].  
