@@ -131,7 +131,7 @@ If activated, another extra dialog appears during import:
 <img width="220" height="206" alt="cleanup dialog" src="https://github.com/user-attachments/assets/2c594896-c5d8-4483-90c5-0439fc0b1dcb" />
 
 Here, you can choose which parameters to filter   
-and what would be the cut-off percentile values.   
+and what the cut-off percentile values would be.   
 
 It is recommended to save the filtered output,   
 so you do not have to do it again (since filtering   
@@ -140,5 +140,15 @@ of large datasets can take some time).
 Of course, you can always code your own much better    
 filtering routine in any language, 
 but this one is quick and hopefully useful.   
+
+### Gaussian splatting data
+
+Import and rendering of splats in PLY format is experimental.    
+For now, Gaussians are not imported and rendered properly. 
+They are not anisotropic; they have a single fixed radius,   
+so rendering looks a bit wrong.   
+If you want this to work properly, please reach out!     
+For the best rendering result, switch to ALPHA_over mode in [transparency](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shapes-render#transparency) settings,   
+and activate spots depth sorting.
    
 
