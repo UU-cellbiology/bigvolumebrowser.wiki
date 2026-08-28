@@ -149,6 +149,6 @@ They are not anisotropic; they have a single fixed radius,
 so rendering looks a bit wrong.   
 If you want this to work properly, please reach out!     
 For the best rendering result, switch to ALPHA_over mode in [transparency](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shapes-render#transparency) settings,   
-and activate spots depth sorting.
+and activate [spots depth sorting](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Shapes-render#sort-spots-in-alpha-mode).
    
 
