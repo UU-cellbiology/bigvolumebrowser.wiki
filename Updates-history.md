@@ -5,6 +5,8 @@
 - spots rendering is not limited by `GL_POINT` max size implementation; 
 - added depth for round spots;
 - added [Eye Dome Lighting](https://docs.pyvista.org/examples/02-plot/edl.html) (EDL) mode of spots rendering; 
+- added import of PLY files representing Gaussian splatting (experimental);
+- added an option for spots depth sorting for alpha blending mode;
 - added wOIT depth linearizations and added adjustable depth weighting in parameters;
 - reworked main rendering pipeline to a separate class;
 - removed "cartesian grid" mesh rendering mode;
