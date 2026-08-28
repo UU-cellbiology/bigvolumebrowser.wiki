@@ -1,13 +1,21 @@
-Loading point cloud/[SMLM](https://en.wikipedia.org/wiki/Photoactivated_localization_microscopy) data happens via the <img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" /> button   
-on the "Add shapes" card panel.  
+Loading point cloud data happens via the <img width="44" height="44" alt="button_pointcloud" src="https://github.com/user-attachments/assets/d150f9a6-1d40-4fa5-b551-d685b4689d9e" /> button on the "Add shapes" card panel.  
 
-It starts the wizard window that helps to import text data:   
+BVB can work with any spatial dots or markers, [SMLM](https://en.wikipedia.org/wiki/Photoactivated_localization_microscopy) points, [lidar scanning](https://en.wikipedia.org/wiki/LAS_file_format), or even [Gaussian splatting](https://superspl.at/) data.
+
+Supported formats:  
+* any plain delimiter-separated text format (TXT, CSV, etc);
+* [LAS/LAZ](https://en.wikipedia.org/wiki/LAS_file_format) lidar point cloud data;
+* Gaussian splatting data in [PLY](https://support.chaos.com/hc/en-us/articles/40500592119441-Understanding-the-Gaussian-Splat-PLY-formats) format.
+
+The loading happens via an invoked wizard window:   
 <img width="719" height="358" alt="pointcloud_import_ini" src="https://github.com/user-attachments/assets/3405347c-988e-4fe3-95ed-6f6a57fcc5c0" />  
 
-First, you would need to select the location of the imported text file   
+First, you would need to select the location of the imported file   
 using **Select file...** button at the top-right.   
 
-The wizard will analyze/parse the provided file and show the result  
+In case you want to load LAS/LAZ or PLY format file, this is it; just click **OK**.
+
+In case of a text file, the wizard will analyze/parse the provided file and show the result  
 in the status string below the filename   
 and update the "table preview" at the lower part of the window.   
 
