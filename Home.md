@@ -24,7 +24,7 @@ It supports rendering of 3D visualization movies using key frame animation inter
 
 **Manuals**
 * **[[Navigation]]**
-* **Load [volumetric data](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data)** / **[meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes)** / **[point cloud (SMLM data)](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-(or-SMLM-data))**
+* **Load [volumetric data](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-volumetric-data)** / **[meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes)** / **[point cloud data](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-data)**
 * **[Select](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Selecting-objects), [modify](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Modifying-objects) objects**
 * **Render [volumes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Sources-(volumes)-render), [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Mesh-render), [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Point-cloud-(spots)-render)**
 * **Objects [clipping](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Clipping-objects) and [transformation](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Transform-objects)**
