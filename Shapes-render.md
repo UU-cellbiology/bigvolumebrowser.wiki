@@ -61,7 +61,8 @@ If its value is high, you would mostly see objects close to the camera,
 while at low values, far-away objects will contribute to the image with the same weight.   
 Let's see in action on a point cloud (3D SMLM data) consisting of a lot of transparent spots.   
 
-https://github.com/user-attachments/assets/6823afc8-014d-4930-8691-0eabd141ad72
+<img width="500" height="216" alt="wOIT_decay" src="https://github.com/user-attachments/assets/682f1627-3a45-4419-b13f-b0bfeded6eeb" />
+
 
 Here, the points are color-coded along their Z axis, so at the Z axis limits   
 they are shown as yellow and magenta layers.    
