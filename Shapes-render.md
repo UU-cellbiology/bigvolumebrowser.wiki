@@ -88,3 +88,19 @@ Here is a comparison of meshes render with (left) and without (right) MSAA:
 and here is the same comparison for the spots (zoomed in view):   
 
 <img width="398" height="192" alt="MSAA_spots" src="https://github.com/user-attachments/assets/f190e28f-96e4-4f43-a742-5cd5a92ef177" />
+
+### Sort spots in alpha mode
+
+As described above, rendering in **Alpha OVER** mode depends on the order   
+of geometry primitives drawing. Ideally, you want to sort them by depth:  
+first things at the back are rendered and gradually closer and closer to the camera.   
+Right now there is no ordering for the whole objects (meshes and point clouds),   
+but for individual spots (point cloud) objects you can activate this checkbox   
+and at each drawing call the spots will be sorted by depth, back to front.   
+It is especially handy for SMLM data and [Gaussian splats](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-data#gaussian-splatting-data).   
+The sorting happens on the CPU, so depending on the number of spots, it can be slow.   
+This is an experimental feature, and if you feel that it should be improved (sped up),   
+please reach out. 
+
+Here is an example of Gaussian splat rendering without and with sorting.  
+
