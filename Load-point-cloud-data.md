@@ -144,7 +144,7 @@ but this one is quick and hopefully useful.
 ### Gaussian splatting data
 
 Import and rendering of splats in PLY format is experimental.    
-For now, Gaussians are not imported and rendered properly. 
+For now, Gaussians are not imported and rendered properly.   
 They are not anisotropic; they have a single fixed radius,   
 so rendering looks a bit wrong.   
 If you want this to work properly, please reach out!     
