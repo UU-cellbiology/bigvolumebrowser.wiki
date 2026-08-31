@@ -1,4 +1,4 @@
-## 0.2.0 (in progress)
+## 0.2.0
 
 - added an option to show animation as a stack in a Fiji window;
 - added a multi-sampled anti-aliasing buffer for geometry rendering, removing jagged edge artifacts;
