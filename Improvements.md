@@ -17,15 +17,18 @@ If you feel like the priority level should be changed, please reach out.
 - add "Grid" panel to arrange objects in a grid pattern;
 - add "dragging a rectangle" to select objects on 3D canvas option;
 - make "manual transform" mode for the clipping box?;
-- add spots color code not in local, but "world" coordinates;
-- add possibility to load spots of different color via GUI;
 - [μManager](https://micro-manager.org/) plugin/integration;
 - [SNT](https://imagej.net/plugins/snt/) integration;
-- loading of TrackMate XML;
 - implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
 - drag-and-drop files from the OS file manager to the BVB window;
 - load Imaris mesh/spots/etc data from ims file ([check this one](https://github.com/PeterBeemiller/ImarisReader/tree/master));
-- add Gaussian splatting geometry objects (finish [this prototype](https://github.com/UU-cellbiology/bigvolumebrowser/tree/plySpotsReader))? no real data/need for that so far;
+- point cloud/spots things:
+  - add the possibility to load spots of different colors via GUI;
+  - add spots color code not in local, but "world" coordinates;
+  - loading of TrackMate XML;
+  - loading Mastodon tracking data;
+  - add Gaussian splatting geometry objects (finish [this prototype](https://github.com/UU-cellbiology/bigvolumebrowser/tree/plySpotsReader))? no real data/need for that so far;
+  - add silhouette rendering of spots;
 
 ### low priority
 
