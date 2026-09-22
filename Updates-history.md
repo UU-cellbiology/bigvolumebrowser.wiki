@@ -1,5 +1,6 @@
-## 0.2.0
+## 0.2.0 (coming soon)
 
+- support for [ome-zarr-fiji-java](https://github.com/BioImageTools/ome-zarr-fiji-java) is added by [@stefanhahmann](https://github.com/stefanhahmann), enabling among other things [zarr-java](https://github.com/zarr-developers/zarr-java) backend (plus some GUI from me);
 - added an option to show animation as a stack in a Fiji window;
 - added a multi-sampled anti-aliasing buffer for geometry rendering, removing jagged edge artifacts;
 - spots rendering is not limited by `GL_POINT` max size implementation; 
@@ -10,7 +11,7 @@
 - added wOIT depth linearizations and added adjustable depth weighting in parameters;
 - reworked main rendering pipeline to a separate class;
 - removed "cartesian grid" mesh rendering mode;
-- added per mesh "silhouette decay" property;
+- added per-mesh "silhouette decay" property;
 - reworked "Mesh rendering options" panel;
 - reworked "Spots rendering options" panel;
 - made spots and mesh shaders to be built as composite segments;
