@@ -1,4 +1,4 @@
-## 0.2.0 (coming soon)
+## 0.2.0
 
 - support for [ome-zarr-fiji-java](https://github.com/BioImageTools/ome-zarr-fiji-java) is added by [@stefanhahmann](https://github.com/stefanhahmann), enabling among other things [zarr-java](https://github.com/zarr-developers/zarr-java) backend (plus some GUI from me);
 - added an option to show animation as a stack in a Fiji window;
