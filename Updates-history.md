@@ -1,3 +1,8 @@
+## 0.2.1
+
+- fixed occasional gray frame during animation rendering;
+- fixed uploading resolution level LUT in bvv-playground (bump to `0.6.2`).
+
 ## 0.2.0
 
 - support for [ome-zarr-fiji-java](https://github.com/BioImageTools/ome-zarr-fiji-java) is added by [@stefanhahmann](https://github.com/stefanhahmann), enabling among other things [zarr-java](https://github.com/zarr-developers/zarr-java) backend (plus some GUI from me);
