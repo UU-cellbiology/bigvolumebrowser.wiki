@@ -3,7 +3,7 @@ If you feel like the priority level should be changed, please reach out.
 
 ### high priority
 
-- make BVB work with an arbitrary number of sources (now max is ~10);
+- make BVB work with an arbitrary number of sources (now max is ~100);
 - make high-quality render mode for volumes (fixed raytracing step);
 - add option to remove (delete) object;
 - fix rendering of clipped planes in surface/lighting modes;
@@ -36,6 +36,7 @@ If you feel like the priority level should be changed, please reach out.
 - add "depth-of-field" [rendering effect](https://bsky.app/profile/ekatrukha.bsky.social/post/3lxex32p5kc2w);
 
 ### done
+- increased max number of volumes to 100 (reliably works with ~30);
 - fixed rendering of spots (maximum size limit + depth for round spots);
 - animation output to ImageJ stack;
 - made a separate [MSAA](https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing) framebuffer to render geometry;
