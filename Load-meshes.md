@@ -8,7 +8,7 @@ Supported formats:
 These are often come/used for 3D printing, [see example](https://github.com/UU-cellbiology/bigvolumebrowser/blob/main/src/test/resources/mesh/bunny.stl).
 - [glTF](https://en.wikipedia.org/wiki/GlTF) (GLB) multi-meshes (transformed, non and textured). [Example](https://github.com/UU-cellbiology/bigvolumebrowser/blob/main/src/test/resources/mesh/teddy.glb).   
 Exported from [Blender](https://www.blender.org/), [polycam](https://poly.cam/), [SketchUp](https://en.wikipedia.org/wiki/SketchUp) etc.   
-If you are exporting mesh from Blender, _don't forget to select "Apply Modifiers" checkbox_.   
+If you are exporting mesh from Blender, _don't forget to select (Data->Mesh) "Apply Modifiers" checkbox_.   
 - [WRL](https://en.wikipedia.org/wiki/VRML) (VRML) multi-mesh + timelapse format. [Example](https://forum.image.sc/t/open-wrl-file-exported-from-imaris-in-napari/73991).  
 It has a bit of experimental support, tested on the results of [Imaris export](https://imaris.oxinst.com/learning/view/article/how-do-i-import-or-export-wireframe-objects).  
 
