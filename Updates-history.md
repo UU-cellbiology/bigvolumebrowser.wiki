@@ -1,3 +1,13 @@
+## 0.2.2
+
+- fixed animation output to stack errors;
+- switched to `bvv-payground 0.6.4`, it should:
+    * reduce GPU cache;
+    * fix "leakage" of volumes;
+- added direct volatile/cached volumes wrappers;
+- minor UI fix to the shapes selection;
+- added [OME-Zarr PR](https://github.com/UU-cellbiology/bigvolumebrowser/pull/33);
+
 ## 0.2.1
 
 - fixed occasional gray frame during animation rendering;
