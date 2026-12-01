@@ -1,3 +1,9 @@
+## 0.2.3
+
+- fixes LUT saving for animation/scene state;
+- fixes scrambled Fiji stack animation outcome for full screen mode;
+- fixes that some panels become disabled on restart;
+
 ## 0.2.2
 
 - fixed animation output to stack errors;
