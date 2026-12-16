@@ -1,4 +1,4 @@
-## 0.2.4 (coming soon)
+## 0.2.4
 
 - added drag-and-drop option for input data/files;
 - added live preview of Zarr via N5 backend, i.e. Zarr that is being written; 
