@@ -21,7 +21,6 @@ If you feel like the priority level should be changed, please reach out.
 - [μManager](https://micro-manager.org/) plugin/integration;
 - [SNT](https://imagej.net/plugins/snt/) integration;
 - implement GPU deconvolution from [@NicoKiaru](https://github.com/NicoKiaru) [examples](https://forum.image.sc/t/new-bigdataviewer-and-imglib2-demos-available-in-fiji/113555);
-- drag-and-drop files from the OS file manager to the BVB window;
 - load Imaris mesh/spots/etc data from ims file ([check this one](https://github.com/PeterBeemiller/ImarisReader/tree/master));
 - point cloud/spots things:
   - add the possibility to load spots of different colors via GUI;
@@ -37,6 +36,7 @@ If you feel like the priority level should be changed, please reach out.
 - add "depth-of-field" [rendering effect](https://bsky.app/profile/ekatrukha.bsky.social/post/3lxex32p5kc2w);
 
 ### done
+- drag-and-drop files from the OS file manager to the BVB window;
 - increased max number of volumes to 100 (reliably works with ~30);
 - fixed rendering of spots (maximum size limit + depth for round spots);
 - animation output to ImageJ stack;
