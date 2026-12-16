@@ -22,10 +22,11 @@ it will automatically open [[3D rendering parameters]] dialog (shortcut **`F10`*
 > a card with a large amount of GPU memory is recommended.  
 > You need to set available GPU memory in [[3D rendering parameters]].  
 
-To add data files (volumes in BioFormats, meshes, csv of point clouds, etc),   
-you can just drag and drop them into the BVB window, and they will be loaded.
+To add data files, you can just drag and drop them into the BVB window, and they will be loaded  
+(volumes in BioFormats or BDV XML, meshes, csv of point clouds, Zarr folders and URLs etc).  
 
-Using "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
+Or you can use panels.   
+In "Add volumes" subpanel, you can [[load volumetric data]] (sources)   
 and "Add shapes" panel loads [point clouds](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-point-cloud-data) and [meshes](https://github.com/UU-cellbiology/bigvolumebrowser/wiki/Load-meshes) (shapes). 
 
 Once some 3D data is loaded, it should appear in the "All objects" tree view.  
