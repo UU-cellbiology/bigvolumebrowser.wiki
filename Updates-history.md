@@ -1,3 +1,10 @@
+## 0.2.4 (coming soon)
+
+- added drag-and-drop option for input data/files;
+- added live preview of Zarr via N5 backend, i.e. Zarr that is being written; 
+- added prototype for live viewing of tiffs that are written too; 
+- bump `bvv-playground`, bump `imglib2-mesh` (in distribution);
+
 ## 0.2.3
 
 - fixes LUT saving for animation/scene state;
